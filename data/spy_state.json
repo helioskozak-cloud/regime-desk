@@ -1,8 +1,8 @@
 {
-  "ret_5d": 0.06161,
-  "ret_20d": -0.03098,
-  "vol_20d": 0.02016,
-  "drawdown_60d": -0.06004,
+  "ret_5d": 0.0625,
+  "ret_20d": -0.03017,
+  "vol_20d": 0.02018,
+  "drawdown_60d": -0.05926,
   "history": [
     {
       "ret_5d": -0.01734,
@@ -119,10 +119,10 @@
       "drawdown_60d": -0.06517
     },
     {
-      "ret_5d": 0.06161,
-      "ret_20d": -0.03098,
-      "vol_20d": 0.02016,
-      "drawdown_60d": -0.06004
+      "ret_5d": 0.0625,
+      "ret_20d": -0.03017,
+      "vol_20d": 0.02018,
+      "drawdown_60d": -0.05926
     }
   ],
   "regime_streak": 1,
@@ -131,80 +131,80 @@
       "date": "2024-08-14",
       "regime": "Drifting Lower",
       "spy_ret_20d": 0.0282,
-      "breadth": 0.5351,
-      "distance": 1.7338
+      "breadth": 0.5349,
+      "distance": 1.7369
     },
     {
       "date": "2026-04-07",
       "regime": "Drifting Lower",
       "spy_ret_20d": 0.0979,
-      "breadth": 0.3332,
-      "distance": 2.0823
+      "breadth": 0.3334,
+      "distance": 2.0971
     },
     {
       "date": "2025-03-25",
       "regime": "Drifting Lower",
       "spy_ret_20d": -0.0696,
-      "breadth": 0.3767,
-      "distance": 2.1464
+      "breadth": 0.3768,
+      "distance": 2.1792
     },
     {
       "date": "2025-01-17",
       "regime": "Range",
       "spy_ret_20d": 0.0233,
-      "breadth": 0.4501,
-      "distance": 3.021
+      "breadth": 0.4499,
+      "distance": 3.0245
     },
     {
       "date": "2026-07-06",
       "regime": "Range",
       "spy_ret_20d": 0.0085,
-      "breadth": 0.676,
-      "distance": 3.0886
+      "breadth": 0.6761,
+      "distance": 3.0888
     }
   ],
   "analog_forward": {
     "horizon": 20,
     "analogs": 30,
-    "base_days": 712,
+    "base_days": 711,
     "base": {
-      "p10": -0.0333,
+      "p10": -0.0334,
       "p25": -0.0062,
       "p50": 0.0178,
       "p75": 0.0345,
-      "p90": 0.0521
+      "p90": 0.0522
     },
     "value": {
       "p10": -0.0666,
-      "p25": -0.0187,
-      "p50": 0.0158,
-      "p75": 0.0603,
+      "p25": -0.0029,
+      "p50": 0.0195,
+      "p75": 0.0699,
       "p90": 0.086
     }
   },
   "measures": {
     "breadth": {
       "ma": 50,
-      "n": 3491,
-      "n_typical": 3498,
-      "days": 703,
+      "n": 3489,
+      "n_typical": 3499,
+      "days": 702,
       "asof": "2026-11-30",
-      "value": 0.4557,
+      "value": 0.452,
       "range30": {
         "lo": 0.2972,
-        "hi": 0.5612
+        "hi": 0.5613
       },
       "range90": {
-        "lo": 0.2561,
-        "hi": 0.685
+        "lo": 0.256,
+        "hi": 0.6851
       },
-      "pct_rank": 0.2233,
+      "pct_rank": 0.2194,
       "history": [
-        0.4977,
-        0.4926,
-        0.5612,
-        0.4563,
-        0.4556,
+        0.4979,
+        0.4927,
+        0.5613,
+        0.4564,
+        0.4557,
         0.547,
         0.5217,
         0.546,
@@ -219,7 +219,7 @@
         0.3874,
         0.4183,
         0.4668,
-        0.4557
+        0.452
       ]
     },
     "persistence": {
@@ -330,7 +330,7 @@
       "spells": 119,
       "base_days": 8461,
       "base_rate": 0.4556,
-      "trailing_20d": -0.03119,
+      "trailing_20d": -0.03017,
       "value": 0.5
     },
     "analog_next": {
@@ -340,15 +340,15 @@
       "rows": [
         {
           "label": "Bull Trend",
-          "share": 0.3,
-          "n": 9,
-          "base_rate": 0.1067
+          "share": 0.3333,
+          "n": 10,
+          "base_rate": 0.1069
         },
         {
           "label": "Calm Uptrend",
           "share": 0.2667,
           "n": 8,
-          "base_rate": 0.4775
+          "base_rate": 0.4768
         },
         {
           "label": "High Volatility",
@@ -360,13 +360,7 @@
           "label": "Range",
           "share": 0.1667,
           "n": 5,
-          "base_rate": 0.1812
-        },
-        {
-          "label": "Drifting Lower",
-          "share": 0.0333,
-          "n": 1,
-          "base_rate": 0.1348
+          "base_rate": 0.1814
         }
       ],
       "value": "Bull Trend"
