@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-29",
+ "as_of": "2026-11-30",
  "meta": {
   "built": "2026-07-13",
   "method": "pct of point-in-time S&P 500 members whose adjusted close doubled (>=+100%) or halved (<=-50%) over the calendar year",
@@ -400,13 +400,13 @@
   },
   {
    "ttm": {
-    "date": "2026-11-27",
-    "from": "2025-11-26",
+    "date": "2026-11-30",
+    "from": "2025-11-28",
     "n": 498,
-    "pct_doubled": 1.0,
-    "pct_halved": 1.81,
-    "median_ret": 13.32,
-    "sp500_ret": 7.12
+    "pct_doubled": 1.61,
+    "pct_halved": 2.01,
+    "median_ret": 13.09,
+    "sp500_ret": 7.21
    },
    "ttm_path": [
     {
@@ -840,6 +840,15 @@
      "pct_halved": 1.81,
      "median_ret": 13.32,
      "sp500_ret": 7.12
+    },
+    {
+     "date": "2026-11-30",
+     "from": "2025-11-28",
+     "n": 498,
+     "pct_doubled": 1.61,
+     "pct_halved": 2.01,
+     "median_ret": 13.09,
+     "sp500_ret": 7.21
     }
    ],
    "spx": [
@@ -1754,6 +1763,10 @@
     [
      "2026-11-27",
      7297.49
+    ],
+    [
+     "2026-11-30",
+     7343.16
     ]
    ],
    "path": [
@@ -2092,6 +2105,13 @@
      "pct_halved": 1.61,
      "median_ret": 12.26,
      "sp500_ret": 6.6
+    },
+    {
+     "date": "2026-11-30",
+     "pct_doubled": 1.81,
+     "pct_halved": 1.81,
+     "median_ret": 12.01,
+     "sp500_ret": 7.27
     }
    ],
    "year": 2026,
@@ -2099,28 +2119,28 @@
    "n_members": 503,
    "n_with_data": 498,
    "coverage_pct": 99.0,
-   "pct_doubled": 1.2,
-   "pct_halved": 1.61,
-   "n_doubled": 6,
-   "n_halved": 8,
-   "pct_up50": 7.03,
-   "pct_down30": 5.42,
-   "median_ret": 12.26,
-   "sp500_ret": 6.6,
-   "nasdaq_ret": 3.82,
+   "pct_doubled": 1.81,
+   "pct_halved": 1.81,
+   "n_doubled": 9,
+   "n_halved": 9,
+   "pct_up50": 7.23,
+   "pct_down30": 5.62,
+   "median_ret": 12.01,
+   "sp500_ret": 7.27,
+   "nasdaq_ret": 4.88,
    "top5": {
-    "MRNA": 6.753,
-    "SNDK": 2.181,
-    "DELL": 1.545,
-    "MU": 1.268,
-    "MPC": 1.244
+    "MRNA": 7.116,
+    "SNDK": 2.175,
+    "DELL": 1.664,
+    "MU": 1.417,
+    "MPC": 1.302
    },
    "bottom5": {
-    "TTD": -0.62,
+    "TTD": -0.615,
     "RDDT": -0.592,
-    "INTU": -0.584,
-    "FICO": -0.581,
-    "FIS": -0.562
+    "INTU": -0.59,
+    "FICO": -0.587,
+    "FIS": -0.571
    }
   }
  ]
