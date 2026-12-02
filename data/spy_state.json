@@ -1,8 +1,8 @@
 {
-  "ret_5d": 0.02913,
-  "ret_20d": -0.01939,
+  "ret_5d": 0.02924,
+  "ret_20d": -0.01929,
   "vol_20d": 0.02026,
-  "drawdown_60d": -0.05053,
+  "drawdown_60d": -0.05043,
   "history": [
     {
       "ret_5d": -0.00712,
@@ -119,10 +119,10 @@
       "drawdown_60d": -0.05139
     },
     {
-      "ret_5d": 0.02913,
-      "ret_20d": -0.01939,
+      "ret_5d": 0.02924,
+      "ret_20d": -0.01929,
       "vol_20d": 0.02026,
-      "drawdown_60d": -0.05053
+      "drawdown_60d": -0.05043
     }
   ],
   "regime_streak": 3,
@@ -131,36 +131,36 @@
       "date": "2025-03-25",
       "regime": "Drifting Lower",
       "spy_ret_20d": -0.0696,
-      "breadth": 0.3766,
-      "distance": 1.4625
+      "breadth": 0.3767,
+      "distance": 1.4639
     },
     {
       "date": "2024-08-13",
       "regime": "Drifting Lower",
       "spy_ret_20d": 0.0228,
-      "breadth": 0.5263,
-      "distance": 1.554
+      "breadth": 0.5262,
+      "distance": 1.5527
     },
     {
       "date": "2026-04-06",
       "regime": "Drifting Lower",
       "spy_ret_20d": 0.0897,
-      "breadth": 0.3355,
-      "distance": 1.8561
+      "breadth": 0.3353,
+      "distance": 1.8546
     },
     {
       "date": "2025-05-08",
       "regime": "Recovery",
       "spy_ret_20d": 0.0603,
-      "breadth": 0.6378,
-      "distance": 1.9895
+      "breadth": 0.638,
+      "distance": 1.9915
     },
     {
       "date": "2026-07-01",
       "regime": "Drifting Lower",
       "spy_ret_20d": -0.0055,
-      "breadth": 0.6429,
-      "distance": 2.2788
+      "breadth": 0.6428,
+      "distance": 2.2781
     }
   ],
   "analog_forward": {
@@ -185,41 +185,41 @@
   "measures": {
     "breadth": {
       "ma": 50,
-      "n": 3487,
+      "n": 3489,
       "n_typical": 3500,
       "days": 703,
       "asof": "2026-12-02",
-      "value": 0.4732,
+      "value": 0.4726,
       "range30": {
         "lo": 0.2965,
         "hi": 0.5603
       },
       "range90": {
-        "lo": 0.2555,
-        "hi": 0.6845
+        "lo": 0.2552,
+        "hi": 0.6844
       },
       "pct_rank": 0.2461,
       "history": [
         0.5603,
-        0.4554,
+        0.4557,
         0.4547,
-        0.5461,
-        0.5211,
-        0.545,
-        0.4874,
-        0.4853,
-        0.4459,
-        0.396,
-        0.3953,
-        0.3405,
+        0.546,
+        0.521,
+        0.5449,
+        0.4876,
+        0.4854,
+        0.446,
+        0.3961,
+        0.3954,
+        0.3406,
         0.2965,
         0.362,
         0.3866,
         0.4175,
         0.466,
         0.4527,
-        0.4516,
-        0.4732
+        0.4513,
+        0.4726
       ]
     },
     "persistence": {
@@ -262,7 +262,7 @@
           "label": "Calm Uptrend",
           "share": 0.2586,
           "n": 98,
-          "base_rate": 0.3828
+          "base_rate": 0.3827
         },
         {
           "label": "Bull Trend",
@@ -292,7 +292,7 @@
           "label": "Range",
           "share": 0.0633,
           "n": 24,
-          "base_rate": 0.1663
+          "base_rate": 0.1664
         },
         {
           "label": "Recovery",
@@ -330,7 +330,7 @@
       "spells": 119,
       "base_days": 8463,
       "base_rate": 0.4555,
-      "trailing_20d": -0.01994,
+      "trailing_20d": -0.01892,
       "value": 0.5
     },
     "analog_next": {
