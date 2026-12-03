@@ -1,8 +1,8 @@
 {
-  "ret_5d": 0.03209,
-  "ret_20d": -0.03535,
-  "vol_20d": 0.01985,
-  "drawdown_60d": -0.05056,
+  "ret_5d": 0.03082,
+  "ret_20d": -0.03654,
+  "vol_20d": 0.01984,
+  "drawdown_60d": -0.05173,
   "history": [
     {
       "ret_5d": -0.04726,
@@ -119,10 +119,10 @@
       "drawdown_60d": -0.05164
     },
     {
-      "ret_5d": 0.03209,
-      "ret_20d": -0.03535,
-      "vol_20d": 0.01985,
-      "drawdown_60d": -0.05056
+      "ret_5d": 0.03082,
+      "ret_20d": -0.03654,
+      "vol_20d": 0.01984,
+      "drawdown_60d": -0.05173
     }
   ],
   "regime_streak": 4,
@@ -132,35 +132,35 @@
       "regime": "Drifting Lower",
       "spy_ret_20d": 0.0228,
       "breadth": 0.5265,
-      "distance": 1.3288
+      "distance": 1.352
     },
     {
       "date": "2025-03-25",
       "regime": "Drifting Lower",
       "spy_ret_20d": -0.0696,
       "breadth": 0.3766,
-      "distance": 1.3752
+      "distance": 1.3647
     },
     {
-      "date": "2026-04-06",
+      "date": "2026-04-02",
       "regime": "Drifting Lower",
-      "spy_ret_20d": 0.0897,
-      "breadth": 0.3355,
-      "distance": 1.8042
+      "spy_ret_20d": 0.0988,
+      "breadth": 0.3014,
+      "distance": 1.7944
     },
     {
       "date": "2026-07-01",
       "regime": "Drifting Lower",
       "spy_ret_20d": -0.0055,
       "breadth": 0.6429,
-      "distance": 2.3155
+      "distance": 2.3264
     },
     {
-      "date": "2025-01-17",
-      "regime": "Range",
-      "spy_ret_20d": 0.0233,
-      "breadth": 0.4505,
-      "distance": 2.3321
+      "date": "2025-05-08",
+      "regime": "Recovery",
+      "spy_ret_20d": 0.0603,
+      "breadth": 0.6378,
+      "distance": 2.3278
     }
   ],
   "analog_forward": {
@@ -177,9 +177,9 @@
     "value": {
       "p10": -0.0697,
       "p25": -0.0275,
-      "p50": 0.0158,
-      "p75": 0.029,
-      "p90": 0.0904
+      "p50": 0.0195,
+      "p75": 0.0525,
+      "p90": 0.0944
     }
   },
   "measures": {
@@ -189,7 +189,7 @@
       "n_typical": 3497,
       "days": 704,
       "asof": "2026-12-03",
-      "value": 0.4697,
+      "value": 0.4737,
       "range30": {
         "lo": 0.2964,
         "hi": 0.5602
@@ -198,7 +198,7 @@
         "lo": 0.2552,
         "hi": 0.6842
       },
-      "pct_rank": 0.2415,
+      "pct_rank": 0.2472,
       "history": [
         0.4552,
         0.4545,
@@ -219,7 +219,7 @@
         0.4528,
         0.4517,
         0.4684,
-        0.4697
+        0.4737
       ]
     },
     "persistence": {
@@ -330,7 +330,7 @@
       "spells": 119,
       "base_days": 8464,
       "base_rate": 0.4555,
-      "trailing_20d": -0.03585,
+      "trailing_20d": -0.03629,
       "value": 0.5
     },
     "analog_next": {
@@ -352,14 +352,14 @@
         },
         {
           "label": "Bull Trend",
-          "share": 0.2333,
-          "n": 7,
+          "share": 0.2667,
+          "n": 8,
           "base_rate": 0.1066
         },
         {
           "label": "Range",
-          "share": 0.1667,
-          "n": 5,
+          "share": 0.1333,
+          "n": 4,
           "base_rate": 0.1809
         },
         {
