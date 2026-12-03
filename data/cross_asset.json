@@ -10,7 +10,7 @@
     {
       "name": "SPY 20-Day Return",
       "asset": "SPY",
-      "value": "-3.7%",
+      "value": "-3.6%",
       "signal": "bearish",
       "context": "Medium-term trend strength"
     },
@@ -31,9 +31,9 @@
     {
       "name": "Gold",
       "asset": "GLD",
-      "value": "-7.8% (20d)",
+      "value": "-8.0% (20d)",
       "signal": "bullish",
-      "context": "20d ret -7.8% \u2014 no safe-haven premium"
+      "context": "20d ret -8.0% \u2014 no safe-haven premium"
     },
     {
       "name": "USD Index",
@@ -45,30 +45,30 @@
     {
       "name": "Crude Oil",
       "asset": "USO",
-      "value": "-3.5% (20d)",
+      "value": "-3.6% (20d)",
       "signal": "bearish",
-      "context": "20d ret -3.5% \u2014 demand concerns"
+      "context": "20d ret -3.6% \u2014 demand concerns"
     },
     {
       "name": "VIX Level",
       "asset": "VIX",
-      "value": "18.8",
+      "value": "18.5",
       "signal": "moderate",
       "context": "Below 18 = calm; 18\u201325 = caution; above 25 = fear"
     },
     {
       "name": "Semiconductors",
       "asset": "SMH",
-      "value": "-7.3% (20d)",
+      "value": "-7.0% (20d)",
       "signal": "bearish",
-      "context": "20d ret -7.3% \u2014 semi weakness; growth concerns"
+      "context": "20d ret -7.0% \u2014 semi weakness; growth concerns"
     },
     {
       "name": "Russell 2000",
       "asset": "IWM",
-      "value": "-2.5% (20d)",
+      "value": "-2.6% (20d)",
       "signal": "bearish",
-      "context": "20d ret -2.5% \u2014 small caps lagging; risk-off rotation"
+      "context": "20d ret -2.6% \u2014 small caps lagging; risk-off rotation"
     },
     {
       "name": "Copper",
@@ -103,12 +103,12 @@
     {
       "name": "Volatility Regime",
       "level": "low",
-      "score": 0.24,
-      "description": "VIX at 18.8. Calm regime; vol suppression in force.",
+      "score": 0.23,
+      "description": "VIX at 18.5. Calm regime; vol suppression in force.",
       "invalidation": "VIX mean-reverts below 18 and holds for 5 sessions",
       "explain": {
         "input_label": "VIX",
-        "input_value": "18.8",
+        "input_value": "18.5",
         "moderate_at": "24.6",
         "elevated_at": "30.2",
         "input_rises": true,
@@ -140,7 +140,7 @@
       },
       "range30": {
         "lo": 0.377,
-        "hi": 0.651
+        "hi": 0.654
       },
       "range90": {
         "lo": 0.368,
@@ -164,7 +164,7 @@
       },
       "range30": {
         "lo": 0.0,
-        "hi": 0.683
+        "hi": 0.685
       },
       "range90": {
         "lo": 0.0,
@@ -176,11 +176,11 @@
       "name": "Growth Slowdown",
       "level": "elevated",
       "score": 0.95,
-      "description": "Copper 20d -12.5%, IWM -2.5%. Cyclical indicators softening.",
+      "description": "Copper 20d -12.5%, IWM -2.6%. Cyclical indicators softening.",
       "invalidation": "Copper and IWM both sustain positive 20d momentum",
       "explain": {
         "input_label": "Copper + Russell 2000, 20-day returns added",
-        "input_value": "-15.0%",
+        "input_value": "-15.1%",
         "moderate_at": "+1.7%",
         "elevated_at": "-5.0%",
         "input_rises": false,
@@ -199,7 +199,7 @@
     {
       "name": "Inflation Re-pricing",
       "level": "low",
-      "score": 0.14,
+      "score": 0.13,
       "description": "TIPS 20d -2.1%. Inflation expectations contained; Fed credibility intact.",
       "invalidation": "TIPS underperform nominal treasuries; breakevens fall",
       "explain": {
@@ -211,7 +211,7 @@
         "note": null
       },
       "range30": {
-        "lo": 0.135,
+        "lo": 0.134,
         "hi": 0.499
       },
       "range90": {
@@ -223,7 +223,7 @@
     {
       "name": "Dollar Headwind",
       "level": "elevated",
-      "score": 0.71,
+      "score": 0.72,
       "description": "UUP 20d +3.9%. Strong dollar compresses EM earnings and commodity prices.",
       "invalidation": "DXY loses 20d momentum; UUP 20d return goes negative",
       "explain": {
@@ -236,11 +236,11 @@
       },
       "range30": {
         "lo": 0.356,
-        "hi": 0.714
+        "hi": 0.716
       },
       "range90": {
         "lo": 0.21,
-        "hi": 0.714
+        "hi": 0.716
       },
       "n90": 90
     },
@@ -248,11 +248,11 @@
       "name": "Complacency Risk",
       "level": "low",
       "score": 0.0,
-      "description": "SPY -3.7% / 20d with vol 1.98%/day. Risk/return balance reasonable; no excess complacency signal.",
+      "description": "SPY -3.6% / 20d with vol 1.98%/day. Risk/return balance reasonable; no excess complacency signal.",
       "invalidation": "Vol expands above 1.2%/day or SPY 20d return pulls back below +3%",
       "explain": {
         "input_label": "SPY 20-day return",
-        "input_value": "-3.7%",
+        "input_value": "-3.6%",
         "moderate_at": "+11.2%",
         "elevated_at": "+16.2%",
         "input_rises": true,

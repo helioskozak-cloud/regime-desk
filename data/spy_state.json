@@ -1,8 +1,8 @@
 {
-  "ret_5d": 0.03082,
-  "ret_20d": -0.03654,
-  "vol_20d": 0.01984,
-  "drawdown_60d": -0.05173,
+  "ret_5d": 0.03137,
+  "ret_20d": -0.03603,
+  "vol_20d": 0.01985,
+  "drawdown_60d": -0.05123,
   "history": [
     {
       "ret_5d": -0.04726,
@@ -119,10 +119,10 @@
       "drawdown_60d": -0.05164
     },
     {
-      "ret_5d": 0.03082,
-      "ret_20d": -0.03654,
-      "vol_20d": 0.01984,
-      "drawdown_60d": -0.05173
+      "ret_5d": 0.03137,
+      "ret_20d": -0.03603,
+      "vol_20d": 0.01985,
+      "drawdown_60d": -0.05123
     }
   ],
   "regime_streak": 4,
@@ -132,35 +132,35 @@
       "regime": "Drifting Lower",
       "spy_ret_20d": 0.0228,
       "breadth": 0.5265,
-      "distance": 1.352
+      "distance": 1.3414
     },
     {
       "date": "2025-03-25",
       "regime": "Drifting Lower",
       "spy_ret_20d": -0.0696,
       "breadth": 0.3766,
-      "distance": 1.3647
+      "distance": 1.3685
     },
     {
       "date": "2026-04-02",
       "regime": "Drifting Lower",
       "spy_ret_20d": 0.0988,
       "breadth": 0.3014,
-      "distance": 1.7944
+      "distance": 1.8063
     },
     {
       "date": "2026-07-01",
       "regime": "Drifting Lower",
       "spy_ret_20d": -0.0055,
       "breadth": 0.6429,
-      "distance": 2.3264
+      "distance": 2.3213
     },
     {
       "date": "2025-05-08",
       "regime": "Recovery",
       "spy_ret_20d": 0.0603,
       "breadth": 0.6378,
-      "distance": 2.3278
+      "distance": 2.3346
     }
   ],
   "analog_forward": {
@@ -177,7 +177,7 @@
     "value": {
       "p10": -0.0697,
       "p25": -0.0275,
-      "p50": 0.0195,
+      "p50": 0.0158,
       "p75": 0.0525,
       "p90": 0.0944
     }
@@ -185,23 +185,23 @@
   "measures": {
     "breadth": {
       "ma": 50,
-      "n": 3485,
-      "n_typical": 3497,
+      "n": 3486,
+      "n_typical": 3498,
       "days": 704,
       "asof": "2026-12-03",
-      "value": 0.4737,
+      "value": 0.4768,
       "range30": {
-        "lo": 0.2964,
-        "hi": 0.5602
+        "lo": 0.2963,
+        "hi": 0.5603
       },
       "range90": {
-        "lo": 0.2552,
+        "lo": 0.2551,
         "hi": 0.6842
       },
-      "pct_rank": 0.2472,
+      "pct_rank": 0.2486,
       "history": [
-        0.4552,
-        0.4545,
+        0.4554,
+        0.4547,
         0.546,
         0.521,
         0.5452,
@@ -211,15 +211,15 @@
         0.3961,
         0.3954,
         0.3405,
-        0.2964,
-        0.362,
-        0.3867,
-        0.4176,
-        0.4661,
-        0.4528,
-        0.4517,
-        0.4684,
-        0.4737
+        0.2963,
+        0.3619,
+        0.3866,
+        0.4175,
+        0.466,
+        0.4527,
+        0.4515,
+        0.4683,
+        0.4768
       ]
     },
     "persistence": {
@@ -246,7 +246,7 @@
       "vol": {
         "p40": 0.00847,
         "p50": 0.01128,
-        "p80": 0.02533,
+        "p80": 0.02534,
         "p95": 0.05326
       },
       "value": true
@@ -262,7 +262,7 @@
           "label": "Calm Uptrend",
           "share": 0.2586,
           "n": 98,
-          "base_rate": 0.3828
+          "base_rate": 0.3827
         },
         {
           "label": "Bull Trend",
@@ -292,7 +292,7 @@
           "label": "Range",
           "share": 0.0633,
           "n": 24,
-          "base_rate": 0.1663
+          "base_rate": 0.1664
         },
         {
           "label": "Recovery",
@@ -330,7 +330,7 @@
       "spells": 119,
       "base_days": 8464,
       "base_rate": 0.4555,
-      "trailing_20d": -0.03629,
+      "trailing_20d": -0.03603,
       "value": 0.5
     },
     "analog_next": {
@@ -340,8 +340,8 @@
       "rows": [
         {
           "label": "Calm Uptrend",
-          "share": 0.3,
-          "n": 9,
+          "share": 0.2667,
+          "n": 8,
           "base_rate": 0.4741
         },
         {
@@ -358,8 +358,8 @@
         },
         {
           "label": "Range",
-          "share": 0.1333,
-          "n": 4,
+          "share": 0.1667,
+          "n": 5,
           "base_rate": 0.1809
         },
         {
