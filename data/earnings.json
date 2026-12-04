@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "start": "2026-11-30",
  "end": "2026-12-11",
  "universe": 3765,
@@ -16,7 +16,7 @@
   "2026-12-11"
  ],
  "days_failed": [],
- "n": 107,
+ "n": 106,
  "earnings": [
   {
    "date": "2026-11-30",
@@ -75,7 +75,7 @@
    "eps": 0.79,
    "n_est": 12,
    "eps_ly": null,
-   "mcap": 135171351000.0,
+   "mcap": 141784138000.0,
    "quarter": "Oct/2026"
   },
   {
@@ -87,7 +87,7 @@
    "eps": 0.43,
    "n_est": 10,
    "eps_ly": null,
-   "mcap": 36771836000.0,
+   "mcap": 40621564000.0,
    "quarter": "Oct/2026"
   },
   {
@@ -99,7 +99,7 @@
    "eps": 2.14,
    "n_est": 8,
    "eps_ly": null,
-   "mcap": 32747204600.0,
+   "mcap": 34240421900.0,
    "quarter": "Oct/2026"
   },
   {
@@ -111,7 +111,7 @@
    "eps": 0.4,
    "n_est": 4,
    "eps_ly": null,
-   "mcap": 27476371500.0,
+   "mcap": 25725517800.0,
    "quarter": "Oct/2026"
   },
   {
@@ -123,20 +123,8 @@
    "eps": 1.07,
    "n_est": 2,
    "eps_ly": null,
-   "mcap": 26202034200.0,
+   "mcap": 25024485400.0,
    "quarter": "Sep/2026"
-  },
-  {
-   "date": "2026-12-01",
-   "ticker": "MDB",
-   "name": "MongoDB, Inc.",
-   "sector": "Technology",
-   "time": "",
-   "eps": 0.08,
-   "n_est": 9,
-   "eps_ly": null,
-   "mcap": 21808265200.0,
-   "quarter": "Oct/2026"
   },
   {
    "date": "2026-12-01",
@@ -147,7 +135,19 @@
    "eps": 1.03,
    "n_est": 6,
    "eps_ly": null,
-   "mcap": 21242325000.0,
+   "mcap": 21471393800.0,
+   "quarter": "Oct/2026"
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "MDB",
+   "name": "MongoDB, Inc.",
+   "sector": "Technology",
+   "time": "",
+   "eps": 0.08,
+   "n_est": 9,
+   "eps_ly": null,
+   "mcap": 20933939200.0,
    "quarter": "Oct/2026"
   },
   {
@@ -159,7 +159,7 @@
    "eps": -0.09,
    "n_est": 7,
    "eps_ly": null,
-   "mcap": 8948085800.0,
+   "mcap": 9004388400.0,
    "quarter": "Oct/2026"
   },
   {
@@ -171,7 +171,7 @@
    "eps": 0.96,
    "n_est": 4,
    "eps_ly": null,
-   "mcap": 8126962200.0,
+   "mcap": 8016485900.0,
    "quarter": "Oct/2026"
   },
   {
@@ -183,7 +183,7 @@
    "eps": 0.09,
    "n_est": 3,
    "eps_ly": null,
-   "mcap": 6796926500.0,
+   "mcap": 6635630100.0,
    "quarter": "Oct/2026"
   },
   {
@@ -195,20 +195,8 @@
    "eps": -0.03,
    "n_est": 1,
    "eps_ly": null,
-   "mcap": 6314281000.0,
+   "mcap": 6264167400.0,
    "quarter": "Sep/2026"
-  },
-  {
-   "date": "2026-12-01",
-   "ticker": "NCNO",
-   "name": "nCino, Inc.",
-   "sector": "Technology",
-   "time": "",
-   "eps": 0.16,
-   "n_est": 6,
-   "eps_ly": null,
-   "mcap": 2163595520.0,
-   "quarter": "Oct/2026"
   },
   {
    "date": "2026-12-01",
@@ -219,7 +207,7 @@
    "eps": 0.17,
    "n_est": 2,
    "eps_ly": null,
-   "mcap": 2158323710.0,
+   "mcap": 2130551170.0,
    "quarter": "Sep/2026"
   },
   {
@@ -231,7 +219,19 @@
    "eps": -0.17,
    "n_est": 3,
    "eps_ly": null,
-   "mcap": 2094663550.0,
+   "mcap": 2053001730.0,
+   "quarter": "Oct/2026"
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "NCNO",
+   "name": "nCino, Inc.",
+   "sector": "Technology",
+   "time": "",
+   "eps": 0.16,
+   "n_est": 6,
+   "eps_ly": null,
+   "mcap": 2019215360.0,
    "quarter": "Oct/2026"
   },
   {
@@ -431,10 +431,10 @@
    "ticker": "RY",
    "name": "Royal Bank of Canada",
    "sector": "Financials",
-   "time": "pre",
+   "time": "",
    "eps": 2.94,
    "n_est": 4,
-   "eps_ly": 2.76,
+   "eps_ly": null,
    "mcap": 260831789000.0,
    "quarter": "Oct/2026"
   },
@@ -443,10 +443,10 @@
    "ticker": "TD",
    "name": "The Toronto-Dominion Bank",
    "sector": "Financials",
-   "time": "pre",
+   "time": "",
    "eps": 1.76,
    "n_est": 3,
-   "eps_ly": 1.57,
+   "eps_ly": null,
    "mcap": 191584944000.0,
    "quarter": "Oct/2026"
   },
@@ -455,10 +455,10 @@
    "ticker": "CM",
    "name": "Canadian Imperial Bank of Commerce",
    "sector": "Financials",
-   "time": "pre",
+   "time": "",
    "eps": 1.73,
    "n_est": 3,
-   "eps_ly": 1.57,
+   "eps_ly": null,
    "mcap": 95649210000.0,
    "quarter": "Oct/2026"
   },
@@ -467,10 +467,10 @@
    "ticker": "VEEV",
    "name": "Veeva Systems Inc.",
    "sector": "Healthcare",
-   "time": "post",
+   "time": "",
    "eps": 1.68,
    "n_est": 7,
-   "eps_ly": 1.42,
+   "eps_ly": null,
    "mcap": 44071588000.0,
    "quarter": "Oct/2026"
   },
@@ -479,10 +479,10 @@
    "ticker": "KR",
    "name": "The Kroger Co.",
    "sector": "Consumer Staples",
-   "time": "pre",
+   "time": "",
    "eps": 1.16,
    "n_est": 9,
-   "eps_ly": 1.05,
+   "eps_ly": null,
    "mcap": 39534006000.0,
    "quarter": "Oct/2026"
   },
@@ -491,10 +491,10 @@
    "ticker": "DG",
    "name": "Dollar General Corporation",
    "sector": "Consumer Staples",
-   "time": "pre",
+   "time": "",
    "eps": 1.41,
    "n_est": 13,
-   "eps_ly": 1.28,
+   "eps_ly": null,
    "mcap": 29412630500.0,
    "quarter": "Oct/2026"
   },
@@ -503,10 +503,10 @@
    "ticker": "ULTA",
    "name": "Ulta Beauty, Inc.",
    "sector": "Consumer Discretionary",
-   "time": "post",
+   "time": "",
    "eps": 5.71,
    "n_est": 12,
-   "eps_ly": 5.14,
+   "eps_ly": null,
    "mcap": 27757295600.0,
    "quarter": "Oct/2026"
   },
@@ -515,10 +515,10 @@
    "ticker": "IOT",
    "name": "Samsara Inc.",
    "sector": "Technology",
-   "time": "post",
+   "time": "",
    "eps": 0.03,
    "n_est": 5,
-   "eps_ly": 0.01,
+   "eps_ly": null,
    "mcap": 24156215300.0,
    "quarter": "Oct/2026"
   },
@@ -527,10 +527,10 @@
    "ticker": "DOCU",
    "name": "DocuSign, Inc.",
    "sector": "Technology",
-   "time": "post",
+   "time": "",
    "eps": 0.53,
    "n_est": 7,
-   "eps_ly": 0.42,
+   "eps_ly": null,
    "mcap": 15157788700.0,
    "quarter": "Oct/2026"
   },
@@ -539,10 +539,10 @@
    "ticker": "BF-B",
    "name": "Brown-Forman Corporation",
    "sector": "Consumer Staples",
-   "time": "pre",
+   "time": "",
    "eps": 0.46,
    "n_est": 4,
-   "eps_ly": 0.47,
+   "eps_ly": null,
    "mcap": 13687920600.0,
    "quarter": "Oct/2026"
   },
@@ -551,10 +551,10 @@
    "ticker": "GWRE",
    "name": "Guidewire Software, Inc.",
    "sector": "Technology",
-   "time": "post",
+   "time": "",
    "eps": 0.36,
    "n_est": 7,
-   "eps_ly": 0.38,
+   "eps_ly": null,
    "mcap": 12642573300.0,
    "quarter": "Oct/2026"
   },
@@ -563,10 +563,10 @@
    "ticker": "HRL",
    "name": "Hormel Foods Corporation",
    "sector": "Consumer Staples",
-   "time": "pre",
+   "time": "",
    "eps": 0.38,
    "n_est": 5,
-   "eps_ly": 0.32,
+   "eps_ly": null,
    "mcap": 12146242600.0,
    "quarter": "Oct/2026"
   },
@@ -575,10 +575,10 @@
    "ticker": "COO",
    "name": "The Cooper Companies, Inc.",
    "sector": "Healthcare",
-   "time": "post",
+   "time": "",
    "eps": 1.07,
    "n_est": 7,
-   "eps_ly": 1.15,
+   "eps_ly": null,
    "mcap": 11321845800.0,
    "quarter": "Oct/2026"
   },
@@ -587,10 +587,10 @@
    "ticker": "S",
    "name": "SentinelOne, Inc.",
    "sector": "Technology",
-   "time": "post",
+   "time": "",
    "eps": -0.11,
    "n_est": 10,
-   "eps_ly": -0.13,
+   "eps_ly": null,
    "mcap": 8920499200.0,
    "quarter": "Oct/2026"
   },
@@ -599,10 +599,10 @@
    "ticker": "VSXY",
    "name": "Victorias Secret & Co.",
    "sector": "Consumer Discretionary",
-   "time": "pre",
+   "time": "",
    "eps": 0.05,
    "n_est": 4,
-   "eps_ly": -0.27,
+   "eps_ly": null,
    "mcap": 7707598800.0,
    "quarter": "Oct/2026"
   },
@@ -611,10 +611,10 @@
    "ticker": "TTAN",
    "name": "ServiceTitan, Inc.",
    "sector": "Technology",
-   "time": "post",
+   "time": "",
    "eps": -0.2,
    "n_est": 6,
-   "eps_ly": -0.31,
+   "eps_ly": null,
    "mcap": 7550542800.0,
    "quarter": "Oct/2026"
   },
@@ -623,10 +623,10 @@
    "ticker": "SAIC",
    "name": "Science Applications International Corporation",
    "sector": "Technology",
-   "time": "pre",
+   "time": "",
    "eps": 2.33,
    "n_est": 5,
-   "eps_ly": 2.58,
+   "eps_ly": null,
    "mcap": 6285064200.0,
    "quarter": "Oct/2026"
   },
@@ -635,10 +635,10 @@
    "ticker": "PATH",
    "name": "UiPath, Inc.",
    "sector": "Technology",
-   "time": "post",
+   "time": "",
    "eps": 0.1,
    "n_est": 4,
-   "eps_ly": 0.03,
+   "eps_ly": null,
    "mcap": 6201749500.0,
    "quarter": "Oct/2026"
   },
@@ -647,10 +647,10 @@
    "ticker": "AGX",
    "name": "Argan, Inc.",
    "sector": "Industrials",
-   "time": "post",
+   "time": "",
    "eps": 3.39,
    "n_est": 3,
-   "eps_ly": 2.17,
+   "eps_ly": null,
    "mcap": 4491513900.0,
    "quarter": "Oct/2026"
   },
@@ -659,10 +659,10 @@
    "ticker": "DOO",
    "name": "BRP Inc.",
    "sector": "Consumer Discretionary",
-   "time": "pre",
-   "eps": 0.56,
+   "time": "",
+   "eps": 0.57,
    "n_est": 4,
-   "eps_ly": 1.15,
+   "eps_ly": null,
    "mcap": 4419335700.0,
    "quarter": "Oct/2026"
   },
@@ -671,10 +671,10 @@
    "ticker": "PVH",
    "name": "PVH Corp.",
    "sector": "Consumer Discretionary",
-   "time": "pre",
+   "time": "",
    "eps": 2.6,
    "n_est": 3,
-   "eps_ly": 2.83,
+   "eps_ly": null,
    "mcap": 4354950100.0,
    "quarter": "Oct/2026"
   },
@@ -683,10 +683,10 @@
    "ticker": "IDT",
    "name": "IDT Corporation",
    "sector": "Communication Services",
-   "time": "post",
+   "time": "",
    "eps": 0.94,
    "n_est": 1,
-   "eps_ly": 0.88,
+   "eps_ly": null,
    "mcap": 1848842750.0,
    "quarter": "Oct/2026"
   },
@@ -695,34 +695,22 @@
    "ticker": "WLTH",
    "name": "Wealthfront Corporation",
    "sector": "Technology",
-   "time": "post",
+   "time": "",
    "eps": 0.09,
    "n_est": 1,
-   "eps_ly": 0.21,
+   "eps_ly": null,
    "mcap": 1616426110.0,
    "quarter": "Oct/2026"
-  },
-  {
-   "date": "2026-12-03",
-   "ticker": "HUBG",
-   "name": "Hub Group, Inc.",
-   "sector": "Industrials",
-   "time": "",
-   "eps": 0.26,
-   "n_est": 3,
-   "eps_ly": 0.49,
-   "mcap": 1341708030.0,
-   "quarter": "Sep/2026"
   },
   {
    "date": "2026-12-03",
    "ticker": "PD",
    "name": "PagerDuty, Inc.",
    "sector": "Technology",
-   "time": "post",
+   "time": "",
    "eps": 0.19,
    "n_est": 2,
-   "eps_ly": 0.15,
+   "eps_ly": null,
    "mcap": 1175815550.0,
    "quarter": "Oct/2026"
   },
@@ -731,10 +719,10 @@
    "ticker": "HOV",
    "name": "Hovnanian Enterprises, Inc.",
    "sector": "Consumer Discretionary",
-   "time": "pre",
+   "time": "",
    "eps": null,
-   "n_est": 3,
-   "eps_ly": 5.96,
+   "n_est": null,
+   "eps_ly": null,
    "mcap": 499677184.0,
    "quarter": "Oct/2026"
   },
@@ -743,10 +731,10 @@
    "ticker": "CSIQ",
    "name": "Canadian Solar Inc.",
    "sector": "Energy Transition",
-   "time": "pre",
+   "time": "",
    "eps": -1.05,
    "n_est": 3,
-   "eps_ly": -0.58,
+   "eps_ly": null,
    "mcap": 372313824.0,
    "quarter": "Sep/2026"
   },
@@ -755,10 +743,10 @@
    "ticker": "BBW",
    "name": "Build-A-Bear Workshop, Inc.",
    "sector": "Consumer Discretionary",
-   "time": "pre",
+   "time": "",
    "eps": 0.42,
    "n_est": 3,
-   "eps_ly": 0.62,
+   "eps_ly": null,
    "mcap": 331143712.0,
    "quarter": "Oct/2026"
   },
@@ -767,10 +755,10 @@
    "ticker": "CHPT",
    "name": "ChargePoint Holdings, Inc.",
    "sector": "nan",
-   "time": "post",
+   "time": "",
    "eps": -0.99,
    "n_est": 2,
-   "eps_ly": -1.98,
+   "eps_ly": null,
    "mcap": 237893872.0,
    "quarter": "Oct/2026"
   },
@@ -843,7 +831,7 @@
    "eps": 3.09,
    "n_est": 6,
    "eps_ly": 1.9,
-   "mcap": 81895924000.0,
+   "mcap": 81627628000.0,
    "quarter": "Oct/2026"
   },
   {
@@ -865,7 +853,7 @@
    "sector": "Industrials",
    "time": "pre",
    "eps": 1.16,
-   "n_est": 1,
+   "n_est": null,
    "eps_ly": null,
    "mcap": 34002290700.0,
    "quarter": "Oct/2026"
@@ -879,7 +867,7 @@
    "eps": 5.78,
    "n_est": 8,
    "eps_ly": 5.53,
-   "mcap": 25940863000.0,
+   "mcap": 26263525400.0,
    "quarter": "Oct/2026"
   },
   {
@@ -891,7 +879,7 @@
    "eps": 0.08,
    "n_est": 7,
    "eps_ly": 0.08,
-   "mcap": 13325077500.0,
+   "mcap": 15677233200.0,
    "quarter": "Oct/2026"
   },
   {
@@ -915,7 +903,7 @@
    "eps": 0.98,
    "n_est": 10,
    "eps_ly": 2.59,
-   "mcap": 10972278800.0,
+   "mcap": 10890972200.0,
    "quarter": "Oct/2026"
   },
   {
@@ -939,7 +927,7 @@
    "eps": -0.01,
    "n_est": 2,
    "eps_ly": -1.96,
-   "mcap": 7723775000.0,
+   "mcap": 7859188700.0,
    "quarter": "Oct/2026"
   },
   {
@@ -951,19 +939,7 @@
    "eps": 0.77,
    "n_est": 5,
    "eps_ly": 0.75,
-   "mcap": 5642040300.0,
-   "quarter": "Oct/2026"
-  },
-  {
-   "date": "2026-12-08",
-   "ticker": "BRZE",
-   "name": "Braze, Inc.",
-   "sector": "Technology",
-   "time": "post",
-   "eps": -0.22,
-   "n_est": 6,
-   "eps_ly": -0.29,
-   "mcap": 5293034500.0,
+   "mcap": 5541650400.0,
    "quarter": "Oct/2026"
   },
   {
@@ -975,7 +951,19 @@
    "eps": 0.46,
    "n_est": 7,
    "eps_ly": 0.44,
-   "mcap": 5270615000.0,
+   "mcap": 5522177500.0,
+   "quarter": "Oct/2026"
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "BRZE",
+   "name": "Braze, Inc.",
+   "sector": "Technology",
+   "time": "post",
+   "eps": -0.22,
+   "n_est": 6,
+   "eps_ly": -0.29,
+   "mcap": 5294170100.0,
    "quarter": "Oct/2026"
   },
   {
@@ -987,7 +975,7 @@
    "eps": 1.22,
    "n_est": 5,
    "eps_ly": 1.03,
-   "mcap": 4201527810.0,
+   "mcap": 4065438460.0,
    "quarter": "Oct/2026"
   },
   {
@@ -1059,7 +1047,7 @@
    "eps": 0.27,
    "n_est": 3,
    "eps_ly": 0.32,
-   "mcap": 1791680770.0,
+   "mcap": 1806529020.0,
    "quarter": "Sep/2026"
   },
   {
@@ -1071,7 +1059,7 @@
    "eps": 1.42,
    "n_est": 1,
    "eps_ly": 1.9,
-   "mcap": 1303445890.0,
+   "mcap": 1291869180.0,
    "quarter": "Oct/2026"
   },
   {
@@ -1081,7 +1069,7 @@
    "sector": "Semiconductors",
    "time": "post",
    "eps": 3.45,
-   "n_est": 10,
+   "n_est": 11,
    "eps_ly": 1.61,
    "mcap": 1624752650000.0,
    "quarter": "Oct/2026"
@@ -1105,7 +1093,7 @@
    "sector": "Consumer Discretionary",
    "time": "pre",
    "eps": 0.19,
-   "n_est": 8,
+   "n_est": 9,
    "eps_ly": 0.14,
    "mcap": 7958159400.0,
    "quarter": "Oct/2026"
@@ -1136,18 +1124,6 @@
   },
   {
    "date": "2026-12-09",
-   "ticker": "UEC",
-   "name": "Uranium Energy Corp.",
-   "sector": "Energy",
-   "time": "",
-   "eps": -0.09,
-   "n_est": 2,
-   "eps_ly": -0.02,
-   "mcap": 3161830140.0,
-   "quarter": "Oct/2026"
-  },
-  {
-   "date": "2026-12-09",
    "ticker": "PLAB",
    "name": "Photronics, Inc.",
    "sector": "Technology",
@@ -1156,6 +1132,18 @@
    "n_est": 1,
    "eps_ly": 0.6,
    "mcap": 1591448580.0,
+   "quarter": "Oct/2026"
+  },
+  {
+   "date": "2026-12-09",
+   "ticker": "FEIM",
+   "name": "Frequency Electronics, Inc.",
+   "sector": "Technology",
+   "time": "post",
+   "eps": null,
+   "n_est": 5,
+   "eps_ly": 0.18,
+   "mcap": 699507460.0,
    "quarter": "Oct/2026"
   },
   {
@@ -1188,7 +1176,7 @@
    "name": "Costco Wholesale Corporation",
    "sector": "Consumer Staples",
    "time": "post",
-   "eps": 4.89,
+   "eps": 4.88,
    "n_est": 11,
    "eps_ly": 4.34,
    "mcap": 483139486000.0,
@@ -1232,6 +1220,18 @@
   },
   {
    "date": "2026-12-10",
+   "ticker": "UEC",
+   "name": "Uranium Energy Corp.",
+   "sector": "Energy",
+   "time": "pre",
+   "eps": -0.09,
+   "n_est": 2,
+   "eps_ly": -0.02,
+   "mcap": 3161830140.0,
+   "quarter": "Oct/2026"
+  },
+  {
+   "date": "2026-12-10",
    "ticker": "RH",
    "name": "RH",
    "sector": "Consumer Discretionary",
@@ -1244,15 +1244,15 @@
   },
   {
    "date": "2026-12-10",
-   "ticker": "KMTS",
-   "name": "Kestra Medical Technologies, Ltd.",
-   "sector": "nan",
+   "ticker": "HUBG",
+   "name": "Hub Group, Inc.",
+   "sector": "Industrials",
    "time": "",
-   "eps": -0.61,
-   "n_est": 5,
-   "eps_ly": -0.62,
-   "mcap": 1676664580.0,
-   "quarter": "Oct/2026"
+   "eps": 0.26,
+   "n_est": 3,
+   "eps_ly": 0.49,
+   "mcap": 1341708030.0,
+   "quarter": "Sep/2026"
   },
   {
    "date": "2026-12-10",
@@ -1276,18 +1276,6 @@
    "n_est": 1,
    "eps_ly": -0.02,
    "mcap": 980747650.0,
-   "quarter": "Oct/2026"
-  },
-  {
-   "date": "2026-12-10",
-   "ticker": "FEIM",
-   "name": "Frequency Electronics, Inc.",
-   "sector": "Technology",
-   "time": "",
-   "eps": null,
-   "n_est": null,
-   "eps_ly": 0.18,
-   "mcap": 699507460.0,
    "quarter": "Oct/2026"
   },
   {
