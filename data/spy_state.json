@@ -185,22 +185,22 @@
   "measures": {
     "breadth": {
       "ma": 50,
-      "n": 3489,
-      "n_typical": 3496,
+      "n": 3492,
+      "n_typical": 3497,
       "days": 704,
       "asof": "2026-12-04",
-      "value": 0.4789,
+      "value": 0.4791,
       "range30": {
         "lo": 0.2961,
-        "hi": 0.5604
+        "hi": 0.5605
       },
       "range90": {
-        "lo": 0.2547,
+        "lo": 0.2546,
         "hi": 0.6844
       },
-      "pct_rank": 0.2543,
+      "pct_rank": 0.2557,
       "history": [
-        0.4547,
+        0.4548,
         0.5462,
         0.5212,
         0.545,
@@ -219,7 +219,7 @@
         0.4514,
         0.4681,
         0.4767,
-        0.4789
+        0.4791
       ]
     },
     "persistence": {
@@ -262,7 +262,7 @@
           "label": "Calm Uptrend",
           "share": 0.2586,
           "n": 98,
-          "base_rate": 0.3826
+          "base_rate": 0.3827
         },
         {
           "label": "Bull Trend",
@@ -292,7 +292,7 @@
           "label": "Range",
           "share": 0.0633,
           "n": 24,
-          "base_rate": 0.1664
+          "base_rate": 0.1663
         },
         {
           "label": "Recovery",
