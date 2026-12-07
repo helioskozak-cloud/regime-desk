@@ -1,8 +1,8 @@
 {
-  "ret_5d": -0.01345,
-  "ret_20d": -0.01663,
-  "vol_20d": 0.01754,
-  "drawdown_60d": -0.07192,
+  "ret_5d": -0.01824,
+  "ret_20d": -0.02141,
+  "vol_20d": 0.01766,
+  "drawdown_60d": -0.07642,
   "history": [
     {
       "ret_5d": 0.00078,
@@ -119,48 +119,48 @@
       "drawdown_60d": -0.06547
     },
     {
-      "ret_5d": -0.01345,
-      "ret_20d": -0.01663,
-      "vol_20d": 0.01754,
-      "drawdown_60d": -0.07192
+      "ret_5d": -0.01824,
+      "ret_20d": -0.02141,
+      "vol_20d": 0.01766,
+      "drawdown_60d": -0.07642
     }
   ],
   "regime_streak": 6,
   "analog_matches": [
     {
-      "date": "2025-04-02",
-      "regime": "Drifting Lower",
-      "spy_ret_20d": -0.0107,
-      "breadth": 0.3488,
-      "distance": 1.1274
+      "date": "2025-04-01",
+      "regime": "Correction",
+      "spy_ret_20d": -0.0115,
+      "breadth": 0.3166,
+      "distance": 1.0853
     },
     {
       "date": "2024-08-08",
       "regime": "Drifting Lower",
       "spy_ret_20d": 0.0183,
       "breadth": 0.4697,
-      "distance": 1.3324
+      "distance": 1.2711
     },
     {
       "date": "2026-03-31",
       "regime": "Drifting Lower",
       "spy_ret_20d": 0.0942,
       "breadth": 0.2503,
-      "distance": 1.4711
+      "distance": 1.5703
     },
     {
-      "date": "2025-05-08",
-      "regime": "Recovery",
-      "spy_ret_20d": 0.0603,
-      "breadth": 0.6378,
-      "distance": 1.8056
+      "date": "2026-06-26",
+      "regime": "Drifting Lower",
+      "spy_ret_20d": 0.0139,
+      "breadth": 0.631,
+      "distance": 2.0293
     },
     {
       "date": "2025-01-10",
       "regime": "Drifting Lower",
       "spy_ret_20d": 0.042,
       "breadth": 0.2503,
-      "distance": 1.8984
+      "distance": 2.0372
     }
   ],
   "analog_forward": {
@@ -175,30 +175,30 @@
       "p90": 0.0514
     },
     "value": {
-      "p10": -0.0622,
-      "p25": -0.029,
-      "p50": 0.0065,
-      "p75": 0.0418,
+      "p10": -0.0823,
+      "p25": -0.0361,
+      "p50": -0.001,
+      "p75": 0.0451,
       "p90": 0.0763
     }
   },
   "measures": {
     "breadth": {
       "ma": 50,
-      "n": 3159,
-      "n_typical": 3495,
+      "n": 3490,
+      "n_typical": 3494,
       "days": 703,
       "asof": "2026-12-07",
-      "value": 0.4742,
+      "value": 0.4441,
       "range30": {
         "lo": 0.2963,
-        "hi": 0.5608
+        "hi": 0.5607
       },
       "range90": {
         "lo": 0.2545,
         "hi": 0.6845
       },
-      "pct_rank": 0.2475,
+      "pct_rank": 0.2119,
       "history": [
         0.5465,
         0.5215,
@@ -219,7 +219,7 @@
         0.4687,
         0.4773,
         0.4787,
-        0.4742
+        0.4441
       ]
     },
     "persistence": {
@@ -330,13 +330,13 @@
       "spells": 119,
       "base_days": 8466,
       "base_rate": 0.4554,
-      "trailing_20d": -0.01571,
+      "trailing_20d": -0.02143,
       "value": 0.5
     },
     "analog_next": {
       "horizon": 20,
       "analogs": 30,
-      "episodes": 6,
+      "episodes": 7,
       "rows": [
         {
           "label": "High Volatility",
@@ -363,10 +363,10 @@
           "base_rate": 0.0239
         },
         {
-          "label": "Range",
+          "label": "Deep Correction",
           "share": 0.0667,
           "n": 2,
-          "base_rate": 0.1812
+          "base_rate": 0.0042
         },
         {
           "label": "Drifting Lower",
@@ -375,10 +375,10 @@
           "base_rate": 0.1348
         },
         {
-          "label": "Deep Correction",
+          "label": "Range",
           "share": 0.0333,
           "n": 1,
-          "base_rate": 0.0042
+          "base_rate": 0.1812
         }
       ],
       "value": "High Volatility"
