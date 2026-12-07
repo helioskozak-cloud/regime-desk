@@ -1,8 +1,8 @@
 {
-  "ret_5d": -0.01824,
-  "ret_20d": -0.02141,
-  "vol_20d": 0.01766,
-  "drawdown_60d": -0.07642,
+  "ret_5d": -0.01607,
+  "ret_20d": -0.01924,
+  "vol_20d": 0.0176,
+  "drawdown_60d": -0.07438,
   "history": [
     {
       "ret_5d": 0.00078,
@@ -119,10 +119,10 @@
       "drawdown_60d": -0.06547
     },
     {
-      "ret_5d": -0.01824,
-      "ret_20d": -0.02141,
-      "vol_20d": 0.01766,
-      "drawdown_60d": -0.07642
+      "ret_5d": -0.01607,
+      "ret_20d": -0.01924,
+      "vol_20d": 0.0176,
+      "drawdown_60d": -0.07438
     }
   ],
   "regime_streak": 6,
@@ -131,74 +131,74 @@
       "date": "2025-04-01",
       "regime": "Correction",
       "spy_ret_20d": -0.0115,
-      "breadth": 0.3166,
-      "distance": 1.0853
+      "breadth": 0.3164,
+      "distance": 1.1334
     },
     {
       "date": "2024-08-08",
       "regime": "Drifting Lower",
       "spy_ret_20d": 0.0183,
-      "breadth": 0.4697,
-      "distance": 1.2711
+      "breadth": 0.4695,
+      "distance": 1.2879
     },
     {
       "date": "2026-03-31",
       "regime": "Drifting Lower",
       "spy_ret_20d": 0.0942,
-      "breadth": 0.2503,
-      "distance": 1.5703
+      "breadth": 0.2501,
+      "distance": 1.5159
     },
     {
-      "date": "2026-06-26",
-      "regime": "Drifting Lower",
-      "spy_ret_20d": 0.0139,
-      "breadth": 0.631,
-      "distance": 2.0293
+      "date": "2025-05-08",
+      "regime": "Recovery",
+      "spy_ret_20d": 0.0603,
+      "breadth": 0.6377,
+      "distance": 1.9433
     },
     {
       "date": "2025-01-10",
       "regime": "Drifting Lower",
       "spy_ret_20d": 0.042,
-      "breadth": 0.2503,
-      "distance": 2.0372
+      "breadth": 0.2504,
+      "distance": 1.967
     }
   ],
   "analog_forward": {
     "horizon": 20,
     "analogs": 30,
-    "base_days": 712,
+    "base_days": 711,
     "base": {
-      "p10": -0.0337,
-      "p25": -0.0069,
-      "p50": 0.0172,
+      "p10": -0.0338,
+      "p25": -0.007,
+      "p50": 0.0171,
       "p75": 0.0338,
       "p90": 0.0514
     },
     "value": {
-      "p10": -0.0823,
-      "p25": -0.0361,
-      "p50": -0.001,
-      "p75": 0.0451,
-      "p90": 0.0763
+      "p10": -0.0622,
+      "p25": -0.029,
+      "p50": 0.0103,
+      "p75": 0.0422,
+      "p90": 0.0617
     }
   },
   "measures": {
     "breadth": {
       "ma": 50,
-      "n": 3490,
+      "n": 3487,
       "n_typical": 3494,
-      "days": 703,
+      "days": 702,
       "asof": "2026-12-07",
-      "value": 0.4441,
+      "value": 0.4425,
       "range30": {
         "lo": 0.2963,
         "hi": 0.5607
       },
       "range90": {
         "lo": 0.2545,
-        "hi": 0.6845
+        "hi": 0.6844
       },
-      "pct_rank": 0.2119,
+      "pct_rank": 0.2123,
       "history": [
         0.5465,
         0.5215,
@@ -219,7 +219,7 @@
         0.4687,
         0.4773,
         0.4787,
-        0.4441
+        0.4425
       ]
     },
     "persistence": {
@@ -262,7 +262,7 @@
           "label": "Calm Uptrend",
           "share": 0.2586,
           "n": 98,
-          "base_rate": 0.3827
+          "base_rate": 0.3826
         },
         {
           "label": "Bull Trend",
@@ -292,7 +292,7 @@
           "label": "Range",
           "share": 0.0633,
           "n": 24,
-          "base_rate": 0.1662
+          "base_rate": 0.1664
         },
         {
           "label": "Recovery",
@@ -330,7 +330,7 @@
       "spells": 119,
       "base_days": 8466,
       "base_rate": 0.4554,
-      "trailing_20d": -0.02143,
+      "trailing_20d": -0.01924,
       "value": 0.5
     },
     "analog_next": {
@@ -346,15 +346,15 @@
         },
         {
           "label": "Calm Uptrend",
-          "share": 0.2333,
-          "n": 7,
-          "base_rate": 0.4733
+          "share": 0.3,
+          "n": 9,
+          "base_rate": 0.4726
         },
         {
           "label": "Bull Trend",
-          "share": 0.2333,
-          "n": 7,
-          "base_rate": 0.1039
+          "share": 0.2,
+          "n": 6,
+          "base_rate": 0.1041
         },
         {
           "label": "Correction",
@@ -363,22 +363,22 @@
           "base_rate": 0.0239
         },
         {
-          "label": "Deep Correction",
-          "share": 0.0667,
-          "n": 2,
-          "base_rate": 0.0042
-        },
-        {
           "label": "Drifting Lower",
           "share": 0.0333,
           "n": 1,
-          "base_rate": 0.1348
+          "base_rate": 0.135
+        },
+        {
+          "label": "Deep Correction",
+          "share": 0.0333,
+          "n": 1,
+          "base_rate": 0.0042
         },
         {
           "label": "Range",
           "share": 0.0333,
           "n": 1,
-          "base_rate": 0.1812
+          "base_rate": 0.1814
         }
       ],
       "value": "High Volatility"
