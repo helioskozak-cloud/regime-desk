@@ -400,13 +400,13 @@
   },
   {
    "ttm": {
-    "date": "2026-12-07",
-    "from": "2025-12-05",
+    "date": "2026-12-08",
+    "from": "2025-12-08",
     "n": 496,
     "pct_doubled": 1.41,
-    "pct_halved": 2.42,
-    "median_ret": 12.71,
-    "sp500_ret": 5.13
+    "pct_halved": 2.22,
+    "median_ret": 13.31,
+    "sp500_ret": 5.94
    },
    "ttm_path": [
     {
@@ -851,13 +851,13 @@
      "sp500_ret": 6.42
     },
     {
-     "date": "2026-12-07",
-     "from": "2025-12-05",
+     "date": "2026-12-08",
+     "from": "2025-12-08",
      "n": 496,
      "pct_doubled": 1.41,
-     "pct_halved": 2.42,
-     "median_ret": 12.71,
-     "sp500_ret": 5.13
+     "pct_halved": 2.22,
+     "median_ret": 13.31,
+     "sp500_ret": 5.94
     }
    ],
    "spx": [
@@ -1796,6 +1796,10 @@
     [
      "2026-12-07",
      7222.54
+    ],
+    [
+     "2026-12-08",
+     7253.27
     ]
    ],
    "path": [
@@ -2143,11 +2147,11 @@
      "sp500_ret": 6.6
     },
     {
-     "date": "2026-12-07",
-     "pct_doubled": 2.02,
-     "pct_halved": 2.42,
-     "median_ret": 11.69,
-     "sp500_ret": 5.51
+     "date": "2026-12-08",
+     "pct_doubled": 1.81,
+     "pct_halved": 2.02,
+     "median_ret": 11.53,
+     "sp500_ret": 5.96
     }
    ],
    "year": 2026,
@@ -2155,28 +2159,28 @@
    "n_members": 503,
    "n_with_data": 496,
    "coverage_pct": 98.6,
-   "pct_doubled": 2.02,
-   "pct_halved": 2.42,
-   "n_doubled": 10,
-   "n_halved": 12,
-   "pct_up50": 7.86,
-   "pct_down30": 6.45,
-   "median_ret": 11.69,
-   "sp500_ret": 5.51,
-   "nasdaq_ret": 2.51,
+   "pct_doubled": 1.81,
+   "pct_halved": 2.02,
+   "n_doubled": 9,
+   "n_halved": 10,
+   "pct_up50": 8.27,
+   "pct_down30": 6.25,
+   "median_ret": 11.53,
+   "sp500_ret": 5.96,
+   "nasdaq_ret": 3.13,
    "top5": {
-    "MRNA": 7.762,
+    "MRNA": 7.592,
     "SNDK": 2.061,
-    "DELL": 1.682,
-    "PANW": 1.471,
-    "MU": 1.378
+    "DELL": 1.721,
+    "PANW": 1.521,
+    "MU": 1.387
    },
    "bottom5": {
-    "TTD": -0.626,
-    "FICO": -0.614,
-    "FIS": -0.6,
-    "INTU": -0.581,
-    "RDDT": -0.58
+    "TTD": -0.62,
+    "FICO": -0.615,
+    "FIS": -0.598,
+    "RDDT": -0.581,
+    "COIN": -0.567
    }
   }
  ]
