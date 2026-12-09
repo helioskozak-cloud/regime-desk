@@ -16,7 +16,7 @@
   "2026-12-18"
  ],
  "days_failed": [],
- "n": 74,
+ "n": 73,
  "earnings": [
   {
    "date": "2026-12-07",
@@ -44,25 +44,13 @@
   },
   {
    "date": "2026-12-08",
-   "ticker": "BHP",
-   "name": "BHP Group Limited",
-   "sector": "Materials",
-   "time": "",
-   "eps": null,
-   "n_est": 1,
-   "eps_ly": null,
-   "mcap": 192567886000.0,
-   "quarter": "Sep/2026"
-  },
-  {
-   "date": "2026-12-08",
    "ticker": "SNPS",
    "name": "Synopsys, Inc.",
    "sector": "Technology",
-   "time": "post",
+   "time": "",
    "eps": 3.09,
    "n_est": 6,
-   "eps_ly": 1.9,
+   "eps_ly": null,
    "mcap": 76635496000.0,
    "quarter": "Oct/2026"
   },
@@ -71,22 +59,34 @@
    "ticker": "AZO",
    "name": "AutoZone, Inc.",
    "sector": "Consumer Discretionary",
-   "time": "pre",
+   "time": "",
    "eps": 36.06,
    "n_est": 10,
-   "eps_ly": 31.04,
+   "eps_ly": null,
    "mcap": 52098347000.0,
    "quarter": "Nov/2026"
+  },
+  {
+   "date": "2026-12-08",
+   "ticker": "SUNB",
+   "name": "Sunbelt Rentals Holdings, Inc.",
+   "sector": "Industrials",
+   "time": "",
+   "eps": 1.16,
+   "n_est": 1,
+   "eps_ly": null,
+   "mcap": 33043441700.0,
+   "quarter": "Oct/2026"
   },
   {
    "date": "2026-12-08",
    "ticker": "CASY",
    "name": "Casey's General Stores, Inc.",
    "sector": "Consumer Discretionary",
-   "time": "post",
+   "time": "",
    "eps": 5.78,
    "n_est": 8,
-   "eps_ly": 5.53,
+   "eps_ly": null,
    "mcap": 26557728800.0,
    "quarter": "Oct/2026"
   },
@@ -95,10 +95,10 @@
    "ticker": "SAIL",
    "name": "SailPoint, Inc.",
    "sector": "Technology",
-   "time": "pre",
+   "time": "",
    "eps": 0.08,
    "n_est": 7,
-   "eps_ly": 0.08,
+   "eps_ly": null,
    "mcap": 13456387100.0,
    "quarter": "Oct/2026"
   },
@@ -107,10 +107,10 @@
    "ticker": "GME",
    "name": "GameStop Corp.",
    "sector": "Consumer Discretionary",
-   "time": "pre",
+   "time": "",
    "eps": 0.2,
    "n_est": 1,
-   "eps_ly": 0.24,
+   "eps_ly": null,
    "mcap": 12965675000.0,
    "quarter": "Oct/2026"
   },
@@ -119,10 +119,10 @@
    "ticker": "LULU",
    "name": "lululemon athletica inc.",
    "sector": "Consumer Discretionary",
-   "time": "post",
+   "time": "",
    "eps": 0.99,
    "n_est": 10,
-   "eps_ly": 2.59,
+   "eps_ly": null,
    "mcap": 10231009300.0,
    "quarter": "Oct/2026"
   },
@@ -131,10 +131,10 @@
    "ticker": "NAVN",
    "name": "Navan, Inc.",
    "sector": "Technology",
-   "time": "post",
+   "time": "",
    "eps": -0.01,
    "n_est": 2,
-   "eps_ly": -1.96,
+   "eps_ly": null,
    "mcap": 7606590500.0,
    "quarter": "Oct/2026"
   },
@@ -143,10 +143,10 @@
    "ticker": "CNM",
    "name": "Core & Main, Inc.",
    "sector": "Industrials",
-   "time": "pre",
+   "time": "",
    "eps": 0.86,
    "n_est": 2,
-   "eps_ly": 0.72,
+   "eps_ly": null,
    "mcap": 7358785000.0,
    "quarter": "Oct/2026"
   },
@@ -155,10 +155,10 @@
    "ticker": "OLLI",
    "name": "Ollie's Bargain Outlet Holdings, Inc.",
    "sector": "Consumer Staples",
-   "time": "pre",
+   "time": "",
    "eps": 0.77,
    "n_est": 5,
-   "eps_ly": 0.75,
+   "eps_ly": null,
    "mcap": 5496504300.0,
    "quarter": "Oct/2026"
   },
@@ -167,10 +167,10 @@
    "ticker": "BRZE",
    "name": "Braze, Inc.",
    "sector": "Technology",
-   "time": "post",
+   "time": "",
    "eps": -0.22,
    "n_est": 6,
-   "eps_ly": -0.29,
+   "eps_ly": null,
    "mcap": 5293034500.0,
    "quarter": "Oct/2026"
   },
@@ -179,10 +179,10 @@
    "ticker": "AVAV",
    "name": "AeroVironment, Inc.",
    "sector": "Defense",
-   "time": "post",
+   "time": "",
    "eps": 0.46,
    "n_est": 7,
-   "eps_ly": 0.44,
+   "eps_ly": null,
    "mcap": 5061233700.0,
    "quarter": "Oct/2026"
   },
@@ -191,10 +191,10 @@
    "ticker": "KFY",
    "name": "Korn Ferry",
    "sector": "Industrials",
-   "time": "pre",
+   "time": "",
    "eps": 1.36,
    "n_est": 1,
-   "eps_ly": 1.33,
+   "eps_ly": null,
    "mcap": 3940785920.0,
    "quarter": "Oct/2026"
   },
@@ -203,10 +203,10 @@
    "ticker": "ASO",
    "name": "Academy Sports and Outdoors, Inc.",
    "sector": "Consumer Discretionary",
-   "time": "pre",
+   "time": "",
    "eps": 1.22,
    "n_est": 5,
-   "eps_ly": 1.03,
+   "eps_ly": null,
    "mcap": 3819738620.0,
    "quarter": "Oct/2026"
   },
@@ -215,10 +215,10 @@
    "ticker": "THO",
    "name": "THOR Industries, Inc.",
    "sector": "Consumer Discretionary",
-   "time": "pre",
+   "time": "",
    "eps": 0.17,
    "n_est": 6,
-   "eps_ly": 0.41,
+   "eps_ly": null,
    "mcap": 3797413120.0,
    "quarter": "Oct/2026"
   },
@@ -227,10 +227,10 @@
    "ticker": "BRC",
    "name": "Brady Corporation",
    "sector": "Industrials",
-   "time": "pre",
+   "time": "",
    "eps": null,
    "n_est": null,
-   "eps_ly": 1.21,
+   "eps_ly": null,
    "mcap": 3613115390.0,
    "quarter": "Oct/2026"
   },
@@ -239,10 +239,10 @@
    "ticker": "UNFI",
    "name": "United Natural Foods, Inc.",
    "sector": "Consumer Staples",
-   "time": "pre",
+   "time": "",
    "eps": 0.67,
    "n_est": 2,
-   "eps_ly": 0.56,
+   "eps_ly": null,
    "mcap": 2933986820.0,
    "quarter": "Oct/2026"
   },
@@ -251,34 +251,22 @@
    "ticker": "WLY",
    "name": "John Wiley & Sons, Inc.",
    "sector": "Communication Services",
-   "time": "pre",
+   "time": "",
    "eps": 1.24,
    "n_est": 1,
-   "eps_ly": 1.1,
+   "eps_ly": null,
    "mcap": 2388427010.0,
    "quarter": "Oct/2026"
-  },
-  {
-   "date": "2026-12-08",
-   "ticker": "DRVN",
-   "name": "Driven Brands Holdings Inc.",
-   "sector": "Consumer Discretionary",
-   "time": "",
-   "eps": 0.26,
-   "n_est": 2,
-   "eps_ly": 0.32,
-   "mcap": 1826326530.0,
-   "quarter": "Sep/2026"
   },
   {
    "date": "2026-12-08",
    "ticker": "GIII",
    "name": "G-III Apparel Group, LTD.",
    "sector": "Consumer Discretionary",
-   "time": "pre",
+   "time": "",
    "eps": 1.42,
    "n_est": 1,
-   "eps_ly": 1.9,
+   "eps_ly": null,
    "mcap": 1242132480.0,
    "quarter": "Oct/2026"
   },
@@ -487,18 +475,6 @@
    "quarter": "Oct/2026"
   },
   {
-   "date": "2026-12-10",
-   "ticker": "UROY",
-   "name": "Uranium Royalty Corp.",
-   "sector": "Energy",
-   "time": "",
-   "eps": -0.01,
-   "n_est": 1,
-   "eps_ly": -0.02,
-   "mcap": 954342850.0,
-   "quarter": "Oct/2026"
-  },
-  {
    "date": "2026-12-11",
    "ticker": "SIDU",
    "name": "Sidus Space, Inc.",
@@ -507,7 +483,7 @@
    "eps": null,
    "n_est": 1,
    "eps_ly": -0.24,
-   "mcap": 106286592.0,
+   "mcap": 96174184.0,
    "quarter": "Sep/2026"
   },
   {
@@ -519,7 +495,7 @@
    "eps": null,
    "n_est": 1,
    "eps_ly": -0.88,
-   "mcap": 19976638.0,
+   "mcap": 19178352.0,
    "quarter": "Sep/2026"
   },
   {
@@ -564,7 +540,7 @@
    "name": "Dave & Buster's Entertainment, ",
    "sector": "Communication Services",
    "time": "post",
-   "eps": -1.46,
+   "eps": -1.5,
    "n_est": 2,
    "eps_ly": -1.14,
    "mcap": 198534672.0,
@@ -584,6 +560,42 @@
   },
   {
    "date": "2026-12-15",
+   "ticker": "BHP",
+   "name": "BHP Group Limited",
+   "sector": "Materials",
+   "time": "",
+   "eps": null,
+   "n_est": null,
+   "eps_ly": null,
+   "mcap": 192486670000.0,
+   "quarter": "Sep/2026"
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "HEI",
+   "name": "HEICO Corporation",
+   "sector": "Industrials",
+   "time": "post",
+   "eps": 1.62,
+   "n_est": 6,
+   "eps_ly": 1.33,
+   "mcap": 49929732000.0,
+   "quarter": "Oct/2026"
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "HEI-A",
+   "name": "HEICO Corporation",
+   "sector": "Industrials",
+   "time": "post",
+   "eps": null,
+   "n_est": 3,
+   "eps_ly": 1.33,
+   "mcap": 49929732000.0,
+   "quarter": "Oct/2026"
+  },
+  {
+   "date": "2026-12-15",
    "ticker": "NDSN",
    "name": "Nordson Corporation",
    "sector": "Industrials",
@@ -591,7 +603,7 @@
    "eps": 3.46,
    "n_est": 4,
    "eps_ly": 3.03,
-   "mcap": 18269392900.0,
+   "mcap": 18493859800.0,
    "quarter": "Oct/2026"
   },
   {
@@ -603,8 +615,20 @@
    "eps": 0.7,
    "n_est": 2,
    "eps_ly": 0.65,
-   "mcap": 2795488510.0,
+   "mcap": 2816177660.0,
    "quarter": "Nov/2026"
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "DRVN",
+   "name": "Driven Brands Holdings Inc.",
+   "sector": "Consumer Discretionary",
+   "time": "",
+   "eps": 0.26,
+   "n_est": 2,
+   "eps_ly": 0.32,
+   "mcap": 1824676740.0,
+   "quarter": "Sep/2026"
   },
   {
    "date": "2026-12-16",
@@ -615,7 +639,7 @@
    "eps": 3.54,
    "n_est": 3,
    "eps_ly": 2.3,
-   "mcap": 24348313600.0,
+   "mcap": 24291678200.0,
    "quarter": "Nov/2026"
   },
   {
@@ -627,7 +651,7 @@
    "eps": 1.44,
    "n_est": 7,
    "eps_ly": 2.03,
-   "mcap": 18691821600.0,
+   "mcap": 18156546000.0,
    "quarter": "Nov/2026"
   },
   {
@@ -639,7 +663,7 @@
    "eps": 0.97,
    "n_est": 4,
    "eps_ly": 0.91,
-   "mcap": 10098689000.0,
+   "mcap": 10011598800.0,
    "quarter": "Oct/2026"
   },
   {
@@ -651,7 +675,7 @@
    "eps": 1.24,
    "n_est": 3,
    "eps_ly": 0.88,
-   "mcap": 3221457920.0,
+   "mcap": 3232008700.0,
    "quarter": "Oct/2026"
   },
   {
@@ -663,7 +687,7 @@
    "eps": 0.34,
    "n_est": 3,
    "eps_ly": 0.36,
-   "mcap": 1887023100.0,
+   "mcap": 1883431680.0,
    "quarter": "Nov/2026"
   },
   {
@@ -685,7 +709,7 @@
    "sector": "Technology",
    "time": "pre",
    "eps": 3.9,
-   "n_est": 7,
+   "n_est": 8,
    "eps_ly": 3.94,
    "mcap": 165809816000.0,
    "quarter": "Nov/2026"
@@ -713,30 +737,6 @@
    "eps_ly": 0.53,
    "mcap": 50782708000.0,
    "quarter": "Nov/2026"
-  },
-  {
-   "date": "2026-12-17",
-   "ticker": "HEI",
-   "name": "HEICO Corporation",
-   "sector": "Industrials",
-   "time": "",
-   "eps": 1.62,
-   "n_est": 6,
-   "eps_ly": 1.33,
-   "mcap": 49409835000.0,
-   "quarter": "Oct/2026"
-  },
-  {
-   "date": "2026-12-17",
-   "ticker": "HEI-A",
-   "name": "HEICO Corporation",
-   "sector": "Industrials",
-   "time": "",
-   "eps": null,
-   "n_est": null,
-   "eps_ly": 1.33,
-   "mcap": 49409835000.0,
-   "quarter": "Oct/2026"
   },
   {
    "date": "2026-12-17",
@@ -768,7 +768,7 @@
    "name": "CarMax, Inc.",
    "sector": "Consumer Discretionary",
    "time": "pre",
-   "eps": 0.41,
+   "eps": 0.4,
    "n_est": 9,
    "eps_ly": 0.51,
    "mcap": 7064493600.0,
@@ -836,26 +836,14 @@
   },
   {
    "date": "2026-12-18",
-   "ticker": "PAYX",
-   "name": "Paychex, Inc.",
-   "sector": "Technology",
-   "time": "",
-   "eps": 1.29,
-   "n_est": 7,
-   "eps_ly": 1.26,
-   "mcap": 41265254000.0,
-   "quarter": "Nov/2026"
-  },
-  {
-   "date": "2026-12-18",
    "ticker": "CCL",
    "name": "Carnival Corporation & plc",
    "sector": "Consumer Discretionary",
    "time": "",
-   "eps": 0.22,
+   "eps": 0.23,
    "n_est": 7,
    "eps_ly": 0.34,
-   "mcap": 38213820000.0,
+   "mcap": 39007142000.0,
    "quarter": "Nov/2026"
   },
   {
@@ -867,7 +855,7 @@
    "eps": 2.28,
    "n_est": 11,
    "eps_ly": 2.08,
-   "mcap": 26966556700.0,
+   "mcap": 27109115900.0,
    "quarter": "Nov/2026"
   },
   {
@@ -879,7 +867,7 @@
    "eps": 0.87,
    "n_est": 5,
    "eps_ly": 0.69,
-   "mcap": 7295474700.0,
+   "mcap": 7040580600.0,
    "quarter": "Nov/2026"
   },
   {
@@ -891,7 +879,7 @@
    "eps": 0.3,
    "n_est": 4,
    "eps_ly": 0.38,
-   "mcap": 854287870.0,
+   "mcap": 820685890.0,
    "quarter": "Nov/2026"
   },
   {
@@ -903,7 +891,7 @@
    "eps": -0.08,
    "n_est": 3,
    "eps_ly": -0.22,
-   "mcap": 103635624.0,
+   "mcap": 102345352.0,
    "quarter": "Sep/2026"
   }
  ]
