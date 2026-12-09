@@ -131,28 +131,28 @@
       "date": "2024-08-08",
       "regime": "Drifting Lower",
       "spy_ret_20d": 0.0183,
-      "breadth": 0.4697,
+      "breadth": 0.4694,
       "distance": 0.8096
     },
     {
       "date": "2025-03-31",
       "regime": "Correction",
       "spy_ret_20d": -0.0091,
-      "breadth": 0.3021,
+      "breadth": 0.3018,
       "distance": 0.9685
     },
     {
       "date": "2026-03-31",
       "regime": "Drifting Lower",
       "spy_ret_20d": 0.0942,
-      "breadth": 0.2501,
+      "breadth": 0.2499,
       "distance": 1.2931
     },
     {
       "date": "2025-01-13",
       "regime": "Drifting Lower",
       "spy_ret_20d": 0.0411,
-      "breadth": 0.2422,
+      "breadth": 0.2425,
       "distance": 1.7036
     },
     {
@@ -185,21 +185,27 @@
   "measures": {
     "breadth": {
       "ma": 50,
-      "n": 3484,
+      "n": 3497,
       "n_typical": 3494,
-      "days": 702,
-      "asof": "2026-12-08",
-      "value": 0.4331,
+      "days": 701,
+      "withheld": {
+        "date": "2026-12-08",
+        "n": 1860,
+        "reason": "it measured 1860 names against a typical 3494 \u2014 it had not finished loading"
+      },
+      "asof": "2026-12-07",
+      "value": 0.4412,
       "range30": {
         "lo": 0.2957,
         "hi": 0.5598
       },
       "range90": {
         "lo": 0.2548,
-        "hi": 0.6844
+        "hi": 0.6841
       },
-      "pct_rank": 0.2023,
+      "pct_rank": 0.2111,
       "history": [
+        0.5456,
         0.5206,
         0.5445,
         0.4868,
@@ -218,8 +224,7 @@
         0.4681,
         0.4767,
         0.4781,
-        0.4412,
-        0.4331
+        0.4412
       ]
     },
     "persistence": {
@@ -262,7 +267,7 @@
           "label": "Calm Uptrend",
           "share": 0.2579,
           "n": 98,
-          "base_rate": 0.3825
+          "base_rate": 0.3826
         },
         {
           "label": "Bull Trend",
@@ -292,7 +297,7 @@
           "label": "Range",
           "share": 0.0632,
           "n": 24,
-          "base_rate": 0.1663
+          "base_rate": 0.1662
         },
         {
           "label": "Recovery",
