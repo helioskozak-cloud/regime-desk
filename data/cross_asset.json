@@ -17,16 +17,16 @@
     {
       "name": "10Y+ Treasuries",
       "asset": "TLT",
-      "value": "+0.2% (20d)",
+      "value": "+0.6% (20d)",
       "signal": "neutral",
-      "context": "20d ret +0.2% \u2014 range-bound rates"
+      "context": "20d ret +0.6% \u2014 range-bound rates"
     },
     {
       "name": "High-Yield Credit",
       "asset": "HYG",
-      "value": "-1.1% (20d)",
+      "value": "-0.6% (20d)",
       "signal": "neutral",
-      "context": "20d ret -1.1% \u2014 spread widening = credit stress"
+      "context": "20d ret -0.6% \u2014 stable credit"
     },
     {
       "name": "Gold",
@@ -80,9 +80,9 @@
     {
       "name": "TIPS / Breakevens",
       "asset": "TIP",
-      "value": "-0.5% (20d)",
+      "value": "+0.2% (20d)",
       "signal": "neutral",
-      "context": "20d ret -0.5% \u2014 inflation expectations contained"
+      "context": "20d ret +0.2% \u2014 inflation expectations contained"
     },
     {
       "name": "Nasdaq 100",
@@ -127,12 +127,12 @@
     {
       "name": "Credit Stress",
       "level": "moderate",
-      "score": 0.61,
-      "description": "HYG 20d -1.1%. Spread widening signals funding stress.",
+      "score": 0.56,
+      "description": "HYG 20d -0.6%. Spread widening signals funding stress.",
       "invalidation": "HYG recovers to 20d positive return",
       "explain": {
         "input_label": "HYG 20-day return",
-        "input_value": "-1.1%",
+        "input_value": "-0.6%",
         "moderate_at": "+0.5%",
         "elevated_at": "-1.5%",
         "input_rises": false,
@@ -140,7 +140,7 @@
       },
       "range30": {
         "lo": 0.377,
-        "hi": 0.668
+        "hi": 0.617
       },
       "range90": {
         "lo": 0.368,
@@ -151,12 +151,12 @@
     {
       "name": "Rate Re-pricing",
       "level": "moderate",
-      "score": 0.48,
-      "description": "TLT 20d +0.2%. Rates stable to falling; supportive for equities.",
+      "score": 0.45,
+      "description": "TLT 20d +0.6%. Rates stable to falling; supportive for equities.",
       "invalidation": "TLT stabilises or rallies; 10Y yield falls below recent range",
       "explain": {
         "input_label": "TLT 20-day return",
-        "input_value": "+0.2%",
+        "input_value": "+0.6%",
         "moderate_at": "+0.6%",
         "elevated_at": "-1.9%",
         "input_rises": false,
@@ -164,7 +164,7 @@
       },
       "range30": {
         "lo": 0.0,
-        "hi": 0.685
+        "hi": 0.654
       },
       "range90": {
         "lo": 0.0,
@@ -199,19 +199,19 @@
     {
       "name": "Inflation Re-pricing",
       "level": "low",
-      "score": 0.26,
-      "description": "TIPS 20d -0.5%. Inflation expectations contained; Fed credibility intact.",
+      "score": 0.32,
+      "description": "TIPS 20d +0.2%. Inflation expectations contained; Fed credibility intact.",
       "invalidation": "TIPS underperform nominal treasuries; breakevens fall",
       "explain": {
         "input_label": "TIP 20-day return",
-        "input_value": "-0.5%",
+        "input_value": "+0.2%",
         "moderate_at": "+1.9%",
         "elevated_at": "+4.4%",
         "input_rises": true,
         "note": null
       },
       "range30": {
-        "lo": 0.134,
+        "lo": 0.19,
         "hi": 0.499
       },
       "range90": {
