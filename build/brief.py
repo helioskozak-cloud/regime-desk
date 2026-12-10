@@ -316,12 +316,12 @@ def section_themes(inp: Inputs, k: int = 7) -> str:
             f'{esc(verdict(r.get("pct_abs")))}</span></td></tr>' for r in sel)
     head = ("<tr><th>Theme</th><th class=num title='members up over the five sessions'>"
             "up</th><th class=num>5 sessions</th><th class=num title='signed: 0 = its "
-            "worst five sessions in the history, 100 = its best'>rank</th><th>verdict</th></tr>")
+            "worst five sessions in the history, 100 = its best'>pctile</th><th>verdict</th></tr>")
     top, bot = th[:k], list(reversed(th[-k:])) if len(th) > k else []
     body = (f'<h3>Led</h3><table>{head}{rows(top)}</table>'
             + (f'<h3>Lagged</h3><table>{head}{rows(bot)}</table>' if bot else ""))
     return _card(title, body, sub=f"{len(th)} themes ranked; a theme needs at least five "
-                 "priced names. Rank is signed, against the theme's own five-session history.")
+                 "priced names. Pctile is signed (0 = worst five sessions on record), against the theme's own five-session history.")
 
 
 def _weekly_change(series: dict):
@@ -535,7 +535,7 @@ def section_earnings(inp: Inputs, ahead: list[str], back: list[str]) -> str:
         eps = _num(r.get("eps"))
         trs.append(
             f'<tr><td>{fmt_day(r["date"])}</td><td class="tk">{esc(r.get("ticker"))}</td>'
-            f'<td>{esc(r.get("name"))}</td><td class=dim>{esc(r.get("sector"))}</td>'
+            f'<td>{esc(r.get("name"))}</td><td class=dim>{esc(r.get("sector") if r.get("sector") not in (None, "", "nan") and r.get("sector") == r.get("sector") else "—")}</td>'
             f'<td>{esc(when.get(r.get("time"), "time not given"))}</td>'
             f'<td class=num>{"—" if eps is None else f"{eps:.2f}"}</td>'
             f'<td class="num dim">{esc(r.get("n_est") or "—")}</td>'
@@ -556,7 +556,7 @@ def section_earnings(inp: Inputs, ahead: list[str], back: list[str]) -> str:
                      "largest " + ", ".join(r["ticker"] for r in done[:8])
                      + ". The calendar carries no results, so no beat/miss is shown.")
     head = ("<tr><th>Day</th><th>Ticker</th><th>Company</th><th>Sector</th><th>When</th>"
-            "<th class=num>Cons. EPS</th><th class=num>est.</th><th class=num>Mkt cap $B</th>"
+            "<th class=num>Cons. EPS</th><th class=num title='analysts in the consensus'># analysts</th><th class=num>Mkt cap $B</th>"
             "<th>Quarter</th></tr>")
     body = (f"<table>{head}{''.join(trs)}</table>" if trs else
             _gap("No universe names on the calendar for these five weekdays."))
@@ -575,7 +575,7 @@ def summary_lines(inp: Inputs, now, prev, ahead) -> list[str]:
         v = verdict(spy.get("pct_abs"))
         out.append(f'S&amp;P 500 (SPY) <b class="{tone(spy["ret_5d"])}">{pct(spy["ret_5d"])}</b> '
                    f"over five sessions: a {esc(v)} move, {ordinal(spy.get('pct_abs'))} "
-                   f"percentile by size and {ordinal(spy.get('pct'))} signed, against its own "
+                   f"percentile by size and {ordinal(spy.get('pct'))} percentile signed (1st = worst five sessions on record), against its own "
                    f"five-session moves since {esc(wm.get('history_from'))}.")
     sec = sorted(g.get("sector") or [], key=lambda r: -r["ret_5d"])
     if len(sec) >= 2:
@@ -720,6 +720,7 @@ def render(inp: Inputs, hist: dict | None, now_utc: datetime | None = None) -> s
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
 <title>Monday brief — week of {fmt_day(mon.isoformat(), False)} — Regime Desk</title>
 <style>{CSS}</style>
 </head>
@@ -779,6 +780,26 @@ def seed_from_git(n: int, ref: str = "HEAD") -> dict:
     return hist
 
 
+def self_contained_problems(page: str) -> list[str]:
+    """The brief is not index.html, so validator.validate (which demands
+    window.SNAPSHOT and the dashboard views) does not apply; this keeps the
+    same self-contained guarantees: no script src, no fetch/XHR, no
+    cross-origin URL in an attribute or CSS url()."""
+    import re
+    out = []
+    if re.search(r'<script[^>]+src\s*=', page, re.I):
+        out.append("external <script src>")
+    if re.search(r'fetch\s*\(|XMLHttpRequest', page):
+        out.append("fetch( or XMLHttpRequest")
+    if re.search(r'''(?:src|srcset)\s*=\s*["'](?:https?:)?//''', page, re.I):
+        out.append("cross-origin src")
+    if re.search(r'''url\(\s*["']?(?:https?:)?//''', page, re.I):
+        out.append("cross-origin CSS url()")
+    if len(page) < 2000:
+        out.append(f"page too small ({len(page)} bytes)")
+    return out
+
+
 def _load_history(data_dir: Path) -> dict:
     try:
         return json.loads((Path(data_dir) / HISTORY_FILE).read_text(encoding="utf-8"))
@@ -807,8 +828,10 @@ def main(argv=None) -> int:
         print("brief: readings recorded; page not due (Fri 16:00 ET – Mon 09:30 ET)")
         return 0
     page = render(inp, hist, now)
-    import validator
-    validator.validate_page(page)
+    problems = self_contained_problems(page)
+    if problems:
+        print("brief: page failed the self-contained check: " + "; ".join(problems))
+        return 1
     out.write_text(page, encoding="utf-8")
     gaps = [n for n in SOURCES if inp[n] is None]
     print(f"brief: wrote {out.name} ({len(page):,} bytes); missing sources: {gaps or 'none'}")
