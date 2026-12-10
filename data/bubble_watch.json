@@ -400,13 +400,13 @@
   },
   {
    "ttm": {
-    "date": "2026-12-09",
-    "from": "2025-12-09",
+    "date": "2026-12-10",
+    "from": "2025-12-10",
     "n": 496,
-    "pct_doubled": 1.41,
+    "pct_doubled": 1.21,
     "pct_halved": 2.42,
-    "median_ret": 12.95,
-    "sp500_ret": 6.1
+    "median_ret": 11.24,
+    "sp500_ret": 5.08
    },
    "ttm_path": [
     {
@@ -851,13 +851,13 @@
      "sp500_ret": 6.42
     },
     {
-     "date": "2026-12-09",
-     "from": "2025-12-09",
+     "date": "2026-12-10",
+     "from": "2025-12-10",
      "n": 496,
-     "pct_doubled": 1.41,
+     "pct_doubled": 1.21,
      "pct_halved": 2.42,
-     "median_ret": 12.95,
-     "sp500_ret": 6.1
+     "median_ret": 11.24,
+     "sp500_ret": 5.08
     }
    ],
    "spx": [
@@ -1804,6 +1804,10 @@
     [
      "2026-12-09",
      7258.07
+    ],
+    [
+     "2026-12-10",
+     7236.49
     ]
    ],
    "path": [
@@ -2151,11 +2155,11 @@
      "sp500_ret": 6.6
     },
     {
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "pct_doubled": 2.02,
-     "pct_halved": 2.02,
-     "median_ret": 11.65,
-     "sp500_ret": 6.03
+     "pct_halved": 2.22,
+     "median_ret": 10.34,
+     "sp500_ret": 5.71
     }
    ],
    "year": 2026,
@@ -2164,27 +2168,27 @@
    "n_with_data": 496,
    "coverage_pct": 98.6,
    "pct_doubled": 2.02,
-   "pct_halved": 2.02,
+   "pct_halved": 2.22,
    "n_doubled": 10,
-   "n_halved": 10,
-   "pct_up50": 8.67,
+   "n_halved": 11,
+   "pct_up50": 8.47,
    "pct_down30": 5.85,
-   "median_ret": 11.65,
-   "sp500_ret": 6.03,
-   "nasdaq_ret": 3.53,
+   "median_ret": 10.34,
+   "sp500_ret": 5.71,
+   "nasdaq_ret": 3.56,
    "top5": {
-    "MRNA": 7.49,
-    "SNDK": 2.148,
-    "DELL": 1.842,
-    "MU": 1.591,
-    "PANW": 1.475
+    "MRNA": 7.446,
+    "SNDK": 2.152,
+    "DELL": 1.806,
+    "MU": 1.64,
+    "PANW": 1.486
    },
    "bottom5": {
-    "FICO": -0.62,
-    "FIS": -0.616,
-    "TTD": -0.59,
-    "RDDT": -0.581,
-    "INTU": -0.565
+    "FICO": -0.623,
+    "FIS": -0.621,
+    "TTD": -0.592,
+    "RDDT": -0.582,
+    "INTU": -0.569
    }
   }
  ]
