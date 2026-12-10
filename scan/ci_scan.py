@@ -964,6 +964,18 @@ def main():
     (DATA_DIR / "price_data.json").write_text(json.dumps(price_data))
     print(f"Saved price data for {len(price_data)} tickers", flush=True)
 
+    # The Monday brief's look-back (build/brief.py): the last five sessions for
+    # the index, sector and cross-asset funds and every theme, each ranked
+    # against its own history in this same frame. Never fatal.
+    try:
+        import week_moves as _wm
+        _wk = _wm.build(prices, sectors_df)
+        (DATA_DIR / "week_moves.json").write_text(json.dumps(_wk, indent=1))
+        print(f"Week moves: {sum(len(v) for v in _wk['groups'].values())} funds, "
+              f"{len(_wk['themes'])} themes, missing {_wk['missing'] or 'none'}", flush=True)
+    except Exception as exc:
+        print(f"WARNING: week moves failed — {exc}", flush=True)
+
     # Enrichment: avg_volume (3-month) from volume data + market_cap from yfinance
     enrichment = {}
     for tk in signal_tickers:
