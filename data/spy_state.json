@@ -131,35 +131,35 @@
       "date": "2025-04-03",
       "regime": "Correction",
       "spy_ret_20d": 0.056,
-      "breadth": 0.2332,
+      "breadth": 0.2323,
       "distance": 1.0265
     },
     {
       "date": "2024-08-05",
       "regime": "Correction",
       "spy_ret_20d": 0.0671,
-      "breadth": 0.3578,
-      "distance": 1.1913
+      "breadth": 0.3575,
+      "distance": 1.1912
     },
     {
       "date": "2026-03-30",
       "regime": "Correction",
       "spy_ret_20d": 0.1261,
-      "breadth": 0.1936,
+      "breadth": 0.1943,
       "distance": 1.7808
     },
     {
       "date": "2025-11-20",
       "regime": "Drifting Lower",
       "spy_ret_20d": 0.0461,
-      "breadth": 0.3014,
+      "breadth": 0.302,
       "distance": 2.857
     },
     {
       "date": "2024-04-19",
       "regime": "Pullback",
       "spy_ret_20d": 0.0693,
-      "breadth": 0.2995,
+      "breadth": 0.3,
       "distance": 2.8611
     }
   ],
@@ -185,41 +185,41 @@
   "measures": {
     "breadth": {
       "ma": 50,
-      "n": 3501,
-      "n_typical": 3497,
+      "n": 3470,
+      "n_typical": 3466,
       "days": 704,
       "asof": "2026-12-10",
-      "value": 0.3373,
+      "value": 0.3375,
       "range30": {
-        "lo": 0.2959,
-        "hi": 0.5598
+        "lo": 0.2953,
+        "hi": 0.5596
       },
       "range90": {
-        "lo": 0.255,
-        "hi": 0.684
+        "lo": 0.2555,
+        "hi": 0.6854
       },
       "pct_rank": 0.1151,
       "history": [
-        0.4868,
-        0.4847,
+        0.4872,
+        0.4853,
         0.4455,
-        0.3953,
-        0.3949,
-        0.34,
-        0.2959,
-        0.3615,
-        0.3861,
+        0.3942,
+        0.3938,
+        0.3387,
+        0.2953,
+        0.361,
+        0.3855,
         0.4173,
-        0.4655,
-        0.4528,
-        0.4665,
-        0.4867,
-        0.4933,
-        0.4824,
+        0.4657,
+        0.4525,
+        0.4661,
+        0.4864,
+        0.4931,
+        0.4821,
         0.4461,
-        0.4391,
-        0.4551,
-        0.3373
+        0.4393,
+        0.4552,
+        0.3375
       ]
     },
     "persistence": {
@@ -292,7 +292,7 @@
           "label": "Calm Uptrend",
           "share": 0.0573,
           "n": 32,
-          "base_rate": 0.3824
+          "base_rate": 0.3826
         },
         {
           "label": "Elevated Volatility",
@@ -304,7 +304,7 @@
           "label": "Range",
           "share": 0.0072,
           "n": 4,
-          "base_rate": 0.1663
+          "base_rate": 0.1662
         }
       ],
       "since": "1993-03-01",
