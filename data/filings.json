@@ -1,8 +1,8 @@
 {
  "as_of": "2026-12-12",
  "window_days": 7,
- "universe": 3761,
- "n": 516,
+ "universe": 3839,
+ "n": 523,
  "filings": [
   {
    "ticker": "LVWR",
@@ -366,6 +366,17 @@
    "rank": 2,
    "what": "13D activist stake (amended)",
    "url": "https://www.sec.gov/Archives/edgar/data/12208/000001220826000069/0000012208-26-000069-index.htm"
+  },
+  {
+   "ticker": "CBIO",
+   "name": "nan",
+   "sector": "nan",
+   "date": "2026-12-08",
+   "form": "SCHEDULE 13D/A",
+   "kind": "activist",
+   "rank": 2,
+   "what": "13D activist stake (amended)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1253689/000110465926135621/0001104659-26-135621-index.htm"
   },
   {
    "ticker": "CTRI",
@@ -1523,6 +1534,17 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1985337/000121390026128476/0001213900-26-128476-index.htm"
   },
   {
+   "ticker": "AUID",
+   "name": "nan",
+   "sector": "nan",
+   "date": "2026-12-10",
+   "form": "424B5",
+   "kind": "offering",
+   "rank": 3,
+   "what": "Registered offering (424B5)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534154/000121390026128423/0001213900-26-128423-index.htm"
+  },
+  {
    "ticker": "ALMS",
    "name": "Alumis Inc.",
    "sector": "Biotech",
@@ -1818,6 +1840,28 @@
    "rank": 3,
    "what": "5.02 officer/director change",
    "url": "https://www.sec.gov/Archives/edgar/data/2088896/000208889626000012/0002088896-26-000012-index.htm"
+  },
+  {
+   "ticker": "AUID",
+   "name": "nan",
+   "sector": "nan",
+   "date": "2026-12-09",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 3,
+   "what": "3.02 unregistered sale; 1.01 material agreement; 3.03 holder rights changed; 5.03 charter/bylaws; 8.01 other event",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534154/000121390026127845/0001213900-26-127845-index.htm"
+  },
+  {
+   "ticker": "AUID",
+   "name": "nan",
+   "sector": "nan",
+   "date": "2026-12-09",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 3,
+   "what": "5.02 officer/director change",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534154/000121390026128084/0001213900-26-128084-index.htm"
   },
   {
    "ticker": "ATEN",
@@ -2854,6 +2898,17 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1826011/000143774926039534/0001437749-26-039534-index.htm"
   },
   {
+   "ticker": "QXL",
+   "name": "nan",
+   "sector": "nan",
+   "date": "2026-12-11",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 4,
+   "what": "1.01 material agreement; 7.01 Reg FD",
+   "url": "https://www.sec.gov/Archives/edgar/data/797542/000149315226056394/0001493152-26-056394-index.htm"
+  },
+  {
    "ticker": "CLDX",
    "name": "Celldex Therapeutics, Inc.",
    "sector": "Healthcare",
@@ -2907,6 +2962,17 @@
    "rank": 4,
    "what": "1.01 material agreement",
    "url": "https://www.sec.gov/Archives/edgar/data/849869/000119312526493284/0001193125-26-493284-index.htm"
+  },
+  {
+   "ticker": "AUID",
+   "name": "nan",
+   "sector": "nan",
+   "date": "2026-12-10",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 4,
+   "what": "1.01 material agreement; 7.01 Reg FD",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534154/000121390026128440/0001213900-26-128440-index.htm"
   },
   {
    "ticker": "ATEN",
@@ -3864,6 +3930,17 @@
    "rank": 6,
    "what": "5.04",
    "url": "https://www.sec.gov/Archives/edgar/data/726958/000199937126027429/0001999371-26-027429-index.htm"
+  },
+  {
+   "ticker": "CSTL",
+   "name": "nan",
+   "sector": "nan",
+   "date": "2026-12-10",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "8.01 other event",
+   "url": "https://www.sec.gov/Archives/edgar/data/1447362/000162828026078313/0001628280-26-078313-index.htm"
   },
   {
    "ticker": "LPG",
@@ -5903,6 +5980,19 @@
    "n_sell": 0
   },
   {
+   "ticker": "CBIO",
+   "name": "nan",
+   "sector": "nan",
+   "buy": 9999990,
+   "buyers": 1,
+   "roles": [
+    "10% owner"
+   ],
+   "last_buy": "2026-12-08",
+   "sell": 0,
+   "n_sell": 0
+  },
+  {
    "ticker": "TEAM",
    "name": "Atlassian Corporation",
    "sector": "Technology",
@@ -6330,6 +6420,19 @@
    "last_buy": "2026-12-10",
    "sell": 0,
    "n_sell": 0
+  },
+  {
+   "ticker": "ARQQ",
+   "name": "nan",
+   "sector": "nan",
+   "buy": 177529,
+   "buyers": 1,
+   "roles": [
+    "officer"
+   ],
+   "last_buy": "2026-12-07",
+   "sell": 639060,
+   "n_sell": 2
   },
   {
    "ticker": "LIF",
@@ -21770,6 +21873,214 @@
    "buy": 0,
    "sell": 206500,
    "ticker": "VIRT",
+   "date": "2026-12-07"
+  },
+  "0001628280-26-078613": {
+   "owner": "Frank Stokes",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CSTL",
+   "date": "2026-12-11"
+  },
+  "0001628280-26-078614": {
+   "owner": "Tobin W Juvenal",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CSTL",
+   "date": "2026-12-11"
+  },
+  "0001628280-26-078616": {
+   "owner": "Kristen M Oelschlager",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CSTL",
+   "date": "2026-12-11"
+  },
+  "0001628280-26-078618": {
+   "owner": "Derek J Maetzold",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CSTL",
+   "date": "2026-12-11"
+  },
+  "0001178913-26-005662": {
+   "owner": "Yuval Yanai",
+   "role": "director",
+   "buy": 0,
+   "sell": 199800,
+   "ticker": "SLGL",
+   "date": "2026-12-11"
+  },
+  "0001213900-26-128977": {
+   "owner": "Ken Jisser",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "AUID",
+   "date": "2026-12-11"
+  },
+  "0001628280-26-078626": {
+   "owner": "Stephen C. Petrovich",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "ARDT",
+   "date": "2026-12-11"
+  },
+  "0001193125-26-493265": {
+   "owner": "John Ranelli",
+   "role": "director",
+   "buy": 0,
+   "sell": 82518,
+   "ticker": "CENTA",
+   "date": "2026-12-10"
+  },
+  "0001178913-26-005638": {
+   "owner": "Liron Eizenman",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 1293692,
+   "ticker": "SILC",
+   "date": "2026-12-10"
+  },
+  "0001628280-26-078134": {
+   "owner": "Tobin W Juvenal",
+   "role": "officer",
+   "buy": 0,
+   "sell": 238597,
+   "ticker": "CSTL",
+   "date": "2026-12-09"
+  },
+  "0001178913-26-005629": {
+   "owner": "Michael Glezin",
+   "role": "officer",
+   "buy": 0,
+   "sell": 130938,
+   "ticker": "SLGL",
+   "date": "2026-12-09"
+  },
+  "0001213900-26-128024": {
+   "owner": "Rhoniel Daguro",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "AUID",
+   "date": "2026-12-09"
+  },
+  "0001178913-26-005627": {
+   "owner": "Michael Glezin",
+   "role": "officer",
+   "buy": 0,
+   "sell": 143750,
+   "ticker": "SLGL",
+   "date": "2026-12-09"
+  },
+  "0001104659-26-135620": {
+   "owner": "Fairmount Funds Management LLC / Fairmount Healthcare Fund II L.P. / Tomas Kiselak / Peter Evan Harwin",
+   "role": "10% owner",
+   "buy": 9999990,
+   "sell": 0,
+   "ticker": "CBIO",
+   "date": "2026-12-08"
+  },
+  "0001628280-26-077697": {
+   "owner": "Stephen C. Petrovich",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "ARDT",
+   "date": "2026-12-07"
+  },
+  "0001104659-26-135231": {
+   "owner": "D'Ovidio Manfredi Lefebvre",
+   "role": "director",
+   "buy": 0,
+   "sell": 609060,
+   "ticker": "ARQQ",
+   "date": "2026-12-07"
+  },
+  "0001859690-26-000200": {
+   "owner": "Ben Simon Wilder",
+   "role": "officer",
+   "buy": 0,
+   "sell": 30000,
+   "ticker": "ARQQ",
+   "date": "2026-12-07"
+  },
+  "0001193125-26-490015": {
+   "owner": "Nicholas Lahanas",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CENTA",
+   "date": "2026-12-07"
+  },
+  "0001628280-26-077735": {
+   "owner": "Joshua T Brumm",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CBIO",
+   "date": "2026-12-07"
+  },
+  "0001352618-26-000016": {
+   "owner": "William P Angrick III",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "LQDT",
+   "date": "2026-12-07"
+  },
+  "0001406206-26-000024": {
+   "owner": "Jorge Celaya",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "LQDT",
+   "date": "2026-12-07"
+  },
+  "0001677053-26-000014": {
+   "owner": "Mark A Shaffer",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "LQDT",
+   "date": "2026-12-07"
+  },
+  "0001774667-26-000035": {
+   "owner": "John Daunt",
+   "role": "officer",
+   "buy": 0,
+   "sell": 39989,
+   "ticker": "LQDT",
+   "date": "2026-12-07"
+  },
+  "0001782925-26-000014": {
+   "owner": "Steven Weiskircher",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "LQDT",
+   "date": "2026-12-07"
+  },
+  "0001955864-26-000006": {
+   "owner": "Karen Fascenda",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "LQDT",
+   "date": "2026-12-07"
+  },
+  "0001859690-26-000201": {
+   "owner": "Jennifer Bers",
+   "role": "officer",
+   "buy": 177529,
+   "sell": 0,
+   "ticker": "ARQQ",
    "date": "2026-12-07"
   }
  }
