@@ -1,19 +1,68 @@
-# Universe refresh — 2026-12-05
+# Universe refresh — 2026-12-12
 
-- universe before: **3,765**
-- currently listed: 12,897
-- additions clearing $15,000,000/day: **2**
-- removals (absent from listings AND no recent price): **6**
+- universe before: **3,761**
+- currently listed: 12,920
+- additions clearing $15,000,000/day: **81**
+- removals (absent from listings AND no recent price): **3**
 
 ## Removed
 
 ```
-CBZ, INDV, KVUE, PSKY, PSNL, RAMP
+ARI, ROKU, TCBI
 ```
 
 ## Added
 
 | ticker | avg $ vol (21d) |
 |---|---:|
-| FBLLU | $42,477,633 |
-| NXAT | $16,039,489 |
+| SMDS | $440,330,540 |
+| JEM | $104,052,831 |
+| OMSW | $85,511,038 |
+| AKAN | $77,043,512 |
+| SPGM | $47,727,112 |
+| BFLX | $46,499,797 |
+| FAMI | $44,932,010 |
+| SLGL | $43,413,750 |
+| CNEY | $38,917,930 |
+| EZGO | $31,275,238 |
+| QXL | $30,855,688 |
+| CRTO | $28,297,210 |
+| AUID | $27,832,165 |
+| ARQQ | $27,437,158 |
+| GP | $26,000,800 |
+| GIGL | $25,515,672 |
+| BWX | $25,457,235 |
+| STRF | $25,300,897 |
+| POAS | $25,091,335 |
+| SVRA | $22,828,961 |
+| EMEQ | $22,805,456 |
+| SPTB | $22,779,919 |
+| ARDT | $21,448,539 |
+| XEMD | $21,112,128 |
+| CENTA | $21,066,029 |
+| FTLS | $20,944,019 |
+| TWG | $20,679,742 |
+| BOAT | $20,357,569 |
+| TDTT | $19,986,831 |
+| IRWD | $19,867,530 |
+| DFAL | $19,631,981 |
+| BSCU | $19,416,866 |
+| PUBM | $19,205,104 |
+| PLGO | $19,144,889 |
+| GMM | $19,023,862 |
+| NVDS | $18,809,462 |
+| PXH | $18,657,201 |
+| NVDD | $18,558,083 |
+| ISVL | $18,375,674 |
+| VGAS | $18,245,204 |
+| IVA | $18,184,110 |
+| HTRB | $18,049,267 |
+| CSTL | $17,934,203 |
+| PDO | $17,829,748 |
+| GBND | $17,656,871 |
+| INN | $17,585,187 |
+| JMIA | $17,566,147 |
+| GCOR | $17,525,453 |
+| UBND | $17,432,686 |
+| EROK | $17,308,815 |
+| … | 31 more |
