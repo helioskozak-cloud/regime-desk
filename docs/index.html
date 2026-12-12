@@ -51421,6 +51421,8 @@ function pill(s,label){return`<span class="pill ${pillClass(s)}">${label||s}</sp
 // Topbar nav
 const nav=document.getElementById("nav");
 MENU.forEach(v=>{const a=document.createElement("a");a.href="#"+v;a.textContent=menuLabel(v);a.id="nav-"+v;if(v==="analysis")nav.prepend(a);else nav.appendChild(a);});
+// Owner 2026-12-11 (Q279=a): the Monday brief, its own page, rebuilt Fri 16:00 ET - Mon 09:30 ET.
+{const b=document.createElement("a");b.href="brief.html";b.textContent="Monday brief";b.id="nav-brief";b.target="_blank";b.rel="noopener";nav.appendChild(b);}
 
 // Dark/light toggle button
 const themeBtn=document.createElement('button');

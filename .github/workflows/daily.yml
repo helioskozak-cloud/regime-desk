@@ -134,6 +134,15 @@ jobs:
           PYTHONUTF8: "1"
         run: python build/build.py
 
+      # Monday brief (owner 2026-12-11, Q279=a): records this run's readings
+      # every time; rebuilds docs/brief.html only Fri 16:00 ET - Mon 09:30 ET.
+      - name: Monday brief
+        if: steps.freshness.outputs.fresh != 'true'
+        env:
+          PYTHONUTF8: "1"
+        run: python build/brief.py --when-due
+        continue-on-error: true
+
       # Paper portfolios moved to the private PAPA repo on 2026-07-29, so
       # data/portfolio.json is frozen here. Regenerating this PDF daily would
       # republish a "review" dated today for a book that stopped moving —
@@ -167,7 +176,7 @@ jobs:
           git config user.name "regime-desk-bot"
           git config user.email "bot@regime-desk"
           BASE=$(git rev-parse HEAD)     # the main this scan's code came from
-          git add docs/index.html docs/reports/v2_latest.pdf changelog.json history/ data/ || true
+          git add docs/index.html docs/brief.html docs/reports/v2_latest.pdf changelog.json history/ data/ || true
           git diff --cached --quiet && echo "No changes to commit" || \
             git commit -m "chore: daily build $(date -u +%Y-%m-%d)"
           BUILD=$(git rev-parse HEAD)
