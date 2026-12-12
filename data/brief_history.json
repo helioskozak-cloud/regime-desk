@@ -912,6 +912,82 @@
     "pct_doubled": 1.41,
     "pct_halved": 2.62
    }
+  },
+  "2026-12-11": {
+   "asof": "2026-12-11",
+   "regime": "Correction",
+   "streak": 2,
+   "spy": {
+    "ret_5d": -0.0313,
+    "ret_20d": -0.06846,
+    "vol_20d": 0.01746,
+    "drawdown_60d": -0.09473
+   },
+   "breadth": {
+    "value": 0.3299,
+    "pct_rank": 0.108
+   },
+   "persistence": {
+    "value": 0.2312,
+    "label": "Correction"
+   },
+   "reversal": {
+    "value": 0.5573,
+    "base_rate": 0.4551,
+    "label": "Correction"
+   },
+   "next_regime": {
+    "value": "Recovery",
+    "share": 0.2849,
+    "label": "Correction"
+   },
+   "risks": {
+    "Volatility Regime": [
+     "low",
+     0.4
+    ],
+    "Credit Stress": [
+     "moderate",
+     0.56
+    ],
+    "Rate Re-pricing": [
+     "low",
+     0.26
+    ],
+    "Growth Slowdown": [
+     "elevated",
+     1.0
+    ],
+    "Inflation Re-pricing": [
+     "low",
+     0.37
+    ],
+    "Dollar Headwind": [
+     "moderate",
+     0.6
+    ],
+    "Complacency Risk": [
+     "low",
+     0.0
+    ]
+   },
+   "vix": 23.2,
+   "scanner_top": [
+    "UPBD",
+    "RBLX",
+    "ULCC",
+    "INSM",
+    "VRDN",
+    "BRBR",
+    "MBX",
+    "LIND",
+    "NTSK",
+    "CHWY"
+   ],
+   "bubble_ttm": {
+    "pct_doubled": 1.21,
+    "pct_halved": 2.62
+   }
   }
  }
 }
