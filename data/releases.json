@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-12",
+ "as_of": "2026-12-13",
  "ahead_days": 45,
  "missing": [],
  "releases": [
@@ -30,6 +30,13 @@
    "name": "Trade balance",
    "agency": "BEA",
    "importance": 1
+  },
+  {
+   "date": "2027-01-27",
+   "time": "14:00",
+   "name": "FOMC decision",
+   "agency": "Fed",
+   "importance": 3
   }
  ]
 }
