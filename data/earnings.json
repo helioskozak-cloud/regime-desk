@@ -16,14 +16,14 @@
   "2026-12-25"
  ],
  "days_failed": [],
- "n": 39,
+ "n": 37,
  "earnings": [
   {
    "date": "2026-12-14",
    "ticker": "ORCL",
    "name": "Oracle Corporation",
    "sector": "Technology",
-   "time": "post",
+   "time": "",
    "eps": 1.56,
    "n_est": 10,
    "eps_ly": null,
@@ -35,7 +35,7 @@
    "ticker": "ABVX",
    "name": "Abivax SA",
    "sector": "Healthcare",
-   "time": "post",
+   "time": "",
    "eps": -1.27,
    "n_est": 2,
    "eps_ly": null,
@@ -47,7 +47,7 @@
    "ticker": "KMTS",
    "name": "Kestra Medical Technologies, Ltd.",
    "sector": "nan",
-   "time": "post",
+   "time": "",
    "eps": -0.61,
    "n_est": 5,
    "eps_ly": null,
@@ -59,24 +59,12 @@
    "ticker": "PLAY",
    "name": "Dave & Buster's Entertainment, ",
    "sector": "Communication Services",
-   "time": "post",
+   "time": "",
    "eps": -1.5,
    "n_est": 2,
    "eps_ly": null,
    "mcap": 190175312.0,
    "quarter": "Oct/2026"
-  },
-  {
-   "date": "2026-12-14",
-   "ticker": "IPST",
-   "name": "IP Strategy Holdings, Inc.",
-   "sector": "Financials",
-   "time": "",
-   "eps": null,
-   "n_est": null,
-   "eps_ly": null,
-   "mcap": 1344609.0,
-   "quarter": "Sep/2026"
   },
   {
    "date": "2026-12-15",
@@ -85,7 +73,7 @@
    "sector": "Materials",
    "time": "",
    "eps": null,
-   "n_est": null,
+   "n_est": 1,
    "eps_ly": null,
    "mcap": 188662039000.0,
    "quarter": "Sep/2026"
@@ -109,7 +97,7 @@
    "sector": "Industrials",
    "time": "post",
    "eps": null,
-   "n_est": 3,
+   "n_est": 1,
    "eps_ly": 1.33,
    "mcap": 50863309000.0,
    "quarter": "Oct/2026"
@@ -159,7 +147,7 @@
    "eps": 3.54,
    "n_est": 3,
    "eps_ly": 2.3,
-   "mcap": 23916556300.0,
+   "mcap": 23963770900.0,
    "quarter": "Nov/2026"
   },
   {
@@ -171,7 +159,7 @@
    "eps": 1.44,
    "n_est": 7,
    "eps_ly": 2.03,
-   "mcap": 18059008000.0,
+   "mcap": 17338169300.0,
    "quarter": "Nov/2026"
   },
   {
@@ -183,7 +171,7 @@
    "eps": 0.97,
    "n_est": 4,
    "eps_ly": 0.91,
-   "mcap": 9649984500.0,
+   "mcap": 9482430500.0,
    "quarter": "Oct/2026"
   },
   {
@@ -195,20 +183,8 @@
    "eps": 1.24,
    "n_est": 3,
    "eps_ly": 0.88,
-   "mcap": 3135880700.0,
+   "mcap": 3111848700.0,
    "quarter": "Oct/2026"
-  },
-  {
-   "date": "2026-12-16",
-   "ticker": "EPAC",
-   "name": "Enerpac Tool Group Corp.",
-   "sector": "nan",
-   "time": "",
-   "eps": 0.34,
-   "n_est": 3,
-   "eps_ly": 0.36,
-   "mcap": 1842900220.0,
-   "quarter": "Nov/2026"
   },
   {
    "date": "2026-12-17",
@@ -216,7 +192,7 @@
    "name": "Micron Technology, Inc.",
    "sector": "Technology",
    "time": "post",
-   "eps": 38.01,
+   "eps": 38.22,
    "n_est": 8,
    "eps_ly": 4.61,
    "mcap": 857207800000.0,
@@ -433,7 +409,7 @@
    "sector": "Healthcare",
    "time": "",
    "eps": null,
-   "n_est": null,
+   "n_est": 1,
    "eps_ly": -0.88,
    "mcap": 18516356.0,
    "quarter": "Sep/2026"
@@ -447,7 +423,7 @@
    "eps": null,
    "n_est": 2,
    "eps_ly": -0.44,
-   "mcap": 5159254.0,
+   "mcap": 4325109.0,
    "quarter": "Oct/2026"
   },
   {
@@ -459,7 +435,7 @@
    "eps": null,
    "n_est": 2,
    "eps_ly": 1.0,
-   "mcap": 1344609.0,
+   "mcap": 1190140.0,
    "quarter": "Sep/2026"
   },
   {
