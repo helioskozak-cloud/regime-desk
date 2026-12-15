@@ -403,10 +403,10 @@
     "date": "2026-12-15",
     "from": "2025-12-15",
     "n": 496,
-    "pct_doubled": 1.61,
+    "pct_doubled": 1.41,
     "pct_halved": 2.42,
-    "median_ret": 7.22,
-    "sp500_ret": 2.93
+    "median_ret": 5.83,
+    "sp500_ret": 1.69
    },
    "ttm_path": [
     {
@@ -863,10 +863,10 @@
      "date": "2026-12-15",
      "from": "2025-12-15",
      "n": 496,
-     "pct_doubled": 1.61,
+     "pct_doubled": 1.41,
      "pct_halved": 2.42,
-     "median_ret": 7.22,
-     "sp500_ret": 2.93
+     "median_ret": 5.83,
+     "sp500_ret": 1.69
     }
    ],
    "spx": [
@@ -1828,7 +1828,7 @@
     ],
     [
      "2026-12-15",
-     7015.99
+     6931.84
     ]
    ],
    "path": [
@@ -2184,10 +2184,10 @@
     },
     {
      "date": "2026-12-15",
-     "pct_doubled": 1.61,
+     "pct_doubled": 1.81,
      "pct_halved": 2.42,
-     "median_ret": 7.43,
-     "sp500_ret": 2.49
+     "median_ret": 6.68,
+     "sp500_ret": 1.26
     }
    ],
    "year": 2026,
@@ -2195,28 +2195,28 @@
    "n_members": 503,
    "n_with_data": 496,
    "coverage_pct": 98.6,
-   "pct_doubled": 1.61,
+   "pct_doubled": 1.81,
    "pct_halved": 2.42,
-   "n_doubled": 8,
+   "n_doubled": 9,
    "n_halved": 12,
-   "pct_up50": 6.65,
-   "pct_down30": 6.65,
-   "median_ret": 7.43,
-   "sp500_ret": 2.49,
-   "nasdaq_ret": 1.13,
+   "pct_up50": 6.45,
+   "pct_down30": 8.06,
+   "median_ret": 6.68,
+   "sp500_ret": 1.26,
+   "nasdaq_ret": 0.19,
    "top5": {
-    "MRNA": 6.658,
-    "SNDK": 1.938,
-    "MU": 1.703,
-    "DELL": 1.467,
-    "PANW": 1.305
+    "MRNA": 6.583,
+    "SNDK": 1.827,
+    "MU": 1.69,
+    "PANW": 1.428,
+    "DELL": 1.409
    },
    "bottom5": {
-    "FIS": -0.638,
-    "FICO": -0.633,
-    "TTD": -0.617,
-    "RDDT": -0.613,
-    "COIN": -0.587
+    "FIS": -0.637,
+    "FICO": -0.636,
+    "TTD": -0.612,
+    "COIN": -0.605,
+    "RDDT": -0.59
    }
   }
  ]
