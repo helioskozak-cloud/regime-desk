@@ -1146,14 +1146,14 @@
    "regime": "Correction",
    "streak": 5,
    "spy": {
-    "ret_5d": -0.04613,
-    "ret_20d": -0.05614,
-    "vol_20d": 0.01731,
-    "drawdown_60d": -0.11266
+    "ret_5d": -0.04413,
+    "ret_20d": -0.05416,
+    "vol_20d": 0.01736,
+    "drawdown_60d": -0.1108
    },
    "breadth": {
-    "value": 0.2486,
-    "pct_rank": 0.0313
+    "value": 0.2685,
+    "pct_rank": 0.0455
    },
    "persistence": {
     "value": 0.2312,
@@ -1171,46 +1171,46 @@
    },
    "risks": {
     "Volatility Regime": [
-     "moderate",
-     0.45
+     "low",
+     0.44
     ],
     "Credit Stress": [
      "moderate",
-     0.53
+     0.54
     ],
     "Rate Re-pricing": [
      "low",
-     0.25
+     0.28
     ],
     "Growth Slowdown": [
      "elevated",
-     0.98
+     1.0
     ],
     "Inflation Re-pricing": [
      "low",
      0.36
     ],
     "Dollar Headwind": [
-     "moderate",
-     0.64
+     "elevated",
+     0.66
     ],
     "Complacency Risk": [
      "low",
      0.0
     ]
    },
-   "vix": 24.5,
+   "vix": 24.4,
    "scanner_top": [
     "CNEY",
-    "DFSC",
     "VRDN",
+    "KOD",
     "XERS",
+    "BRBR",
+    "DFSC",
+    "UPBD",
     "CRTO",
-    "RDWR",
     "NTSK",
-    "MBX",
-    "RPD",
-    "INSM"
+    "RDWR"
    ],
    "bubble_ttm": {
     "pct_doubled": 1.61,
