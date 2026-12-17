@@ -1216,6 +1216,82 @@
     "pct_doubled": 1.61,
     "pct_halved": 2.62
    }
+  },
+  "2026-12-17": {
+   "asof": "2026-12-17",
+   "regime": "Correction",
+   "streak": 6,
+   "spy": {
+    "ret_5d": 0.00438,
+    "ret_20d": -0.03235,
+    "vol_20d": 0.01795,
+    "drawdown_60d": -0.09307
+   },
+   "breadth": {
+    "value": 0.2794,
+    "pct_rank": 0.0597
+   },
+   "persistence": {
+    "value": 0.2312,
+    "label": "Correction"
+   },
+   "reversal": {
+    "value": 0.5573,
+    "base_rate": 0.4549,
+    "label": "Correction"
+   },
+   "next_regime": {
+    "value": "Recovery",
+    "share": 0.2849,
+    "label": "Correction"
+   },
+   "risks": {
+    "Volatility Regime": [
+     "low",
+     0.36
+    ],
+    "Credit Stress": [
+     "moderate",
+     0.52
+    ],
+    "Rate Re-pricing": [
+     "low",
+     0.4
+    ],
+    "Growth Slowdown": [
+     "elevated",
+     0.75
+    ],
+    "Inflation Re-pricing": [
+     "low",
+     0.35
+    ],
+    "Dollar Headwind": [
+     "moderate",
+     0.62
+    ],
+    "Complacency Risk": [
+     "low",
+     0.0
+    ]
+   },
+   "vix": 22.0,
+   "scanner_top": [
+    "KOD",
+    "PEPG",
+    "DFSC",
+    "CNEY",
+    "MBX",
+    "ALKS",
+    "VRDN",
+    "DMRA",
+    "CDNA",
+    "RDWR"
+   ],
+   "bubble_ttm": {
+    "pct_doubled": 2.62,
+    "pct_halved": 2.62
+   }
   }
  }
 }

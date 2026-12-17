@@ -400,13 +400,13 @@
   },
   {
    "ttm": {
-    "date": "2026-12-16",
-    "from": "2025-12-16",
+    "date": "2026-12-17",
+    "from": "2025-12-17",
     "n": 496,
-    "pct_doubled": 1.41,
+    "pct_doubled": 2.62,
     "pct_halved": 2.62,
-    "median_ret": 6.0,
-    "sp500_ret": 2.56
+    "median_ret": 6.32,
+    "sp500_ret": 5.32
    },
    "ttm_path": [
     {
@@ -860,13 +860,13 @@
      "sp500_ret": 2.39
     },
     {
-     "date": "2026-12-16",
-     "from": "2025-12-16",
+     "date": "2026-12-17",
+     "from": "2025-12-17",
      "n": 496,
-     "pct_doubled": 1.41,
+     "pct_doubled": 2.62,
      "pct_halved": 2.62,
-     "median_ret": 6.0,
-     "sp500_ret": 2.56
+     "median_ret": 6.32,
+     "sp500_ret": 5.32
     }
    ],
    "spx": [
@@ -1833,6 +1833,10 @@
     [
      "2026-12-16",
      6974.08
+    ],
+    [
+     "2026-12-17",
+     7079.22
     ]
    ],
    "path": [
@@ -2187,11 +2191,11 @@
      "sp500_ret": 3.22
     },
     {
-     "date": "2026-12-16",
-     "pct_doubled": 1.61,
+     "date": "2026-12-17",
+     "pct_doubled": 2.42,
      "pct_halved": 2.42,
-     "median_ret": 5.89,
-     "sp500_ret": 1.88
+     "median_ret": 7.3,
+     "sp500_ret": 3.41
     }
    ],
    "year": 2026,
@@ -2199,28 +2203,28 @@
    "n_members": 503,
    "n_with_data": 496,
    "coverage_pct": 98.6,
-   "pct_doubled": 1.61,
+   "pct_doubled": 2.42,
    "pct_halved": 2.42,
-   "n_doubled": 8,
+   "n_doubled": 12,
    "n_halved": 12,
-   "pct_up50": 6.45,
-   "pct_down30": 8.27,
-   "median_ret": 5.89,
-   "sp500_ret": 1.88,
-   "nasdaq_ret": 0.89,
+   "pct_up50": 7.46,
+   "pct_down30": 7.86,
+   "median_ret": 7.3,
+   "sp500_ret": 3.41,
+   "nasdaq_ret": 3.0,
    "top5": {
-    "MRNA": 6.414,
-    "SNDK": 1.772,
-    "MU": 1.606,
-    "DELL": 1.395,
-    "PANW": 1.387
+    "MRNA": 7.463,
+    "SNDK": 2.217,
+    "MU": 1.875,
+    "DELL": 1.784,
+    "PANW": 1.484
    },
    "bottom5": {
-    "FICO": -0.639,
-    "FIS": -0.635,
-    "TTD": -0.627,
-    "COIN": -0.601,
-    "RDDT": -0.582
+    "FIS": -0.634,
+    "TTD": -0.618,
+    "FICO": -0.613,
+    "COIN": -0.605,
+    "INTU": -0.585
    }
   }
  ]
