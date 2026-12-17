@@ -1222,14 +1222,14 @@
    "regime": "Elevated Volatility",
    "streak": 1,
    "spy": {
-    "ret_5d": 0.0209,
-    "ret_20d": -0.01643,
-    "vol_20d": 0.01911,
-    "drawdown_60d": -0.07815
+    "ret_5d": 0.02223,
+    "ret_20d": -0.01515,
+    "vol_20d": 0.01923,
+    "drawdown_60d": -0.07695
    },
    "breadth": {
-    "value": 0.3103,
-    "pct_rank": 0.0881
+    "value": 0.316,
+    "pct_rank": 0.0966
    },
    "persistence": {
     "value": 0.1503,
@@ -1248,7 +1248,7 @@
    "risks": {
     "Volatility Regime": [
      "low",
-     0.29
+     0.3
     ],
     "Credit Stress": [
      "moderate",
@@ -1256,11 +1256,11 @@
     ],
     "Rate Re-pricing": [
      "low",
-     0.42
+     0.43
     ],
     "Growth Slowdown": [
      "elevated",
-     0.68
+     0.67
     ],
     "Inflation Re-pricing": [
      "low",
@@ -1268,25 +1268,25 @@
     ],
     "Dollar Headwind": [
      "moderate",
-     0.6
+     0.59
     ],
     "Complacency Risk": [
      "low",
      0.0
     ]
    },
-   "vix": 20.2,
+   "vix": 20.4,
    "scanner_top": [
+    "DFSC",
     "KOD",
     "VRDN",
     "UPBD",
-    "XERS",
     "CNEY",
-    "ALKS",
+    "XERS",
     "DMRA",
+    "ALKS",
     "RDWR",
-    "CDNA",
-    "IRWD"
+    "CDNA"
    ],
    "bubble_ttm": {
     "pct_doubled": 3.02,
