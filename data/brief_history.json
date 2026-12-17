@@ -1219,36 +1219,36 @@
   },
   "2026-12-17": {
    "asof": "2026-12-17",
-   "regime": "Correction",
-   "streak": 6,
+   "regime": "Elevated Volatility",
+   "streak": 1,
    "spy": {
-    "ret_5d": 0.01787,
-    "ret_20d": -0.01935,
-    "vol_20d": 0.01884,
-    "drawdown_60d": -0.08089
+    "ret_5d": 0.0196,
+    "ret_20d": -0.01768,
+    "vol_20d": 0.01899,
+    "drawdown_60d": -0.07932
    },
    "breadth": {
-    "value": 0.3034,
-    "pct_rank": 0.0852
+    "value": 0.31,
+    "pct_rank": 0.0881
    },
    "persistence": {
-    "value": 0.2312,
-    "label": "Correction"
+    "value": 0.1503,
+    "label": "Elevated Volatility"
    },
    "reversal": {
-    "value": 0.5573,
+    "value": 0.4909,
     "base_rate": 0.4549,
-    "label": "Correction"
+    "label": "Elevated Volatility"
    },
    "next_regime": {
-    "value": "Recovery",
-    "share": 0.2849,
-    "label": "Correction"
+    "value": "Calm Uptrend",
+    "share": 0.2539,
+    "label": "Elevated Volatility"
    },
    "risks": {
     "Volatility Regime": [
      "low",
-     0.32
+     0.3
     ],
     "Credit Stress": [
      "moderate",
@@ -1275,22 +1275,22 @@
      0.0
     ]
    },
-   "vix": 20.9,
+   "vix": 20.5,
    "scanner_top": [
     "DFSC",
     "KOD",
+    "VRDN",
     "UPBD",
     "XERS",
-    "MRNA",
     "RDWR",
     "ALKS",
-    "BRBR",
-    "DMRA",
-    "VRDN"
+    "CNEY",
+    "MRNA",
+    "DMRA"
    ],
    "bubble_ttm": {
-    "pct_doubled": 2.65,
-    "pct_halved": 2.45
+    "pct_doubled": 3.02,
+    "pct_halved": 2.42
    }
   }
  }

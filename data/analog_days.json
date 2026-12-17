@@ -12,152 +12,152 @@
   "days": [
     {
       "date": "2024-08-01",
-      "distance": 2.3736,
+      "distance": 2.3795,
       "episode": 0
     },
     {
       "date": "2024-08-08",
-      "distance": 2.479,
+      "distance": 2.5585,
       "episode": 0
     },
     {
       "date": "2024-08-09",
-      "distance": 1.8183,
+      "distance": 1.8732,
       "episode": 0
     },
     {
       "date": "2024-08-12",
-      "distance": 1.759,
+      "distance": 1.7464,
       "episode": 0
     },
     {
       "date": "2024-08-13",
-      "distance": 2.0686,
+      "distance": 2.0213,
       "episode": 0
     },
     {
       "date": "2024-08-14",
-      "distance": 2.3693,
+      "distance": 2.2992,
       "episode": 0
     },
     {
       "date": "2024-08-15",
-      "distance": 2.637,
+      "distance": 2.5593,
       "episode": 0
     },
     {
       "date": "2025-01-10",
-      "distance": 2.5161,
+      "distance": 2.5567,
       "episode": 1
     },
     {
       "date": "2025-01-15",
-      "distance": 2.6324,
+      "distance": 2.6251,
       "episode": 1
     },
     {
       "date": "2025-01-16",
-      "distance": 2.6264,
+      "distance": 2.6286,
       "episode": 1
     },
     {
       "date": "2025-03-17",
-      "distance": 1.8977,
+      "distance": 1.9596,
       "episode": 2
     },
     {
       "date": "2025-03-18",
-      "distance": 2.173,
+      "distance": 2.2474,
       "episode": 2
     },
     {
       "date": "2025-03-19",
-      "distance": 1.9313,
+      "distance": 1.9878,
       "episode": 2
     },
     {
       "date": "2025-03-20",
-      "distance": 1.9286,
+      "distance": 1.9647,
       "episode": 2
     },
     {
       "date": "2025-03-21",
-      "distance": 1.7442,
+      "distance": 1.8202,
       "episode": 2
     },
     {
       "date": "2025-03-24",
-      "distance": 1.3846,
+      "distance": 1.4073,
       "episode": 2
     },
     {
       "date": "2025-03-25",
-      "distance": 1.4705,
+      "distance": 1.4452,
       "episode": 2
     },
     {
       "date": "2025-03-26",
-      "distance": 1.4015,
+      "distance": 1.4664,
       "episode": 2
     },
     {
       "date": "2025-03-27",
-      "distance": 1.3353,
+      "distance": 1.3962,
       "episode": 2
     },
     {
       "date": "2025-03-28",
-      "distance": 2.2927,
+      "distance": 2.397,
       "episode": 2
     },
     {
       "date": "2025-03-31",
-      "distance": 2.4867,
+      "distance": 2.5854,
       "episode": 2
     },
     {
       "date": "2025-04-01",
-      "distance": 2.4316,
+      "distance": 2.5234,
       "episode": 2
     },
     {
       "date": "2025-04-02",
-      "distance": 1.7817,
+      "distance": 1.8636,
       "episode": 2
     },
     {
       "date": "2025-05-08",
-      "distance": 1.4525,
+      "distance": 1.4344,
       "episode": 3
     },
     {
       "date": "2026-03-31",
-      "distance": 1.9867,
+      "distance": 2.0519,
       "episode": 4
     },
     {
       "date": "2026-04-01",
-      "distance": 2.0249,
+      "distance": 2.0784,
       "episode": 4
     },
     {
       "date": "2026-04-02",
-      "distance": 1.7388,
+      "distance": 1.7518,
       "episode": 4
     },
     {
       "date": "2026-04-06",
-      "distance": 2.0896,
+      "distance": 2.0421,
       "episode": 4
     },
     {
       "date": "2026-04-07",
-      "distance": 2.2325,
+      "distance": 2.1855,
       "episode": 4
     },
     {
       "date": "2026-04-08",
-      "distance": 2.5651,
+      "distance": 2.4958,
       "episode": 4
     }
   ],
@@ -168,7 +168,7 @@
       "last": "2024-08-15",
       "n_days": 7,
       "anchor": "2024-08-12",
-      "anchor_distance": 1.759
+      "anchor_distance": 1.7464
     },
     {
       "episode": 1,
@@ -176,7 +176,7 @@
       "last": "2025-01-16",
       "n_days": 3,
       "anchor": "2025-01-10",
-      "anchor_distance": 2.5161
+      "anchor_distance": 2.5567
     },
     {
       "episode": 2,
@@ -184,7 +184,7 @@
       "last": "2025-04-02",
       "n_days": 13,
       "anchor": "2025-03-27",
-      "anchor_distance": 1.3353
+      "anchor_distance": 1.3962
     },
     {
       "episode": 3,
@@ -192,7 +192,7 @@
       "last": "2025-05-08",
       "n_days": 1,
       "anchor": "2025-05-08",
-      "anchor_distance": 1.4525
+      "anchor_distance": 1.4344
     },
     {
       "episode": 4,
@@ -200,7 +200,7 @@
       "last": "2026-04-08",
       "n_days": 6,
       "anchor": "2026-04-02",
-      "anchor_distance": 1.7388
+      "anchor_distance": 1.7518
     }
   ],
   "note": "The past SPY sessions closest to today on 5- and 20-day return, 20-day volatility and drawdown from the 60-day high \u2014 the same days market_signals.csv is conditioned on. Episodes collapse adjacent days; each episode's anchor is its closest day."
