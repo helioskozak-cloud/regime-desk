@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-16",
+ "as_of": "2026-12-17",
  "meta": {
   "built": "2026-07-13",
   "method": "pct of point-in-time S&P 500 members whose adjusted close doubled (>=+100%) or halved (<=-50%) over the calendar year",
@@ -403,9 +403,9 @@
     "date": "2026-12-16",
     "from": "2025-12-16",
     "n": 496,
-    "pct_doubled": 1.61,
+    "pct_doubled": 1.41,
     "pct_halved": 2.62,
-    "median_ret": 6.48,
+    "median_ret": 6.0,
     "sp500_ret": 2.56
    },
    "ttm_path": [
@@ -863,9 +863,9 @@
      "date": "2026-12-16",
      "from": "2025-12-16",
      "n": 496,
-     "pct_doubled": 1.61,
+     "pct_doubled": 1.41,
      "pct_halved": 2.62,
-     "median_ret": 6.48,
+     "median_ret": 6.0,
      "sp500_ret": 2.56
     }
    ],
@@ -2188,9 +2188,9 @@
     },
     {
      "date": "2026-12-16",
-     "pct_doubled": 2.42,
-     "pct_halved": 2.62,
-     "median_ret": 6.82,
+     "pct_doubled": 1.61,
+     "pct_halved": 2.42,
+     "median_ret": 5.89,
      "sp500_ret": 1.88
     }
    ],
@@ -2199,28 +2199,28 @@
    "n_members": 503,
    "n_with_data": 496,
    "coverage_pct": 98.6,
-   "pct_doubled": 2.42,
-   "pct_halved": 2.62,
-   "n_doubled": 12,
-   "n_halved": 13,
-   "pct_up50": 7.06,
-   "pct_down30": 8.06,
-   "median_ret": 6.82,
+   "pct_doubled": 1.61,
+   "pct_halved": 2.42,
+   "n_doubled": 8,
+   "n_halved": 12,
+   "pct_up50": 6.45,
+   "pct_down30": 8.27,
+   "median_ret": 5.89,
    "sp500_ret": 1.88,
    "nasdaq_ret": 0.89,
    "top5": {
-    "MRNA": 6.488,
-    "SNDK": 2.101,
-    "MU": 1.811,
-    "DELL": 1.591,
-    "PANW": 1.472
+    "MRNA": 6.414,
+    "SNDK": 1.772,
+    "MU": 1.606,
+    "DELL": 1.395,
+    "PANW": 1.387
    },
    "bottom5": {
-    "FIS": -0.636,
-    "TTD": -0.623,
-    "COIN": -0.617,
-    "FICO": -0.611,
-    "INTU": -0.587
+    "FICO": -0.639,
+    "FIS": -0.635,
+    "TTD": -0.627,
+    "COIN": -0.601,
+    "RDDT": -0.582
    }
   }
  ]
