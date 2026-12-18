@@ -1295,17 +1295,17 @@
   },
   "2026-12-18": {
    "asof": "2026-12-18",
-   "regime": "Correction",
+   "regime": "Recovery",
    "streak": 1,
    "spy": {
-    "ret_5d": 0.01459,
-    "ret_20d": -0.00041,
-    "vol_20d": 0.01874,
-    "drawdown_60d": -0.08152
+    "ret_5d": 0.03193,
+    "ret_20d": 0.01668,
+    "vol_20d": 0.01888,
+    "drawdown_60d": -0.06582
    },
    "breadth": {
-    "value": 0.3137,
-    "pct_rank": 0.0936
+    "value": 0.3752,
+    "pct_rank": 0.1688
    },
    "persistence": {
     "value": 0.045,
@@ -1324,19 +1324,19 @@
    "risks": {
     "Volatility Regime": [
      "low",
-     0.29
+     0.21
     ],
     "Credit Stress": [
      "moderate",
-     0.53
+     0.51
     ],
     "Rate Re-pricing": [
      "moderate",
-     0.48
+     0.47
     ],
     "Growth Slowdown": [
      "moderate",
-     0.6
+     0.57
     ],
     "Inflation Re-pricing": [
      "low",
@@ -1348,21 +1348,21 @@
     ],
     "Complacency Risk": [
      "low",
-     0.0
+     0.06
     ]
    },
-   "vix": 20.2,
+   "vix": 17.9,
    "scanner_top": [
-    "DFSC",
     "NTSK",
-    "CNEY",
     "RPD",
+    "S",
     "RDWR",
-    "ARDT",
     "XERS",
-    "GDYN",
-    "VRDN",
-    "PANW"
+    "TENB",
+    "CNEY",
+    "CRTO",
+    "BB",
+    "ARDT"
    ],
    "bubble_ttm": {
     "pct_doubled": 3.02,
