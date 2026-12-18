@@ -1,8 +1,8 @@
 {
-  "ret_5d": 0.03193,
-  "ret_20d": 0.01668,
-  "vol_20d": 0.01888,
-  "drawdown_60d": -0.06582,
+  "ret_5d": 0.02988,
+  "ret_20d": 0.01466,
+  "vol_20d": 0.01882,
+  "drawdown_60d": -0.06768,
   "history": [
     {
       "ret_5d": -0.08558,
@@ -119,10 +119,10 @@
       "drawdown_60d": -0.07695
     },
     {
-      "ret_5d": 0.03193,
-      "ret_20d": 0.01668,
-      "vol_20d": 0.01888,
-      "drawdown_60d": -0.06582
+      "ret_5d": 0.02988,
+      "ret_20d": 0.01466,
+      "vol_20d": 0.01882,
+      "drawdown_60d": -0.06768
     }
   ],
   "regime_streak": 1,
@@ -131,36 +131,36 @@
       "date": "2025-05-08",
       "regime": "Recovery",
       "spy_ret_20d": 0.0603,
-      "breadth": 0.6364,
-      "distance": 1.184
+      "breadth": 0.6363,
+      "distance": 1.1006
     },
     {
       "date": "2025-03-25",
       "regime": "Drifting Lower",
       "spy_ret_20d": -0.0696,
-      "breadth": 0.3772,
-      "distance": 1.6776
+      "breadth": 0.3773,
+      "distance": 1.6356
     },
     {
       "date": "2026-04-06",
       "regime": "Drifting Lower",
       "spy_ret_20d": 0.0897,
-      "breadth": 0.3338,
-      "distance": 1.8513
+      "breadth": 0.3339,
+      "distance": 1.8577
     },
     {
       "date": "2024-08-15",
       "regime": "Elevated Volatility",
       "spy_ret_20d": 0.0162,
-      "breadth": 0.6534,
-      "distance": 1.9482
+      "breadth": 0.6536,
+      "distance": 2.0107
     },
     {
       "date": "2026-06-17",
       "regime": "Range",
       "spy_ret_20d": 0.0057,
-      "breadth": 0.5777,
-      "distance": 2.3033
+      "breadth": 0.5776,
+      "distance": 2.3119
     }
   ],
   "analog_forward": {
@@ -170,13 +170,13 @@
     "base": {
       "p10": -0.036,
       "p25": -0.0081,
-      "p50": 0.0164,
+      "p50": 0.0163,
       "p75": 0.0332,
       "p90": 0.0509
     },
     "value": {
       "p10": -0.0299,
-      "p25": 0.0058,
+      "p25": 0.0051,
       "p50": 0.0231,
       "p75": 0.0538,
       "p90": 0.086
@@ -185,41 +185,41 @@
   "measures": {
     "breadth": {
       "ma": 50,
-      "n": 3569,
-      "n_typical": 3570,
+      "n": 3568,
+      "n_typical": 3569,
       "days": 705,
       "asof": "2026-12-18",
-      "value": 0.3752,
+      "value": 0.3638,
       "range30": {
-        "lo": 0.2693,
-        "hi": 0.5447
+        "lo": 0.2691,
+        "hi": 0.5446
       },
       "range90": {
-        "lo": 0.2552,
-        "hi": 0.682
+        "lo": 0.2553,
+        "hi": 0.6819
       },
-      "pct_rank": 0.1688,
+      "pct_rank": 0.1532,
       "history": [
-        0.2962,
-        0.3604,
-        0.3851,
-        0.4154,
-        0.4637,
-        0.4515,
-        0.4658,
-        0.4859,
-        0.492,
-        0.4817,
-        0.4458,
-        0.439,
-        0.4547,
-        0.3387,
-        0.3314,
-        0.3129,
-        0.2693,
-        0.273,
-        0.3168,
-        0.3752
+        0.296,
+        0.3602,
+        0.3849,
+        0.4152,
+        0.4636,
+        0.4514,
+        0.4657,
+        0.4857,
+        0.4919,
+        0.4815,
+        0.4457,
+        0.4388,
+        0.4545,
+        0.3386,
+        0.3312,
+        0.3127,
+        0.2691,
+        0.2728,
+        0.3169,
+        0.3638
       ]
     },
     "persistence": {
@@ -247,7 +247,7 @@
         "p40": 0.00847,
         "p50": 0.01129,
         "p80": 0.02535,
-        "p95": 0.05322
+        "p95": 0.05321
       },
       "value": true
     },
@@ -274,7 +274,7 @@
           "label": "Calm Uptrend",
           "share": 0.1682,
           "n": 56,
-          "base_rate": 0.3823
+          "base_rate": 0.3822
         },
         {
           "label": "Elevated Volatility",
@@ -304,7 +304,7 @@
           "label": "Range",
           "share": 0.036,
           "n": 12,
-          "base_rate": 0.1661
+          "base_rate": 0.1662
         },
         {
           "label": "Pullback",
@@ -330,7 +330,7 @@
       "spells": 114,
       "base_days": 8475,
       "base_rate": 0.455,
-      "trailing_20d": 0.0159,
+      "trailing_20d": 0.01458,
       "value": 0.3874
     },
     "analog_next": {
@@ -351,16 +351,16 @@
           "base_rate": 0.098
         },
         {
-          "label": "Range",
+          "label": "High Volatility",
           "share": 0.1667,
           "n": 5,
-          "base_rate": 0.1807
+          "base_rate": 0.028
         },
         {
-          "label": "High Volatility",
+          "label": "Range",
           "share": 0.1333,
           "n": 4,
-          "base_rate": 0.028
+          "base_rate": 0.1807
         },
         {
           "label": "Drifting Lower",
