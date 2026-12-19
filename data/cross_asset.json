@@ -3,30 +3,30 @@
     {
       "name": "SPY 5-Day Return",
       "asset": "SPY",
-      "value": "+3.1%",
+      "value": "+3.5%",
       "signal": "bullish",
       "context": "Short-term price momentum"
     },
     {
       "name": "SPY 20-Day Return",
       "asset": "SPY",
-      "value": "+1.6%",
+      "value": "+1.9%",
       "signal": "neutral",
       "context": "Medium-term trend strength"
     },
     {
       "name": "10Y+ Treasuries",
       "asset": "TLT",
-      "value": "+0.4% (20d)",
+      "value": "+0.8% (20d)",
       "signal": "neutral",
-      "context": "20d ret +0.4% \u2014 range-bound rates"
+      "context": "20d ret +0.8% \u2014 range-bound rates"
     },
     {
       "name": "High-Yield Credit",
       "asset": "HYG",
-      "value": "-0.1% (20d)",
+      "value": "+0.4% (20d)",
       "signal": "neutral",
-      "context": "20d ret -0.1% \u2014 stable credit"
+      "context": "20d ret +0.4% \u2014 stable credit"
     },
     {
       "name": "Gold",
@@ -127,12 +127,12 @@
     {
       "name": "Credit Stress",
       "level": "moderate",
-      "score": 0.51,
-      "description": "HYG 20d -0.1%. Spread widening signals funding stress.",
+      "score": 0.46,
+      "description": "HYG 20d +0.4%. Credit broadly constructive; no systemic signal.",
       "invalidation": "HYG recovers to 20d positive return",
       "explain": {
         "input_label": "HYG 20-day return",
-        "input_value": "-0.1%",
+        "input_value": "+0.4%",
         "moderate_at": "+0.5%",
         "elevated_at": "-1.5%",
         "input_rises": false,
@@ -150,13 +150,13 @@
     },
     {
       "name": "Rate Re-pricing",
-      "level": "moderate",
-      "score": 0.47,
-      "description": "TLT 20d +0.4%. Rates stable to falling; supportive for equities.",
+      "level": "low",
+      "score": 0.44,
+      "description": "TLT 20d +0.8%. Rates stable to falling; supportive for equities.",
       "invalidation": "TLT stabilises or rallies; 10Y yield falls below recent range",
       "explain": {
         "input_label": "TLT 20-day return",
-        "input_value": "+0.4%",
+        "input_value": "+0.8%",
         "moderate_at": "+0.6%",
         "elevated_at": "-1.9%",
         "input_rises": false,
@@ -247,12 +247,12 @@
     {
       "name": "Complacency Risk",
       "level": "low",
-      "score": 0.06,
-      "description": "SPY +1.6% / 20d with vol 1.89%/day. Risk/return balance reasonable; no excess complacency signal.",
+      "score": 0.08,
+      "description": "SPY +1.9% / 20d with vol 1.90%/day. Risk/return balance reasonable; no excess complacency signal.",
       "invalidation": "Vol expands above 1.2%/day or SPY 20d return pulls back below +3%",
       "explain": {
         "input_label": "SPY 20-day return",
-        "input_value": "+1.6%",
+        "input_value": "+1.9%",
         "moderate_at": "+11.2%",
         "elevated_at": "+16.2%",
         "input_rises": true,
@@ -260,7 +260,7 @@
       },
       "range30": {
         "lo": 0.0,
-        "hi": 0.064
+        "hi": 0.078
       },
       "range90": {
         "lo": 0.0,
