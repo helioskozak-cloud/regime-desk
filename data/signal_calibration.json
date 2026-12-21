@@ -2,47 +2,47 @@
   "resolved": 25730,
   "first_run": "2026-02-23",
   "last_run": "2026-12-14",
-  "beat_rate": 0.21095996890788962,
+  "beat_rate": 0.21099883404586087,
   "horizons": {
     "120d": {
       "horizon": "120d",
       "n": 3158,
       "predicted_mean": 0.3192752416086131,
-      "realized_mean": 0.040112784673844076,
-      "ratio": 0.12563700358268542,
+      "realized_mean": 0.04016658961367942,
+      "ratio": 0.125805525700355,
       "beat_rate": 0.2298923369221026,
-      "correlation": 0.15771322615915517,
+      "correlation": 0.15767734527298197,
       "realized_p10": -0.4028294
     },
     "20d": {
       "horizon": "20d",
       "n": 11908,
       "predicted_mean": 0.09359624109842156,
-      "realized_mean": -0.014395781575411527,
-      "ratio": -0.15380726198473693,
+      "realized_mean": -0.014382512344642294,
+      "ratio": -0.15366549100533106,
       "beat_rate": 0.2274941215989251,
-      "correlation": 0.032961283192609755,
+      "correlation": 0.03306863594679767,
       "realized_p10": -0.1977784
     },
     "5d": {
       "horizon": "5d",
       "n": 1712,
       "predicted_mean": 0.07152565654205606,
-      "realized_mean": -0.003526265186915885,
-      "ratio": -0.04930070351528324,
-      "beat_rate": 0.205607476635514,
-      "correlation": 0.07403941551897272,
+      "realized_mean": -0.0035327587616822377,
+      "ratio": -0.04939149016556075,
+      "beat_rate": 0.20619158878504673,
+      "correlation": 0.07432906226727444,
       "realized_p10": -0.121205
     },
     "60d": {
       "horizon": "60d",
       "n": 8952,
       "predicted_mean": 0.19362326899017057,
-      "realized_mean": -0.03912954658176944,
-      "ratio": -0.2020911370097562,
+      "realized_mean": -0.03904338829311891,
+      "ratio": -0.2016461580095571,
       "beat_rate": 0.18331099195710457,
-      "correlation": -0.034863920194111886,
-      "realized_p10": -0.3256621
+      "correlation": -0.034646009540277765,
+      "realized_p10": -0.3256874
     }
   },
   "note": "Posted edge is the mean forward return of ~10 independent historical episodes, selected as the best of roughly 7,800 candidates. It is a research statistic, not a forecast: ratio is what edges like it have actually delivered. Use for reviewing holdings, not for picking."
