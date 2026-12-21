@@ -403,10 +403,10 @@
     "date": "2026-12-21",
     "from": "2025-12-19",
     "n": 500,
-    "pct_doubled": 3.0,
+    "pct_doubled": 3.2,
     "pct_halved": 2.0,
-    "median_ret": 9.44,
-    "sp500_ret": 7.43
+    "median_ret": 9.53,
+    "sp500_ret": 7.39
    },
    "ttm_path": [
     {
@@ -872,10 +872,10 @@
      "date": "2026-12-21",
      "from": "2025-12-19",
      "n": 500,
-     "pct_doubled": 3.0,
+     "pct_doubled": 3.2,
      "pct_halved": 2.0,
-     "median_ret": 9.44,
-     "sp500_ret": 7.43
+     "median_ret": 9.53,
+     "sp500_ret": 7.39
     }
    ],
    "spx": [
@@ -1853,7 +1853,7 @@
     ],
     [
      "2026-12-21",
-     7342.57
+     7339.4
     ]
    ],
    "path": [
@@ -2218,8 +2218,8 @@
      "date": "2026-12-21",
      "pct_doubled": 3.6,
      "pct_halved": 2.0,
-     "median_ret": 9.4,
-     "sp500_ret": 7.26
+     "median_ret": 9.51,
+     "sp500_ret": 7.21
     }
    ],
    "year": 2026,
@@ -2232,23 +2232,23 @@
    "n_doubled": 18,
    "n_halved": 10,
    "pct_up50": 9.2,
-   "pct_down30": 6.0,
-   "median_ret": 9.4,
-   "sp500_ret": 7.26,
-   "nasdaq_ret": 7.63,
+   "pct_down30": 6.2,
+   "median_ret": 9.51,
+   "sp500_ret": 7.21,
+   "nasdaq_ret": 7.45,
    "top5": {
-    "MRNA": 7.2,
-    "SNDK": 1.984,
-    "DELL": 1.845,
-    "MU": 1.776,
-    "PANW": 1.679
+    "MRNA": 7.313,
+    "SNDK": 2.076,
+    "DELL": 1.811,
+    "MU": 1.796,
+    "PANW": 1.663
    },
    "bottom5": {
-    "FICO": -0.63,
-    "FIS": -0.611,
-    "COIN": -0.584,
-    "INTU": -0.575,
-    "LULU": -0.569
+    "FICO": -0.637,
+    "FIS": -0.608,
+    "INTU": -0.574,
+    "COIN": -0.566,
+    "LULU": -0.565
    }
   }
  ]
