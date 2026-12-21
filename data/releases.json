@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-20",
+ "as_of": "2026-12-21",
  "ahead_days": 45,
  "missing": [
   "BLS"
@@ -46,6 +46,13 @@
    "name": "PCE inflation & spending",
    "agency": "BEA",
    "importance": 3
+  },
+  {
+   "date": "2027-02-04",
+   "time": "08:30",
+   "name": "Trade balance",
+   "agency": "BEA",
+   "importance": 1
   }
  ]
 }

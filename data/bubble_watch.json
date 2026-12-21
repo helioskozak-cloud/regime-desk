@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-20",
+ "as_of": "2026-12-21",
  "meta": {
   "built": "2026-07-13",
   "method": "pct of point-in-time S&P 500 members whose adjusted close doubled (>=+100%) or halved (<=-50%) over the calendar year",
@@ -400,13 +400,13 @@
   },
   {
    "ttm": {
-    "date": "2026-12-18",
-    "from": "2025-12-18",
+    "date": "2026-12-21",
+    "from": "2025-12-19",
     "n": 500,
-    "pct_doubled": 3.6,
+    "pct_doubled": 3.0,
     "pct_halved": 2.0,
-    "median_ret": 9.12,
-    "sp500_ret": 7.77
+    "median_ret": 9.44,
+    "sp500_ret": 7.43
    },
    "ttm_path": [
     {
@@ -867,6 +867,15 @@
      "pct_halved": 2.0,
      "median_ret": 9.12,
      "sp500_ret": 7.77
+    },
+    {
+     "date": "2026-12-21",
+     "from": "2025-12-19",
+     "n": 500,
+     "pct_doubled": 3.0,
+     "pct_halved": 2.0,
+     "median_ret": 9.44,
+     "sp500_ret": 7.43
     }
    ],
    "spx": [
@@ -1841,6 +1850,10 @@
     [
      "2026-12-18",
      7301.33
+    ],
+    [
+     "2026-12-21",
+     7342.57
     ]
    ],
    "path": [
@@ -2200,6 +2213,13 @@
      "pct_halved": 2.0,
      "median_ret": 9.59,
      "sp500_ret": 6.66
+    },
+    {
+     "date": "2026-12-21",
+     "pct_doubled": 3.6,
+     "pct_halved": 2.0,
+     "median_ret": 9.4,
+     "sp500_ret": 7.26
     }
    ],
    "year": 2026,
@@ -2207,28 +2227,28 @@
    "n_members": 503,
    "n_with_data": 500,
    "coverage_pct": 99.4,
-   "pct_doubled": 3.4,
+   "pct_doubled": 3.6,
    "pct_halved": 2.0,
-   "n_doubled": 17,
+   "n_doubled": 18,
    "n_halved": 10,
    "pct_up50": 9.2,
-   "pct_down30": 6.2,
-   "median_ret": 9.59,
-   "sp500_ret": 6.66,
-   "nasdaq_ret": 7.08,
+   "pct_down30": 6.0,
+   "median_ret": 9.4,
+   "sp500_ret": 7.26,
+   "nasdaq_ret": 7.63,
    "top5": {
-    "MRNA": 7.164,
-    "SNDK": 2.111,
-    "DELL": 1.844,
-    "MU": 1.827,
-    "PANW": 1.646
+    "MRNA": 7.2,
+    "SNDK": 1.984,
+    "DELL": 1.845,
+    "MU": 1.776,
+    "PANW": 1.679
    },
    "bottom5": {
-    "FICO": -0.625,
-    "FIS": -0.617,
-    "COIN": -0.586,
+    "FICO": -0.63,
+    "FIS": -0.611,
+    "COIN": -0.584,
     "INTU": -0.575,
-    "LULU": -0.564
+    "LULU": -0.569
    }
   }
  ]
