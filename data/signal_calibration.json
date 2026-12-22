@@ -8,41 +8,41 @@
       "horizon": "120d",
       "n": 3231,
       "predicted_mean": 0.31670302909316006,
-      "realized_mean": 0.03752220550913016,
-      "ratio": 0.11847757066476551,
+      "realized_mean": 0.037612714329928715,
+      "ratio": 0.11876335517733465,
       "beat_rate": 0.2290312596719282,
-      "correlation": 0.156271363925615,
-      "realized_p10": -0.403452
+      "correlation": 0.15623033030095984,
+      "realized_p10": -0.403448
     },
     "20d": {
       "horizon": "20d",
       "n": 12049,
       "predicted_mean": 0.09393583575400477,
-      "realized_mean": -0.013724308407336743,
-      "ratio": -0.14610301060478545,
+      "realized_mean": -0.0136778726035356,
+      "ratio": -0.14560867525951054,
       "beat_rate": 0.22806871939580048,
-      "correlation": 0.038156838149312214,
+      "correlation": 0.0386384278592067,
       "realized_p10": -0.1974694
     },
     "5d": {
       "horizon": "5d",
       "n": 1751,
       "predicted_mean": 0.07173370416904623,
-      "realized_mean": -0.0024579240434037665,
-      "ratio": -0.03426456324646879,
-      "beat_rate": 0.2067390062821245,
-      "correlation": 0.07969864930153815,
+      "realized_mean": -0.0023006190748143906,
+      "ratio": -0.03207166145209506,
+      "beat_rate": 0.2073101085094232,
+      "correlation": 0.08086143014227731,
       "realized_p10": -0.120528
     },
     "60d": {
       "horizon": "60d",
       "n": 9087,
       "predicted_mean": 0.19502787179487266,
-      "realized_mean": -0.040396136678771906,
-      "ratio": -0.20713006970234463,
-      "beat_rate": 0.18091779465170024,
-      "correlation": -0.035781120530682366,
-      "realized_p10": -0.32705399999999996
+      "realized_mean": -0.0403103532518984,
+      "ratio": -0.20669021756180683,
+      "beat_rate": 0.1808077473313525,
+      "correlation": -0.0354927134344,
+      "realized_p10": -0.3270046
     }
   },
   "note": "Posted edge is the mean forward return of ~10 independent historical episodes, selected as the best of roughly 7,800 candidates. It is a research statistic, not a forecast: ratio is what edges like it have actually delivered. Use for reviewing holdings, not for picking."
