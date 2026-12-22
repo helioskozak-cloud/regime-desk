@@ -400,13 +400,13 @@
   },
   {
    "ttm": {
-    "date": "2026-12-21",
-    "from": "2025-12-19",
+    "date": "2026-12-22",
+    "from": "2025-12-22",
     "n": 500,
-    "pct_doubled": 3.4,
+    "pct_doubled": 2.8,
     "pct_halved": 2.0,
-    "median_ret": 9.15,
-    "sp500_ret": 7.53
+    "median_ret": 9.45,
+    "sp500_ret": 6.17
    },
    "ttm_path": [
     {
@@ -869,13 +869,13 @@
      "sp500_ret": 7.77
     },
     {
-     "date": "2026-12-21",
-     "from": "2025-12-19",
+     "date": "2026-12-22",
+     "from": "2025-12-22",
      "n": 500,
-     "pct_doubled": 3.4,
+     "pct_doubled": 2.8,
      "pct_halved": 2.0,
-     "median_ret": 9.15,
-     "sp500_ret": 7.53
+     "median_ret": 9.45,
+     "sp500_ret": 6.17
     }
    ],
    "spx": [
@@ -1854,6 +1854,10 @@
     [
      "2026-12-21",
      7349.16
+    ],
+    [
+     "2026-12-22",
+     7302.59
     ]
    ],
    "path": [
@@ -2215,11 +2219,11 @@
      "sp500_ret": 6.66
     },
     {
-     "date": "2026-12-21",
-     "pct_doubled": 3.4,
-     "pct_halved": 2.0,
-     "median_ret": 9.59,
-     "sp500_ret": 7.36
+     "date": "2026-12-22",
+     "pct_doubled": 3.2,
+     "pct_halved": 1.8,
+     "median_ret": 9.87,
+     "sp500_ret": 6.68
     }
    ],
    "year": 2026,
@@ -2227,28 +2231,28 @@
    "n_members": 503,
    "n_with_data": 500,
    "coverage_pct": 99.4,
-   "pct_doubled": 3.4,
-   "pct_halved": 2.0,
-   "n_doubled": 17,
-   "n_halved": 10,
-   "pct_up50": 9.2,
-   "pct_down30": 6.2,
-   "median_ret": 9.59,
-   "sp500_ret": 7.36,
-   "nasdaq_ret": 7.64,
+   "pct_doubled": 3.2,
+   "pct_halved": 1.8,
+   "n_doubled": 16,
+   "n_halved": 9,
+   "pct_up50": 9.0,
+   "pct_down30": 6.0,
+   "median_ret": 9.87,
+   "sp500_ret": 6.68,
+   "nasdaq_ret": 6.35,
    "top5": {
-    "MRNA": 7.164,
-    "SNDK": 2.111,
-    "DELL": 1.844,
-    "MU": 1.827,
-    "PANW": 1.646
+    "MRNA": 7.579,
+    "SNDK": 1.858,
+    "DELL": 1.704,
+    "MU": 1.657,
+    "PANW": 1.64
    },
    "bottom5": {
-    "FICO": -0.625,
-    "FIS": -0.617,
-    "COIN": -0.586,
-    "INTU": -0.575,
-    "LULU": -0.564
+    "FICO": -0.633,
+    "FIS": -0.607,
+    "COIN": -0.574,
+    "INTU": -0.57,
+    "LULU": -0.563
    }
   }
  ]
