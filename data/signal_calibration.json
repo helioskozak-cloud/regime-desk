@@ -1,27 +1,27 @@
 {
-  "resolved": 26118,
+  "resolved": 26117,
   "first_run": "2026-02-23",
   "last_run": "2026-12-15",
-  "beat_rate": 0.21042958878934068,
+  "beat_rate": 0.21043764597771566,
   "horizons": {
     "120d": {
       "horizon": "120d",
       "n": 3231,
       "predicted_mean": 0.31670302909316006,
-      "realized_mean": 0.03764793717115432,
-      "ratio": 0.11887457243132321,
+      "realized_mean": 0.03764797647787051,
+      "ratio": 0.11887469654354374,
       "beat_rate": 0.2290312596719282,
-      "correlation": 0.1561945866088075,
+      "correlation": 0.15619455314521313,
       "realized_p10": -0.403448
     },
     "20d": {
       "horizon": "20d",
       "n": 12049,
       "predicted_mean": 0.09393583575400477,
-      "realized_mean": -0.013656499460536193,
-      "ratio": -0.1453811460867742,
+      "realized_mean": -0.013656499128558435,
+      "ratio": -0.14538114255268356,
       "beat_rate": 0.22806871939580048,
-      "correlation": 0.03868495714524347,
+      "correlation": 0.038684957600372355,
       "realized_p10": -0.1974034
     },
     "5d": {
@@ -31,18 +31,18 @@
       "realized_mean": -0.002287723586521986,
       "ratio": -0.03189189256323334,
       "beat_rate": 0.20788121073672186,
-      "correlation": 0.08033493245543342,
+      "correlation": 0.0803349345886969,
       "realized_p10": -0.120528
     },
     "60d": {
       "horizon": "60d",
-      "n": 9087,
-      "predicted_mean": 0.19502787179487266,
-      "realized_mean": -0.040310800154066295,
-      "ratio": -0.20669250904026978,
-      "beat_rate": 0.18091779465170024,
-      "correlation": -0.035523830654643734,
-      "realized_p10": -0.3270046
+      "n": 9086,
+      "predicted_mean": 0.1950414381466,
+      "realized_mean": -0.040321909861325174,
+      "ratio": -0.20673509303708995,
+      "beat_rate": 0.18093770636143516,
+      "correlation": -0.03549108818487422,
+      "realized_p10": -0.3270075
     }
   },
   "note": "Posted edge is the mean forward return of ~10 independent historical episodes, selected as the best of roughly 7,800 candidates. It is a research statistic, not a forecast: ratio is what edges like it have actually delivered. Use for reviewing holdings, not for picking."
