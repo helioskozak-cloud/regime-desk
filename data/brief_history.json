@@ -1372,16 +1372,16 @@
   "2026-12-21": {
    "asof": "2026-12-21",
    "regime": "Recovery",
-   "streak": 2,
+   "streak": 3,
    "spy": {
-    "ret_5d": 0.05224,
-    "ret_20d": 0.06387,
-    "vol_20d": 0.0168,
-    "drawdown_60d": -0.05805
+    "ret_5d": 0.06142,
+    "ret_20d": 0.01187,
+    "vol_20d": 0.0133,
+    "drawdown_60d": -0.0619
    },
    "breadth": {
-    "value": 0.3772,
-    "pct_rank": 0.1724
+    "value": 0.3817,
+    "pct_rank": 0.1769
    },
    "persistence": {
     "value": 0.045,
@@ -1389,7 +1389,7 @@
    },
    "reversal": {
     "value": 0.3874,
-    "base_rate": 0.455,
+    "base_rate": 0.4551,
     "label": "Recovery"
    },
    "next_regime": {
@@ -1400,48 +1400,48 @@
    "risks": {
     "Volatility Regime": [
      "low",
-     0.18
+     0.19
     ],
     "Credit Stress": [
-     "low",
-     0.41
+     "moderate",
+     0.45
     ],
     "Rate Re-pricing": [
      "moderate",
-     0.58
+     0.6
     ],
     "Growth Slowdown": [
-     "low",
-     0.38
+     "moderate",
+     0.62
     ],
     "Inflation Re-pricing": [
      "low",
-     0.23
+     0.24
     ],
     "Dollar Headwind": [
      "low",
-     0.42
+     0.4
     ],
     "Complacency Risk": [
      "low",
-     0.26
+     0.08
     ]
    },
-   "vix": 17.0,
+   "vix": 17.3,
    "scanner_top": [
-    "OLB",
-    "QNME",
-    "RPD",
-    "RBLX",
-    "S",
-    "XERS",
-    "GDYN",
+    "DFSC",
     "CNEY",
-    "CDNA",
-    "BB"
+    "VRDN",
+    "S",
+    "DMRA",
+    "NTSK",
+    "IRWD",
+    "CRTO",
+    "XERS",
+    "CHPT"
    ],
    "bubble_ttm": {
-    "pct_doubled": 3.4,
+    "pct_doubled": 3.2,
     "pct_halved": 1.8
    }
   },
