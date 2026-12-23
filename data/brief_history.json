@@ -1374,13 +1374,13 @@
    "regime": "Recovery",
    "streak": 3,
    "spy": {
-    "ret_5d": 0.07012,
-    "ret_20d": 0.02016,
+    "ret_5d": 0.07009,
+    "ret_20d": 0.02014,
     "vol_20d": 0.01327,
-    "drawdown_60d": -0.05421
+    "drawdown_60d": -0.05424
    },
    "breadth": {
-    "value": 0.3817,
+    "value": 0.3816,
     "pct_rank": 0.1769
    },
    "persistence": {
@@ -1400,11 +1400,11 @@
    "risks": {
     "Volatility Regime": [
      "low",
-     0.14
+     0.13
     ],
     "Credit Stress": [
      "low",
-     0.44
+     0.43
     ],
     "Rate Re-pricing": [
      "moderate",
@@ -1416,7 +1416,7 @@
     ],
     "Inflation Re-pricing": [
      "low",
-     0.25
+     0.26
     ],
     "Dollar Headwind": [
      "low",
@@ -1427,22 +1427,22 @@
      0.12
     ]
    },
-   "vix": 15.8,
+   "vix": 15.7,
    "scanner_top": [
     "DFSC",
     "VRDN",
     "S",
     "CNEY",
     "DMRA",
-    "SLGL",
     "CRTO",
+    "SLGL",
     "NTSK",
     "XERS",
     "ATEN"
    ],
    "bubble_ttm": {
-    "pct_doubled": 3.6,
-    "pct_halved": 1.8
+    "pct_doubled": 2.86,
+    "pct_halved": 2.24
    }
   },
   "2026-12-22": {

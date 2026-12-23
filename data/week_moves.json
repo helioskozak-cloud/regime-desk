@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T21:09:09+00:00",
+ "generated_at": "2026-12-23T21:57:18+00:00",
  "as_of": "2026-12-23",
  "window": 5,
  "sessions": [
@@ -16,24 +16,24 @@
    {
     "ticker": "SPY",
     "label": "S&P 500",
-    "ret_5d": 0.07012,
+    "ret_5d": 0.07009,
     "pct": 0.9973,
     "pct_abs": 0.9919,
     "sigma": 3.23,
     "prior_5d": -0.04941,
     "n_hist": 745,
-    "close": 734.46
+    "close": 734.44
    },
    {
     "ticker": "RSP",
     "label": "S&P 500 equal weight",
-    "ret_5d": 0.04511,
+    "ret_5d": 0.04548,
     "pct": 0.9906,
     "pct_abs": 0.9758,
-    "sigma": 2.5,
+    "sigma": 2.52,
     "prior_5d": -0.04748,
     "n_hist": 745,
-    "close": 215.985
+    "close": 216.06
    },
    {
     "ticker": "QQQ",
@@ -49,24 +49,24 @@
    {
     "ticker": "DIA",
     "label": "Dow",
-    "ret_5d": 0.04987,
+    "ret_5d": 0.04978,
     "pct": 0.9919,
     "pct_abs": 0.9799,
-    "sigma": 2.45,
+    "sigma": 2.44,
     "prior_5d": -0.05903,
     "n_hist": 745,
-    "close": 500.21
+    "close": 500.17
    },
    {
     "ticker": "IWM",
     "label": "Russell 2000",
-    "ret_5d": 0.03995,
-    "pct": 0.9221,
-    "pct_abs": 0.8604,
+    "ret_5d": 0.03976,
+    "pct": 0.9181,
+    "pct_abs": 0.8564,
     "sigma": 1.48,
     "prior_5d": -0.04761,
     "n_hist": 745,
-    "close": 266.82
+    "close": 266.77
    }
   ],
   "sector": [
@@ -84,46 +84,46 @@
    {
     "ticker": "XLC",
     "label": "Communication Services",
-    "ret_5d": 0.08294,
+    "ret_5d": 0.08322,
     "pct": 0.9987,
     "pct_abs": 0.9946,
-    "sigma": 3.23,
+    "sigma": 3.24,
     "prior_5d": -0.03364,
     "n_hist": 745,
-    "close": 116.59
+    "close": 116.62
    },
    {
     "ticker": "XLY",
     "label": "Consumer Discretionary",
-    "ret_5d": 0.04438,
+    "ret_5d": 0.04403,
     "pct": 0.9436,
     "pct_abs": 0.902,
-    "sigma": 1.53,
+    "sigma": 1.52,
     "prior_5d": -0.03012,
     "n_hist": 745,
-    "close": 118.43
+    "close": 118.39
    },
    {
     "ticker": "XLP",
     "label": "Consumer Staples",
-    "ret_5d": 0.01561,
+    "ret_5d": 0.0155,
     "pct": 0.8013,
-    "pct_abs": 0.6671,
+    "pct_abs": 0.6658,
     "sigma": 0.69,
     "prior_5d": -0.04436,
     "n_hist": 745,
-    "close": 88.38
+    "close": 88.37
    },
    {
     "ticker": "XLF",
     "label": "Financials",
-    "ret_5d": 0.05522,
+    "ret_5d": 0.05541,
     "pct": 0.9906,
     "pct_abs": 0.9785,
-    "sigma": 2.49,
+    "sigma": 2.5,
     "prior_5d": -0.06315,
     "n_hist": 745,
-    "close": 55.51
+    "close": 55.52
    },
    {
     "ticker": "XLV",
@@ -139,46 +139,46 @@
    {
     "ticker": "XLI",
     "label": "Industrials",
-    "ret_5d": 0.06238,
+    "ret_5d": 0.06241,
     "pct": 0.9933,
     "pct_abs": 0.9879,
     "sigma": 2.27,
     "prior_5d": -0.04545,
     "n_hist": 745,
-    "close": 168.565
+    "close": 168.57
    },
    {
     "ticker": "XLE",
     "label": "Energy",
-    "ret_5d": 0.08744,
+    "ret_5d": 0.08762,
     "pct": 1.0,
     "pct_abs": 0.9879,
     "sigma": 2.58,
     "prior_5d": -0.09097,
     "n_hist": 745,
-    "close": 61.53
+    "close": 61.54
    },
    {
     "ticker": "XLB",
     "label": "Materials",
-    "ret_5d": 0.03556,
-    "pct": 0.9383,
-    "pct_abs": 0.8738,
-    "sigma": 1.31,
+    "ret_5d": 0.03578,
+    "pct": 0.9396,
+    "pct_abs": 0.8752,
+    "sigma": 1.32,
     "prior_5d": -0.06122,
     "n_hist": 745,
-    "close": 49.3
+    "close": 49.31
    },
    {
     "ticker": "XLU",
     "label": "Utilities",
-    "ret_5d": 0.04311,
-    "pct": 0.9812,
-    "pct_abs": 0.9584,
-    "sigma": 1.92,
+    "ret_5d": 0.04335,
+    "pct": 0.9839,
+    "pct_abs": 0.9624,
+    "sigma": 1.94,
     "prior_5d": -0.04186,
     "n_hist": 745,
-    "close": 43.34
+    "close": 43.35
    },
    {
     "ticker": "XLRE",
@@ -205,35 +205,35 @@
    {
     "ticker": "KRE",
     "label": "Regional banks",
-    "ret_5d": 0.0204,
+    "ret_5d": 0.02066,
     "pct": 0.7248,
-    "pct_abs": 0.4832,
-    "sigma": 0.71,
+    "pct_abs": 0.4846,
+    "sigma": 0.72,
     "prior_5d": -0.08213,
     "n_hist": 745,
-    "close": 60.995
+    "close": 61.01
    },
    {
     "ticker": "XBI",
     "label": "Biotech (equal weight)",
-    "ret_5d": 0.01371,
+    "ret_5d": 0.01374,
     "pct": 0.6188,
     "pct_abs": 0.3168,
     "sigma": 0.31,
     "prior_5d": -0.01625,
     "n_hist": 745,
-    "close": 157.135
+    "close": 157.14
    },
    {
     "ticker": "ITB",
     "label": "Homebuilders",
-    "ret_5d": -0.01773,
-    "pct": 0.357,
-    "pct_abs": 0.3356,
+    "ret_5d": -0.01785,
+    "pct": 0.3557,
+    "pct_abs": 0.3383,
     "sigma": -0.4,
     "prior_5d": -0.06852,
     "n_hist": 745,
-    "close": 84.21
+    "close": 84.2
    }
   ],
   "cross": [
@@ -262,57 +262,57 @@
    {
     "ticker": "LQD",
     "label": "IG corporates",
-    "ret_5d": -0.00561,
+    "ret_5d": -0.00556,
     "pct": 0.2201,
     "pct_abs": 0.4926,
-    "sigma": -0.7,
+    "sigma": -0.69,
     "prior_5d": 0.00814,
     "n_hist": 745,
-    "close": 103.025
+    "close": 103.03
    },
    {
     "ticker": "HYG",
     "label": "High yield",
-    "ret_5d": 0.00701,
-    "pct": 0.8765,
-    "pct_abs": 0.8027,
-    "sigma": 1.26,
+    "ret_5d": 0.00727,
+    "pct": 0.8872,
+    "pct_abs": 0.8228,
+    "sigma": 1.31,
     "prior_5d": -0.00184,
     "n_hist": 745,
-    "close": 76.18
+    "close": 76.2
    },
    {
     "ticker": "GLD",
     "label": "Gold",
-    "ret_5d": -0.02294,
+    "ret_5d": -0.02306,
     "pct": 0.153,
-    "pct_abs": 0.6107,
+    "pct_abs": 0.6134,
     "sigma": -0.54,
     "prior_5d": -0.0159,
     "n_hist": 745,
-    "close": 331.35
+    "close": 331.31
    },
    {
     "ticker": "USO",
     "label": "Crude oil",
-    "ret_5d": 0.07907,
+    "ret_5d": 0.07913,
     "pct": 0.9248,
     "pct_abs": 0.8725,
     "sigma": 1.08,
     "prior_5d": -0.0713,
     "n_hist": 745,
-    "close": 137.4625
+    "close": 137.47
    },
    {
     "ticker": "UUP",
     "label": "US dollar",
-    "ret_5d": -0.01702,
-    "pct": 0.0268,
-    "pct_abs": 0.945,
-    "sigma": -2.13,
+    "ret_5d": -0.01685,
+    "pct": 0.0282,
+    "pct_abs": 0.9423,
+    "sigma": -2.1,
     "prior_5d": 0.01035,
     "n_hist": 745,
-    "close": 29.745
+    "close": 29.75
    },
    {
     "ticker": "EFA",
@@ -374,17 +374,6 @@
    "n_hist": 745
   },
   {
-   "theme": "Consumer Discretionary",
-   "n": 265,
-   "up": 184,
-   "ret_5d": 0.06443,
-   "pct": 0.9826,
-   "pct_abs": 0.9732,
-   "sigma": 2.12,
-   "prior_5d": -0.05894,
-   "n_hist": 745
-  },
-  {
    "theme": "Defense",
    "n": 16,
    "up": 16,
@@ -394,6 +383,17 @@
    "sigma": 1.27,
    "prior_5d": 0.02592,
    "n_hist": 743
+  },
+  {
+   "theme": "Consumer Discretionary",
+   "n": 264,
+   "up": 183,
+   "ret_5d": 0.05933,
+   "pct": 0.9758,
+   "pct_abs": 0.9651,
+   "sigma": 1.95,
+   "prior_5d": -0.05894,
+   "n_hist": 745
   },
   {
    "theme": "Technology",
@@ -410,10 +410,10 @@
    "theme": "Communication Services",
    "n": 93,
    "up": 80,
-   "ret_5d": 0.03934,
-   "pct": 0.9463,
-   "pct_abs": 0.8926,
-   "sigma": 1.49,
+   "ret_5d": 0.03923,
+   "pct": 0.945,
+   "pct_abs": 0.8913,
+   "sigma": 1.48,
    "prior_5d": -0.0204,
    "n_hist": 745
   },
@@ -432,10 +432,10 @@
    "theme": "Industrials",
    "n": 349,
    "up": 310,
-   "ret_5d": 0.02813,
-   "pct": 0.8389,
-   "pct_abs": 0.6993,
-   "sigma": 0.84,
+   "ret_5d": 0.0285,
+   "pct": 0.843,
+   "pct_abs": 0.7087,
+   "sigma": 0.85,
    "prior_5d": -0.05169,
    "n_hist": 745
   },
