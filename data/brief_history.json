@@ -1526,27 +1526,27 @@
    "regime": "Calm Uptrend",
    "streak": 1,
    "spy": {
-    "ret_5d": 0.03217,
-    "ret_20d": 0.03568,
-    "vol_20d": 0.01335,
-    "drawdown_60d": -0.04726
+    "ret_5d": 0.03268,
+    "ret_20d": 0.0362,
+    "vol_20d": 0.01336,
+    "drawdown_60d": -0.04678
    },
    "breadth": {
-    "value": 0.4659,
-    "pct_rank": 0.2543
+    "value": 0.4606,
+    "pct_rank": 0.2472
    },
    "persistence": {
-    "value": 0.4681,
+    "value": 0.4683,
     "label": "Calm Uptrend"
    },
    "reversal": {
-    "value": 0.348,
+    "value": 0.3478,
     "base_rate": 0.4552,
     "label": "Calm Uptrend"
    },
    "next_regime": {
     "value": "Calm Uptrend",
-    "share": 0.4681,
+    "share": 0.4683,
     "label": "Calm Uptrend"
    },
    "risks": {
@@ -1560,7 +1560,7 @@
     ],
     "Rate Re-pricing": [
      "elevated",
-     0.68
+     0.69
     ],
     "Growth Slowdown": [
      "moderate",
@@ -1579,18 +1579,18 @@
      0.18
     ]
    },
-   "vix": 14.9,
+   "vix": 14.8,
    "scanner_top": [
     "DFSC",
     "NTSK",
     "RPD",
     "S",
-    "CHPT",
     "RDWR",
     "CNEY",
-    "DMRA",
     "UI",
-    "PANW"
+    "DMRA",
+    "PANW",
+    "PUBM"
    ],
    "bubble_ttm": {
     "pct_doubled": 3.6,

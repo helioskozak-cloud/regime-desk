@@ -1,8 +1,8 @@
 {
-  "ret_5d": 0.03217,
-  "ret_20d": 0.03568,
-  "vol_20d": 0.01335,
-  "drawdown_60d": -0.04726,
+  "ret_5d": 0.03268,
+  "ret_20d": 0.0362,
+  "vol_20d": 0.01336,
+  "drawdown_60d": -0.04678,
   "history": [
     {
       "ret_5d": 0.01739,
@@ -119,10 +119,10 @@
       "drawdown_60d": -0.05424
     },
     {
-      "ret_5d": 0.03217,
-      "ret_20d": 0.03568,
-      "vol_20d": 0.01335,
-      "drawdown_60d": -0.04726
+      "ret_5d": 0.03268,
+      "ret_20d": 0.0362,
+      "vol_20d": 0.01336,
+      "drawdown_60d": -0.04678
     }
   ],
   "regime_streak": 1,
@@ -132,35 +132,35 @@
       "regime": "Calm Uptrend",
       "spy_ret_20d": 0.0856,
       "breadth": 0.5503,
-      "distance": 1.0273
+      "distance": 1.0136
     },
     {
       "date": "2024-08-16",
       "regime": "Elevated Volatility",
       "spy_ret_20d": 0.0154,
-      "breadth": 0.6736,
-      "distance": 1.2751
+      "breadth": 0.6735,
+      "distance": 1.263
     },
     {
       "date": "2026-06-17",
       "regime": "Range",
       "spy_ret_20d": 0.0057,
-      "breadth": 0.5784,
-      "distance": 1.3194
+      "breadth": 0.5781,
+      "distance": 1.3281
     },
     {
-      "date": "2025-05-08",
-      "regime": "Recovery",
-      "spy_ret_20d": 0.0603,
-      "breadth": 0.637,
-      "distance": 1.5302
+      "date": "2025-05-12",
+      "regime": "Bull Trend",
+      "spy_ret_20d": 0.0345,
+      "breadth": 0.7438,
+      "distance": 1.5147
     },
     {
       "date": "2024-07-31",
       "regime": "Range",
       "spy_ret_20d": 0.0136,
-      "breadth": 0.7341,
-      "distance": 1.5733
+      "breadth": 0.734,
+      "distance": 1.5853
     }
   ],
   "analog_forward": {
@@ -185,23 +185,23 @@
   "measures": {
     "breadth": {
       "ma": 50,
-      "n": 3563,
-      "n_typical": 3568,
+      "n": 3567,
+      "n_typical": 3570,
       "days": 704,
       "asof": "2026-12-24",
-      "value": 0.4659,
+      "value": 0.4606,
       "range30": {
-        "lo": 0.2693,
+        "lo": 0.2691,
         "hi": 0.4916
       },
       "range90": {
-        "lo": 0.2548,
+        "lo": 0.2549,
         "hi": 0.6317
       },
-      "pct_rank": 0.2543,
+      "pct_rank": 0.2472,
       "history": [
-        0.4636,
-        0.4519,
+        0.4633,
+        0.4517,
         0.4654,
         0.4854,
         0.4916,
@@ -209,30 +209,30 @@
         0.4457,
         0.4388,
         0.4545,
-        0.3385,
-        0.3314,
-        0.3132,
-        0.2693,
-        0.2729,
-        0.3168,
-        0.3664,
+        0.3386,
+        0.3312,
+        0.313,
+        0.2691,
+        0.2728,
+        0.3167,
+        0.3662,
         0.3818,
-        0.3647,
+        0.3648,
         0.4012,
-        0.4659
+        0.4606
       ]
     },
     "persistence": {
       "label": "Calm Uptrend",
       "horizon": 20,
-      "days": 3262,
+      "days": 3261,
       "held": 1527,
-      "base_rate": 0.3822,
+      "base_rate": 0.3821,
       "spells": 597,
       "median_spell": 3.0,
       "streak": 1,
       "history_sessions": 8515,
-      "value": 0.4681
+      "value": 0.4683
     },
     "momentum_scale": {
       "sessions": 8506,
@@ -254,26 +254,26 @@
     "next_regime": {
       "label": "Calm Uptrend",
       "horizon": 20,
-      "days": 3262,
+      "days": 3261,
       "spells": 597,
       "history_sessions": 8515,
       "rows": [
         {
           "label": "Calm Uptrend",
-          "share": 0.4681,
+          "share": 0.4683,
           "n": 1527,
-          "base_rate": 0.3822
+          "base_rate": 0.3821
         },
         {
           "label": "Range",
-          "share": 0.2333,
+          "share": 0.2334,
           "n": 761,
-          "base_rate": 0.166
+          "base_rate": 0.1661
         },
         {
           "label": "Drifting Lower",
-          "share": 0.18,
-          "n": 587,
+          "share": 0.1797,
+          "n": 586,
           "base_rate": 0.1324
         },
         {
@@ -325,13 +325,13 @@
     "reversal": {
       "label": "Calm Uptrend",
       "horizon": 20,
-      "days": 3259,
-      "reversed": 1134,
+      "days": 3258,
+      "reversed": 1133,
       "spells": 597,
       "base_days": 8479,
       "base_rate": 0.4552,
-      "trailing_20d": 0.03567,
-      "value": 0.348
+      "trailing_20d": 0.0362,
+      "value": 0.3478
     },
     "analog_next": {
       "horizon": 20,
