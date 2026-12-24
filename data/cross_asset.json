@@ -3,119 +3,119 @@
     {
       "name": "SPY 5-Day Return",
       "asset": "SPY",
-      "value": "+5.8%",
+      "value": "+2.9%",
       "signal": "bullish",
       "context": "Short-term price momentum"
     },
     {
       "name": "SPY 20-Day Return",
       "asset": "SPY",
-      "value": "+2.5%",
+      "value": "+3.2%",
       "signal": "bullish",
       "context": "Medium-term trend strength"
     },
     {
       "name": "10Y+ Treasuries",
       "asset": "TLT",
-      "value": "-1.2% (20d)",
-      "signal": "neutral",
-      "context": "20d ret -1.2% \u2014 range-bound rates"
+      "value": "-2.2% (20d)",
+      "signal": "bullish",
+      "context": "20d ret -2.2% \u2014 sell-off = rising rates"
     },
     {
       "name": "High-Yield Credit",
       "asset": "HYG",
-      "value": "+0.8% (20d)",
+      "value": "+0.7% (20d)",
       "signal": "neutral",
-      "context": "20d ret +0.8% \u2014 stable credit"
+      "context": "20d ret +0.7% \u2014 stable credit"
     },
     {
       "name": "Gold",
       "asset": "GLD",
-      "value": "+1.8% (20d)",
+      "value": "+1.6% (20d)",
       "signal": "neutral",
-      "context": "20d ret +1.8% \u2014 no safe-haven premium"
+      "context": "20d ret +1.6% \u2014 no safe-haven premium"
     },
     {
       "name": "USD Index",
       "asset": "UUP",
-      "value": "+0.4% (20d)",
+      "value": "+0.3% (20d)",
       "signal": "neutral",
-      "context": "20d ret +0.4% \u2014 dollar neutral"
+      "context": "20d ret +0.3% \u2014 dollar neutral"
     },
     {
       "name": "Crude Oil",
       "asset": "USO",
-      "value": "+1.5% (20d)",
-      "signal": "neutral",
-      "context": "20d ret +1.5% \u2014 stable oil"
+      "value": "-2.6% (20d)",
+      "signal": "bearish",
+      "context": "20d ret -2.6% \u2014 stable oil"
     },
     {
       "name": "VIX Level",
       "asset": "VIX",
-      "value": "15.7",
+      "value": "15.4",
       "signal": "bullish",
       "context": "Below 18 = calm; 18\u201325 = caution; above 25 = fear"
     },
     {
       "name": "Semiconductors",
       "asset": "SMH",
-      "value": "+6.1% (20d)",
+      "value": "+7.4% (20d)",
       "signal": "bullish",
-      "context": "20d ret +6.1% \u2014 semis leading; AI demand intact"
+      "context": "20d ret +7.4% \u2014 semis leading; AI demand intact"
     },
     {
       "name": "Russell 2000",
       "asset": "IWM",
-      "value": "+0.3% (20d)",
+      "value": "-0.1% (20d)",
       "signal": "neutral",
-      "context": "20d ret +0.3% \u2014 mixed breadth"
+      "context": "20d ret -0.1% \u2014 mixed breadth"
     },
     {
       "name": "Copper",
       "asset": "CPER",
-      "value": "+0.4% (20d)",
+      "value": "+1.0% (20d)",
       "signal": "neutral",
-      "context": "20d ret +0.4% \u2014 copper flat"
+      "context": "20d ret +1.0% \u2014 copper flat"
     },
     {
       "name": "TIPS / Breakevens",
       "asset": "TIP",
-      "value": "-0.4% (20d)",
+      "value": "-0.8% (20d)",
       "signal": "neutral",
-      "context": "20d ret -0.4% \u2014 inflation expectations contained"
+      "context": "20d ret -0.8% \u2014 inflation expectations contained"
     },
     {
       "name": "Nasdaq 100",
       "asset": "QQQ",
-      "value": "+6.3% (20d)",
+      "value": "+7.6% (20d)",
       "signal": "bullish",
-      "context": "20d ret +6.3% \u2014 growth leadership intact"
+      "context": "20d ret +7.6% \u2014 growth leadership intact"
     },
     {
       "name": "Financials",
       "asset": "XLF",
-      "value": "-0.7% (20d)",
+      "value": "-0.9% (20d)",
       "signal": "neutral",
-      "context": "20d ret -0.7% \u2014 financials lagging"
+      "context": "20d ret -0.9% \u2014 financials lagging"
     }
   ],
   "risks": [
     {
       "name": "Volatility Regime",
       "level": "low",
-      "score": 0.13,
-      "description": "VIX at 15.7. Calm regime; vol suppression in force.",
+      "score": 0.12,
+      "description": "VIX at 15.4. Calm regime; vol suppression in force.",
       "invalidation": "VIX mean-reverts below 18 and holds for 5 sessions",
       "explain": {
         "input_label": "VIX",
-        "input_value": "15.7",
+        "input_value": "15.4",
         "moderate_at": "24.6",
         "elevated_at": "30.2",
         "input_rises": true,
         "note": null
       },
       "range30": {
-        "lo": 0.131,
+        "lo": 0.121,
         "hi": 0.853
       },
       "range90": {
@@ -127,19 +127,19 @@
     {
       "name": "Credit Stress",
       "level": "low",
-      "score": 0.42,
-      "description": "HYG 20d +0.8%. Credit broadly constructive; no systemic signal.",
+      "score": 0.43,
+      "description": "HYG 20d +0.7%. Credit broadly constructive; no systemic signal.",
       "invalidation": "HYG recovers to 20d positive return",
       "explain": {
         "input_label": "HYG 20-day return",
-        "input_value": "+0.8%",
+        "input_value": "+0.7%",
         "moderate_at": "+0.5%",
         "elevated_at": "-1.5%",
         "input_rises": false,
         "note": null
       },
       "range30": {
-        "lo": 0.377,
+        "lo": 0.415,
         "hi": 0.63
       },
       "range90": {
@@ -150,13 +150,13 @@
     },
     {
       "name": "Rate Re-pricing",
-      "level": "moderate",
-      "score": 0.59,
-      "description": "TLT 20d -1.2%. Bond sell-off = rates rising; duration assets under pressure.",
+      "level": "elevated",
+      "score": 0.68,
+      "description": "TLT 20d -2.2%. Bond sell-off = rates rising; duration assets under pressure.",
       "invalidation": "TLT stabilises or rallies; 10Y yield falls below recent range",
       "explain": {
         "input_label": "TLT 20-day return",
-        "input_value": "-1.2%",
+        "input_value": "-2.2%",
         "moderate_at": "+0.6%",
         "elevated_at": "-1.9%",
         "input_rises": false,
@@ -164,7 +164,7 @@
       },
       "range30": {
         "lo": 0.168,
-        "hi": 0.654
+        "hi": 0.677
       },
       "range90": {
         "lo": 0.0,
@@ -175,12 +175,12 @@
     {
       "name": "Growth Slowdown",
       "level": "moderate",
-      "score": 0.48,
-      "description": "Copper 20d +0.4%, IWM +0.3%. Cyclicals constructive; growth fears not confirmed.",
+      "score": 0.47,
+      "description": "Copper 20d +1.0%, IWM -0.1%. Cyclicals constructive; growth fears not confirmed.",
       "invalidation": "Copper and IWM both sustain positive 20d momentum",
       "explain": {
         "input_label": "Copper + Russell 2000, 20-day returns added",
-        "input_value": "+0.6%",
+        "input_value": "+0.9%",
         "moderate_at": "+1.7%",
         "elevated_at": "-5.0%",
         "input_rises": false,
@@ -199,12 +199,12 @@
     {
       "name": "Inflation Re-pricing",
       "level": "low",
-      "score": 0.26,
-      "description": "TIPS 20d -0.4%. Inflation expectations contained; Fed credibility intact.",
+      "score": 0.24,
+      "description": "TIPS 20d -0.8%. Inflation expectations contained; Fed credibility intact.",
       "invalidation": "TIPS underperform nominal treasuries; breakevens fall",
       "explain": {
         "input_label": "TIP 20-day return",
-        "input_value": "-0.4%",
+        "input_value": "-0.8%",
         "moderate_at": "+1.9%",
         "elevated_at": "+4.4%",
         "input_rises": true,
@@ -223,12 +223,12 @@
     {
       "name": "Dollar Headwind",
       "level": "low",
-      "score": 0.43,
-      "description": "UUP 20d +0.4%. Dollar neutral to weak; no FX drag on multinationals.",
+      "score": 0.42,
+      "description": "UUP 20d +0.3%. Dollar neutral to weak; no FX drag on multinationals.",
       "invalidation": "DXY loses 20d momentum; UUP 20d return goes negative",
       "explain": {
         "input_label": "UUP 20-day return",
-        "input_value": "+0.4%",
+        "input_value": "+0.3%",
         "moderate_at": "+0.6%",
         "elevated_at": "+3.1%",
         "input_rises": true,
@@ -247,12 +247,12 @@
     {
       "name": "Complacency Risk",
       "level": "low",
-      "score": 0.13,
-      "description": "SPY +2.5% / 20d with vol 1.33%/day. Risk/return balance reasonable; no excess complacency signal.",
+      "score": 0.16,
+      "description": "SPY +3.2% / 20d with vol 1.33%/day. Risk/return balance reasonable; no excess complacency signal.",
       "invalidation": "Vol expands above 1.2%/day or SPY 20d return pulls back below +3%",
       "explain": {
         "input_label": "SPY 20-day return",
-        "input_value": "+2.5%",
+        "input_value": "+3.2%",
         "moderate_at": "+10.4%",
         "elevated_at": "+15.4%",
         "input_rises": true,
