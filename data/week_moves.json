@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T21:57:18+00:00",
+ "generated_at": "2026-12-24T00:30:47+00:00",
  "as_of": "2026-12-23",
  "window": 5,
  "sessions": [
@@ -462,17 +462,6 @@
    "n_hist": 743
   },
   {
-   "theme": "Real Estate",
-   "n": 126,
-   "up": 120,
-   "ret_5d": 0.00949,
-   "pct": 0.6568,
-   "pct_abs": 0.3674,
-   "sigma": 0.44,
-   "prior_5d": -0.01578,
-   "n_hist": 743
-  },
-  {
    "theme": "Biotech",
    "n": 40,
    "up": 21,
@@ -515,6 +504,17 @@
    "sigma": -2.89,
    "prior_5d": -0.02381,
    "n_hist": 745
+  },
+  {
+   "theme": "Real Estate",
+   "n": 126,
+   "up": 120,
+   "ret_5d": -0.2745,
+   "pct": 0.0,
+   "pct_abs": 1.0,
+   "sigma": -12.61,
+   "prior_5d": -0.02166,
+   "n_hist": 744
   }
  ]
 }
