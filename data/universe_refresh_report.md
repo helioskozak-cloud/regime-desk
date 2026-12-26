@@ -1,19 +1,22 @@
-# Universe refresh — 2026-12-22
+# Universe refresh — 2026-12-26
 
-- universe before: **3,839**
-- currently listed: 12,901
-- additions clearing $15,000,000/day: **2**
-- removals (absent from listings AND no recent price): **8**
+- universe before: **3,833**
+- currently listed: 12,895
+- additions clearing $15,000,000/day: **5**
+- removals (absent from listings AND no recent price): **2**
 
 ## Removed
 
 ```
-BSCQ, IBDR, IBTG, ITGR, MKTX, NWE, RKLZ, UTZ
+BIPC, FNGR
 ```
 
 ## Added
 
 | ticker | avg $ vol (21d) |
 |---|---:|
-| TBIT | $52,384,241 |
-| LARSU | $16,980,651 |
+| ANSS | $31,545,021 |
+| ANTU | $26,690,774 |
+| ANTT | $26,082,016 |
+| AIL | $21,328,529 |
+| ANS | $17,117,180 |
