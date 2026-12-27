@@ -225,14 +225,14 @@
     "persistence": {
       "label": "Calm Uptrend",
       "horizon": 20,
-      "days": 3261,
+      "days": 3262,
       "held": 1527,
-      "base_rate": 0.3821,
+      "base_rate": 0.3822,
       "spells": 597,
       "median_spell": 3.0,
       "streak": 1,
       "history_sessions": 8515,
-      "value": 0.4683
+      "value": 0.4681
     },
     "momentum_scale": {
       "sessions": 8506,
@@ -246,7 +246,7 @@
       "vol": {
         "p40": 0.00847,
         "p50": 0.01129,
-        "p80": 0.02535,
+        "p80": 0.02536,
         "p95": 0.05319
       },
       "value": true
@@ -254,26 +254,26 @@
     "next_regime": {
       "label": "Calm Uptrend",
       "horizon": 20,
-      "days": 3261,
+      "days": 3262,
       "spells": 597,
       "history_sessions": 8515,
       "rows": [
         {
           "label": "Calm Uptrend",
-          "share": 0.4683,
+          "share": 0.4681,
           "n": 1527,
-          "base_rate": 0.3821
+          "base_rate": 0.3822
         },
         {
           "label": "Range",
-          "share": 0.2334,
+          "share": 0.2333,
           "n": 761,
-          "base_rate": 0.1661
+          "base_rate": 0.166
         },
         {
           "label": "Drifting Lower",
-          "share": 0.1797,
-          "n": 586,
+          "share": 0.18,
+          "n": 587,
           "base_rate": 0.1324
         },
         {
@@ -325,13 +325,13 @@
     "reversal": {
       "label": "Calm Uptrend",
       "horizon": 20,
-      "days": 3258,
-      "reversed": 1133,
+      "days": 3259,
+      "reversed": 1134,
       "spells": 597,
       "base_days": 8479,
       "base_rate": 0.4552,
       "trailing_20d": 0.0362,
-      "value": 0.3478
+      "value": 0.348
     },
     "analog_next": {
       "horizon": 20,
