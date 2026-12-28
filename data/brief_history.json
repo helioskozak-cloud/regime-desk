@@ -1599,36 +1599,36 @@
   },
   "2026-12-28": {
    "asof": "2026-12-28",
-   "regime": "Recovery",
-   "streak": 1,
+   "regime": "Calm Uptrend",
+   "streak": 2,
    "spy": {
-    "ret_5d": 0.01351,
-    "ret_20d": 0.01552,
-    "vol_20d": 0.01298,
-    "drawdown_60d": -0.05066
+    "ret_5d": 0.01538,
+    "ret_20d": 0.01739,
+    "vol_20d": 0.01295,
+    "drawdown_60d": -0.04891
    },
    "breadth": {
-    "value": 0.4411,
-    "pct_rank": 0.2276
+    "value": 0.4423,
+    "pct_rank": 0.2293
    },
    "persistence": {
-    "value": 0.045,
-    "label": "Recovery"
+    "value": 0.4681,
+    "label": "Calm Uptrend"
    },
    "reversal": {
-    "value": 0.3874,
+    "value": 0.348,
     "base_rate": 0.4553,
-    "label": "Recovery"
+    "label": "Calm Uptrend"
    },
    "next_regime": {
-    "value": "Bull Trend",
-    "share": 0.2853,
-    "label": "Recovery"
+    "value": "Calm Uptrend",
+    "share": 0.4681,
+    "label": "Calm Uptrend"
    },
    "risks": {
     "Volatility Regime": [
      "low",
-     0.14
+     0.12
     ],
     "Credit Stress": [
      "low",
@@ -1636,11 +1636,11 @@
     ],
     "Rate Re-pricing": [
      "moderate",
-     0.6
+     0.59
     ],
     "Growth Slowdown": [
      "moderate",
-     0.63
+     0.62
     ],
     "Inflation Re-pricing": [
      "low",
@@ -1652,21 +1652,21 @@
     ],
     "Complacency Risk": [
      "low",
-     0.1
+     0.11
     ]
    },
-   "vix": 15.9,
+   "vix": 15.4,
    "scanner_top": [
-    "DFSC",
+    "NTSK",
     "S",
     "CNEY",
-    "NTSK",
+    "DFSC",
     "RDWR",
     "RBLX",
+    "TENB",
+    "UI",
     "XHLD",
-    "CHPT",
-    "CHA",
-    "CRTO"
+    "BUG"
    ],
    "bubble_ttm": {
     "pct_doubled": 3.2,
