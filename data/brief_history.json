@@ -1602,14 +1602,14 @@
    "regime": "Recovery",
    "streak": 1,
    "spy": {
-    "ret_5d": 0.01235,
-    "ret_20d": 0.01436,
-    "vol_20d": 0.013,
-    "drawdown_60d": -0.05175
+    "ret_5d": 0.01351,
+    "ret_20d": 0.01552,
+    "vol_20d": 0.01298,
+    "drawdown_60d": -0.05066
    },
    "breadth": {
-    "value": 0.4444,
-    "pct_rank": 0.229
+    "value": 0.4411,
+    "pct_rank": 0.2276
    },
    "persistence": {
     "value": 0.045,
@@ -1628,7 +1628,7 @@
    "risks": {
     "Volatility Regime": [
      "low",
-     0.17
+     0.14
     ],
     "Credit Stress": [
      "low",
@@ -1636,7 +1636,7 @@
     ],
     "Rate Re-pricing": [
      "moderate",
-     0.58
+     0.6
     ],
     "Growth Slowdown": [
      "moderate",
@@ -1644,32 +1644,32 @@
     ],
     "Inflation Re-pricing": [
      "low",
-     0.25
+     0.24
     ],
     "Dollar Headwind": [
      "low",
-     0.41
+     0.42
     ],
     "Complacency Risk": [
      "low",
      0.1
     ]
    },
-   "vix": 16.9,
+   "vix": 15.9,
    "scanner_top": [
     "DFSC",
-    "CNEY",
-    "RDWR",
-    "NTSK",
-    "DMRA",
-    "SLGL",
     "S",
-    "BUG",
+    "CNEY",
+    "NTSK",
+    "RDWR",
+    "RBLX",
     "XHLD",
-    "CHPT"
+    "CHPT",
+    "CHA",
+    "CRTO"
    ],
    "bubble_ttm": {
-    "pct_doubled": 3.4,
+    "pct_doubled": 3.2,
     "pct_halved": 2.0
    }
   }
