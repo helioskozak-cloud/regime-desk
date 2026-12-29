@@ -73,9 +73,9 @@
     {
       "name": "Copper",
       "asset": "CPER",
-      "value": "-2.0% (20d)",
-      "signal": "neutral",
-      "context": "20d ret -2.0% \u2014 copper flat"
+      "value": "-2.1% (20d)",
+      "signal": "bearish",
+      "context": "20d ret -2.1% \u2014 copper weak = growth concerns"
     },
     {
       "name": "TIPS / Breakevens",
@@ -175,12 +175,12 @@
     {
       "name": "Growth Slowdown",
       "level": "moderate",
-      "score": 0.62,
-      "description": "Copper 20d -2.0%, IWM -2.2%. Cyclical indicators softening.",
+      "score": 0.63,
+      "description": "Copper 20d -2.1%, IWM -2.2%. Cyclical indicators softening.",
       "invalidation": "Copper and IWM both sustain positive 20d momentum",
       "explain": {
         "input_label": "Copper + Russell 2000, 20-day returns added",
-        "input_value": "-4.1%",
+        "input_value": "-4.2%",
         "moderate_at": "+1.7%",
         "elevated_at": "-5.0%",
         "input_rises": false,
