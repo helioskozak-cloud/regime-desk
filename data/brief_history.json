@@ -1608,27 +1608,27 @@
     "drawdown_60d": -0.04891
    },
    "breadth": {
-    "value": 0.4433,
-    "pct_rank": 0.2293
+    "value": 0.4432,
+    "pct_rank": 0.2297
    },
    "persistence": {
-    "value": 0.4681,
+    "value": 0.4683,
     "label": "Calm Uptrend"
    },
    "reversal": {
-    "value": 0.348,
+    "value": 0.3478,
     "base_rate": 0.4553,
     "label": "Calm Uptrend"
    },
    "next_regime": {
     "value": "Calm Uptrend",
-    "share": 0.4681,
+    "share": 0.4683,
     "label": "Calm Uptrend"
    },
    "risks": {
     "Volatility Regime": [
      "low",
-     0.12
+     0.13
     ],
     "Credit Stress": [
      "low",
@@ -1655,7 +1655,7 @@
      0.11
     ]
    },
-   "vix": 15.4,
+   "vix": 15.6,
    "scanner_top": [
     "NTSK",
     "S",
@@ -1669,8 +1669,8 @@
     "BUG"
    ],
    "bubble_ttm": {
-    "pct_doubled": 3.2,
-    "pct_halved": 2.0
+    "pct_doubled": 3.6,
+    "pct_halved": 1.8
    }
   },
   "2026-12-29": {
