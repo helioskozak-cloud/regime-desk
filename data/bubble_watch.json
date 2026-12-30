@@ -400,13 +400,13 @@
   },
   {
    "ttm": {
-    "date": "2026-12-29",
-    "from": "2025-12-29",
+    "date": "2026-12-30",
+    "from": "2025-12-30",
     "n": 500,
     "pct_doubled": 3.6,
-    "pct_halved": 1.8,
-    "median_ret": 10.88,
-    "sp500_ret": 7.06
+    "pct_halved": 2.0,
+    "median_ret": 10.59,
+    "sp500_ret": 7.22
    },
    "ttm_path": [
     {
@@ -878,13 +878,13 @@
      "sp500_ret": 7.2
     },
     {
-     "date": "2026-12-29",
-     "from": "2025-12-29",
+     "date": "2026-12-30",
+     "from": "2025-12-30",
      "n": 500,
      "pct_doubled": 3.6,
-     "pct_halved": 1.8,
-     "median_ret": 10.88,
-     "sp500_ret": 7.06
+     "pct_halved": 2.0,
+     "median_ret": 10.59,
+     "sp500_ret": 7.22
     }
    ],
    "spx": [
@@ -1883,6 +1883,10 @@
     [
      "2026-12-29",
      7393.4
+    ],
+    [
+     "2026-12-30",
+     7394.28
     ]
    ],
    "path": [
@@ -2251,11 +2255,11 @@
      "sp500_ret": 8.55
     },
     {
-     "date": "2026-12-29",
-     "pct_doubled": 3.8,
-     "pct_halved": 1.8,
-     "median_ret": 11.98,
-     "sp500_ret": 8.0
+     "date": "2026-12-30",
+     "pct_doubled": 3.6,
+     "pct_halved": 2.0,
+     "median_ret": 11.47,
+     "sp500_ret": 8.02
     }
    ],
    "year": 2026,
@@ -2263,28 +2267,28 @@
    "n_members": 503,
    "n_with_data": 500,
    "coverage_pct": 99.4,
-   "pct_doubled": 3.8,
-   "pct_halved": 1.8,
-   "n_doubled": 19,
-   "n_halved": 9,
+   "pct_doubled": 3.6,
+   "pct_halved": 2.0,
+   "n_doubled": 18,
+   "n_halved": 10,
    "pct_up50": 10.0,
-   "pct_down30": 5.8,
-   "median_ret": 11.98,
-   "sp500_ret": 8.0,
-   "nasdaq_ret": 7.29,
+   "pct_down30": 5.6,
+   "median_ret": 11.47,
+   "sp500_ret": 8.02,
+   "nasdaq_ret": 7.28,
    "top5": {
-    "MRNA": 6.963,
-    "SNDK": 1.956,
-    "DELL": 1.871,
-    "PANW": 1.715,
-    "OKTA": 1.671
+    "MRNA": 7.819,
+    "OKTA": 2.022,
+    "SNDK": 1.934,
+    "DELL": 1.906,
+    "PANW": 1.875
    },
    "bottom5": {
-    "FICO": -0.621,
-    "FIS": -0.602,
-    "INTU": -0.571,
-    "COIN": -0.566,
-    "CSGP": -0.526
+    "FICO": -0.631,
+    "FIS": -0.611,
+    "INTU": -0.573,
+    "COIN": -0.572,
+    "RDDT": -0.536
    }
   }
  ]
