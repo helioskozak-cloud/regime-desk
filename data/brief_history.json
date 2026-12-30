@@ -1751,48 +1751,48 @@
   },
   "2026-12-30": {
    "asof": "2026-12-30",
-   "regime": "Drifting Lower",
+   "regime": "Range",
    "streak": 1,
    "spy": {
-    "ret_5d": 0.00054,
-    "ret_20d": -0.01026,
-    "vol_20d": 0.01297,
-    "drawdown_60d": -0.06112
+    "ret_5d": 0.00125,
+    "ret_20d": -0.00955,
+    "vol_20d": 0.01294,
+    "drawdown_60d": -0.06046
    },
    "breadth": {
-    "value": 0.3275,
-    "pct_rank": 0.1095
+    "value": 0.3345,
+    "pct_rank": 0.1209
    },
    "persistence": {
-    "value": 0.1102,
-    "label": "Drifting Lower"
+    "value": 0.2079,
+    "label": "Range"
    },
    "reversal": {
-    "value": 0.6916,
+    "value": 0.4736,
     "base_rate": 0.4553,
-    "label": "Drifting Lower"
+    "label": "Range"
    },
    "next_regime": {
     "value": "Calm Uptrend",
-    "share": 0.44,
-    "label": "Drifting Lower"
+    "share": 0.4639,
+    "label": "Range"
    },
    "risks": {
     "Volatility Regime": [
      "low",
-     0.19
+     0.17
     ],
     "Credit Stress": [
      "moderate",
-     0.46
+     0.47
     ],
     "Rate Re-pricing": [
      "moderate",
-     0.53
+     0.54
     ],
     "Growth Slowdown": [
      "elevated",
-     0.68
+     0.69
     ],
     "Inflation Re-pricing": [
      "low",
@@ -1807,21 +1807,21 @@
      0.0
     ]
    },
-   "vix": 17.4,
+   "vix": 16.8,
    "scanner_top": [
     "DFSC",
     "NTSK",
     "JLHL",
     "RPD",
-    "CNEY",
     "S",
+    "CNEY",
     "RDWR",
     "RBRK",
     "AVPT",
     "BAH"
    ],
    "bubble_ttm": {
-    "pct_doubled": 3.4,
+    "pct_doubled": 3.6,
     "pct_halved": 2.0
    }
   }
