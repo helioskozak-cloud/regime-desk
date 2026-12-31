@@ -1824,6 +1824,82 @@
     "pct_doubled": 3.6,
     "pct_halved": 2.0
    }
+  },
+  "2026-12-31": {
+   "asof": "2026-12-31",
+   "regime": "Drifting Lower",
+   "streak": 1,
+   "spy": {
+    "ret_5d": -0.00941,
+    "ret_20d": -0.01212,
+    "vol_20d": 0.01295,
+    "drawdown_60d": -0.06251
+   },
+   "breadth": {
+    "value": 0.3209,
+    "pct_rank": 0.1037
+   },
+   "persistence": {
+    "value": 0.1102,
+    "label": "Drifting Lower"
+   },
+   "reversal": {
+    "value": 0.6916,
+    "base_rate": 0.4553,
+    "label": "Drifting Lower"
+   },
+   "next_regime": {
+    "value": "Calm Uptrend",
+    "share": 0.44,
+    "label": "Drifting Lower"
+   },
+   "risks": {
+    "Volatility Regime": [
+     "low",
+     0.2
+    ],
+    "Credit Stress": [
+     "moderate",
+     0.51
+    ],
+    "Rate Re-pricing": [
+     "moderate",
+     0.63
+    ],
+    "Growth Slowdown": [
+     "moderate",
+     0.46
+    ],
+    "Inflation Re-pricing": [
+     "low",
+     0.26
+    ],
+    "Dollar Headwind": [
+     "low",
+     0.42
+    ],
+    "Complacency Risk": [
+     "low",
+     0.0
+    ]
+   },
+   "vix": 17.6,
+   "scanner_top": [
+    "DFSC",
+    "JLHL",
+    "CNEY",
+    "RDWR",
+    "RBRK",
+    "AVPT",
+    "UI",
+    "S",
+    "RPD",
+    "NTSK"
+   ],
+   "bubble_ttm": {
+    "pct_doubled": 3.6,
+    "pct_halved": 2.0
+   }
   }
  }
 }

@@ -2,8 +2,19 @@
  "as_of": "2026-12-31",
  "window_days": 7,
  "universe": 3836,
- "n": 57,
+ "n": 160,
  "filings": [
+  {
+   "ticker": "RR",
+   "name": "Richtech Robotics Inc.",
+   "sector": "Industrials",
+   "date": "2026-12-29",
+   "form": "NT 10-K",
+   "kind": "late",
+   "rank": 0,
+   "what": "Late 10-K filing",
+   "url": "https://www.sec.gov/Archives/edgar/data/1963685/000121390026133566/0001213900-26-133566-index.htm"
+  },
   {
    "ticker": "DAIC",
    "name": "nan",
@@ -16,6 +27,72 @@
    "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026132781/0001213900-26-132781-index.htm"
   },
   {
+   "ticker": "HUBG",
+   "name": "Hub Group, Inc.",
+   "sector": "Industrials",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 1,
+   "what": "4.01 auditor change; 8.01 other event",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000119312526515442/0001193125-26-515442-index.htm"
+  },
+  {
+   "ticker": "VRNS",
+   "name": "Varonis Systems, Inc.",
+   "sector": "Technology",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 1,
+   "what": "3.01 delisting notice; 2.01 acquisition/disposal; 2.04 debt trigger; 5.01 change in control; 2.03 new debt; 5.02 officer/director change; 1.01 material agreement; 1.02 agreement ended; 3.03 holder rights changed; 5.03 charter/bylaws; 7.01 Reg FD",
+   "url": "https://www.sec.gov/Archives/edgar/data/1361113/000121390026134057/0001213900-26-134057-index.htm"
+  },
+  {
+   "ticker": "TETH",
+   "name": "21Shares Ethereum ETF",
+   "sector": "nan",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 1,
+   "what": "3.01 delisting notice; 1.02 agreement ended; 2.02 results",
+   "url": "https://www.sec.gov/Archives/edgar/data/1992508/000121390026133562/0001213900-26-133562-index.htm"
+  },
+  {
+   "ticker": "GOOGL",
+   "name": "Alphabet Inc.",
+   "sector": "Communication Services",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 1,
+   "what": "1.05 cyber incident",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/0001652044-26-000091-index.htm"
+  },
+  {
+   "ticker": "SYM",
+   "name": "Symbotic Inc.",
+   "sector": "Industrials",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 1,
+   "what": "4.01 auditor change; 8.01 other event",
+   "url": "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000055/0001837240-26-000055-index.htm"
+  },
+  {
+   "ticker": "WEAT",
+   "name": "Teucrium Wheat Fund ETV",
+   "sector": "nan",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 1,
+   "what": "3.01 delisting notice; 5.02 officer/director change; 1.01 material agreement; 7.01 Reg FD",
+   "url": "https://www.sec.gov/Archives/edgar/data/1471824/000199937126028663/0001999371-26-028663-index.htm"
+  },
+  {
    "ticker": "CYCU",
    "name": "Cycurion, Inc.",
    "sector": "Technology",
@@ -25,6 +102,215 @@
    "rank": 1,
    "what": "4.01 auditor change",
    "url": "https://www.sec.gov/Archives/edgar/data/1868419/000149315226058392/0001493152-26-058392-index.htm"
+  },
+  {
+   "ticker": "VEEA",
+   "name": "nan",
+   "sector": "nan",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 2,
+   "what": "2.01 acquisition/disposal; 3.02 unregistered sale; 5.02 officer/director change; 1.01 material agreement; 3.03 holder rights changed; 5.03 charter/bylaws; 7.01 Reg FD",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026134145/0001213900-26-134145-index.htm"
+  },
+  {
+   "ticker": "APO",
+   "name": "Apollo Global Management, Inc.",
+   "sector": "Financials",
+   "date": "2026-12-30",
+   "form": "SCHEDULE 13D",
+   "kind": "activist",
+   "rank": 2,
+   "what": "13D activist stake",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858681/000095014226003394/0000950142-26-003394-index.htm"
+  },
+  {
+   "ticker": "APO",
+   "name": "Apollo Global Management, Inc.",
+   "sector": "Financials",
+   "date": "2026-12-30",
+   "form": "SCHEDULE 13D/A",
+   "kind": "activist",
+   "rank": 2,
+   "what": "13D activist stake (amended)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858681/000095014226003401/0000950142-26-003401-index.htm"
+  },
+  {
+   "ticker": "APO",
+   "name": "Apollo Global Management, Inc.",
+   "sector": "Financials",
+   "date": "2026-12-30",
+   "form": "SCHEDULE 13D/A",
+   "kind": "activist",
+   "rank": 2,
+   "what": "13D activist stake (amended)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858681/000095014226003402/0000950142-26-003402-index.htm"
+  },
+  {
+   "ticker": "APO",
+   "name": "Apollo Global Management, Inc.",
+   "sector": "Financials",
+   "date": "2026-12-30",
+   "form": "SCHEDULE 13D/A",
+   "kind": "activist",
+   "rank": 2,
+   "what": "13D activist stake (amended)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858681/000095014226003403/0000950142-26-003403-index.htm"
+  },
+  {
+   "ticker": "APO",
+   "name": "Apollo Global Management, Inc.",
+   "sector": "Financials",
+   "date": "2026-12-30",
+   "form": "SCHEDULE 13D/A",
+   "kind": "activist",
+   "rank": 2,
+   "what": "13D activist stake (amended)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858681/000095014226003404/0000950142-26-003404-index.htm"
+  },
+  {
+   "ticker": "APO",
+   "name": "Apollo Global Management, Inc.",
+   "sector": "Financials",
+   "date": "2026-12-30",
+   "form": "SCHEDULE 13D/A",
+   "kind": "activist",
+   "rank": 2,
+   "what": "13D activist stake (amended)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858681/000095014226003405/0000950142-26-003405-index.htm"
+  },
+  {
+   "ticker": "APO",
+   "name": "Apollo Global Management, Inc.",
+   "sector": "Financials",
+   "date": "2026-12-30",
+   "form": "SCHEDULE 13D/A",
+   "kind": "activist",
+   "rank": 2,
+   "what": "13D activist stake (amended)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858681/000095014226003406/0000950142-26-003406-index.htm"
+  },
+  {
+   "ticker": "APO",
+   "name": "Apollo Global Management, Inc.",
+   "sector": "Financials",
+   "date": "2026-12-30",
+   "form": "SCHEDULE 13D/A",
+   "kind": "activist",
+   "rank": 2,
+   "what": "13D activist stake (amended)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858681/000101143826000767/0001011438-26-000767-index.htm"
+  },
+  {
+   "ticker": "BH-A",
+   "name": "Biglari Holdings Inc.",
+   "sector": "Consumer Discretionary",
+   "date": "2026-12-30",
+   "form": "SCHEDULE 13D/A",
+   "kind": "activist",
+   "rank": 2,
+   "what": "13D activist stake (amended)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1726173/000080724926000114/0000807249-26-000114-index.htm"
+  },
+  {
+   "ticker": "GRDN",
+   "name": "Guardian Pharmacy Services, Inc",
+   "sector": "Healthcare",
+   "date": "2026-12-30",
+   "form": "SCHEDULE 13D/A",
+   "kind": "activist",
+   "rank": 2,
+   "what": "13D activist stake (amended)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1802255/000119312526515321/0001193125-26-515321-index.htm"
+  },
+  {
+   "ticker": "KYMR",
+   "name": "Kymera Therapeutics, Inc.",
+   "sector": "Biotech",
+   "date": "2026-12-30",
+   "form": "SCHEDULE 13D/A",
+   "kind": "activist",
+   "rank": 2,
+   "what": "13D activist stake (amended)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1815442/000110465926141714/0001104659-26-141714-index.htm"
+  },
+  {
+   "ticker": "AXON",
+   "name": "Axon Enterprise, Inc.",
+   "sector": "Defense",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 2,
+   "what": "2.01 acquisition/disposal",
+   "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/0001628280-26-081411-index.htm"
+  },
+  {
+   "ticker": "HOWL",
+   "name": "Werewolf Therapeutics, Inc.",
+   "sector": "Healthcare",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 2,
+   "what": "2.01 acquisition/disposal; 5.01 change in control; 3.02 unregistered sale; 5.02 officer/director change; 1.01 material agreement; 2.02 results; 3.03 holder rights changed; 5.03 charter/bylaws; 5.05; 7.01 Reg FD",
+   "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526513492/0001193125-26-513492-index.htm"
+  },
+  {
+   "ticker": "MFA",
+   "name": "nan",
+   "sector": "nan",
+   "date": "2026-12-29",
+   "form": "SCHEDULE 13D",
+   "kind": "activist",
+   "rank": 2,
+   "what": "13D activist stake",
+   "url": "https://www.sec.gov/Archives/edgar/data/1055160/000090485326000009/0000904853-26-000009-index.htm"
+  },
+  {
+   "ticker": "UTI",
+   "name": "Universal Technical Institute I",
+   "sector": "Consumer Staples",
+   "date": "2026-12-29",
+   "form": "SCHEDULE 13D",
+   "kind": "activist",
+   "rank": 2,
+   "what": "13D activist stake",
+   "url": "https://www.sec.gov/Archives/edgar/data/1261654/000119312526513488/0001193125-26-513488-index.htm"
+  },
+  {
+   "ticker": "KNTK",
+   "name": "Kinetik Holdings Inc.",
+   "sector": "Energy",
+   "date": "2026-12-29",
+   "form": "SCHEDULE 13D/A",
+   "kind": "activist",
+   "rank": 2,
+   "what": "13D activist stake (amended)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692787/000090514826005456/0000905148-26-005456-index.htm"
+  },
+  {
+   "ticker": "MNRO",
+   "name": "Monro, Inc.",
+   "sector": "Consumer Discretionary",
+   "date": "2026-12-29",
+   "form": "SCHEDULE 13D/A",
+   "kind": "activist",
+   "rank": 2,
+   "what": "13D activist stake (amended)",
+   "url": "https://www.sec.gov/Archives/edgar/data/876427/000080724926000110/0000807249-26-000110-index.htm"
+  },
+  {
+   "ticker": "VEON",
+   "name": "nan",
+   "sector": "nan",
+   "date": "2026-12-29",
+   "form": "SCHEDULE 13D/A",
+   "kind": "activist",
+   "rank": 2,
+   "what": "13D activist stake (amended)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1468091/000119312526511422/0001193125-26-511422-index.htm"
   },
   {
    "ticker": "XPON",
@@ -102,6 +388,380 @@
    "rank": 2,
    "what": "13D activist stake (amended)",
    "url": "https://www.sec.gov/Archives/edgar/data/1336917/000094787126001135/0000947871-26-001135-index.htm"
+  },
+  {
+   "ticker": "ADC",
+   "name": "Agree Realty Corporation",
+   "sector": "Real Estate",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 3,
+   "what": "5.02 officer/director change; 1.01 material agreement",
+   "url": "https://www.sec.gov/Archives/edgar/data/917251/000091725126000080/0000917251-26-000080-index.htm"
+  },
+  {
+   "ticker": "APMD",
+   "name": "Apnimed, Inc.",
+   "sector": "Healthcare",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 3,
+   "what": "5.02 officer/director change; 5.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526515322/0001193125-26-515322-index.htm"
+  },
+  {
+   "ticker": "AESI",
+   "name": "Atlas Energy Solutions Inc.",
+   "sector": "Energy",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 3,
+   "what": "2.03 new debt; 1.01 material agreement; 7.01 Reg FD",
+   "url": "https://www.sec.gov/Archives/edgar/data/1984060/000110465926141707/0001104659-26-141707-index.htm"
+  },
+  {
+   "ticker": "BNAI",
+   "name": "Brand Engagement Network, Inc.",
+   "sector": "Technology",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 3,
+   "what": "3.02 unregistered sale; 1.01 material agreement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226058700/0001493152-26-058700-index.htm"
+  },
+  {
+   "ticker": "BHF",
+   "name": "Brighthouse Financial, Inc.",
+   "sector": "Financials",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 3,
+   "what": "2.03 new debt; 1.01 material agreement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1685040/000119312526515323/0001193125-26-515323-index.htm"
+  },
+  {
+   "ticker": "FISV",
+   "name": "Fiserv, Inc.",
+   "sector": "nan",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 3,
+   "what": "5.02 officer/director change",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312526515218/0001193125-26-515218-index.htm"
+  },
+  {
+   "ticker": "FCEL",
+   "name": "FuelCell Energy, Inc.",
+   "sector": "Industrials",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 3,
+   "what": "5.02 officer/director change",
+   "url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926141724/0001104659-26-141724-index.htm"
+  },
+  {
+   "ticker": "FRMI",
+   "name": "Fermi Inc.",
+   "sector": "Real Estate",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 3,
+   "what": "2.03 new debt; 1.01 material agreement",
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026134036/0001213900-26-134036-index.htm"
+  },
+  {
+   "ticker": "IPDN",
+   "name": "nan",
+   "sector": "nan",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 3,
+   "what": "3.02 unregistered sale; 1.01 material agreement; 8.01 other event",
+   "url": "https://www.sec.gov/Archives/edgar/data/1546296/000143774926040865/0001437749-26-040865-index.htm"
+  },
+  {
+   "ticker": "RIOT",
+   "name": "Riot Platforms, Inc.",
+   "sector": "Financials",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 3,
+   "what": "2.03 new debt; 1.01 material agreement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1167419/000110465926141708/0001104659-26-141708-index.htm"
+  },
+  {
+   "ticker": "SANM",
+   "name": "Sanmina Corporation",
+   "sector": "Technology",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 3,
+   "what": "5.02 officer/director change",
+   "url": "https://www.sec.gov/Archives/edgar/data/897723/000110465926141673/0001104659-26-141673-index.htm"
+  },
+  {
+   "ticker": "SHAZ",
+   "name": "SharonAI Holdings, Inc.",
+   "sector": "Technology",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 3,
+   "what": "3.02 unregistered sale; 1.01 material agreement; 7.01 Reg FD",
+   "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226058703/0001493152-26-058703-index.htm"
+  },
+  {
+   "ticker": "INO",
+   "name": "nan",
+   "sector": "nan",
+   "date": "2026-12-30",
+   "form": "424B5",
+   "kind": "offering",
+   "rank": 3,
+   "what": "Registered offering (424B5)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1055726/000119312526515242/0001193125-26-515242-index.htm"
+  },
+  {
+   "ticker": "MNDR",
+   "name": "nan",
+   "sector": "nan",
+   "date": "2026-12-30",
+   "form": "424B5",
+   "kind": "offering",
+   "rank": 3,
+   "what": "Registered offering (424B5)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1976695/000149315226058634/0001493152-26-058634-index.htm"
+  },
+  {
+   "ticker": "CELU",
+   "name": "Celularity Inc.",
+   "sector": "Healthcare",
+   "date": "2026-12-30",
+   "form": "S-1",
+   "kind": "offering",
+   "rank": 3,
+   "what": "Registered offering (S-1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1752828/000149315226058887/0001493152-26-058887-index.htm"
+  },
+  {
+   "ticker": "BTGO",
+   "name": "nan",
+   "sector": "Financials",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 3,
+   "what": "5.02 officer/director change",
+   "url": "https://www.sec.gov/Archives/edgar/data/1740604/000174060426000075/0001740604-26-000075-index.htm"
+  },
+  {
+   "ticker": "CELZ",
+   "name": "Creative Medical Technology Hol",
+   "sector": "Healthcare",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 3,
+   "what": "5.02 officer/director change; 5.07 shareholder vote",
+   "url": "https://www.sec.gov/Archives/edgar/data/1187953/000147793226007795/0001477932-26-007795-index.htm"
+  },
+  {
+   "ticker": "CRTO",
+   "name": "nan",
+   "sector": "nan",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 3,
+   "what": "5.02 officer/director change; 5.07 shareholder vote; 8.01 other event",
+   "url": "https://www.sec.gov/Archives/edgar/data/1576427/000162828026081354/0001628280-26-081354-index.htm"
+  },
+  {
+   "ticker": "CYCU",
+   "name": "Cycurion, Inc.",
+   "sector": "Technology",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 3,
+   "what": "2.03 new debt; 3.02 unregistered sale; 1.01 material agreement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868419/000149315226058595/0001493152-26-058595-index.htm"
+  },
+  {
+   "ticker": "FLEX",
+   "name": "Flex Ltd.",
+   "sector": "Technology",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 3,
+   "what": "2.03 new debt; 1.01 material agreement",
+   "url": "https://www.sec.gov/Archives/edgar/data/866374/000110465926141180/0001104659-26-141180-index.htm"
+  },
+  {
+   "ticker": "GEO",
+   "name": "Geo Group Inc (The) REIT",
+   "sector": "Industrials",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 3,
+   "what": "5.02 officer/director change; 7.01 Reg FD",
+   "url": "https://www.sec.gov/Archives/edgar/data/923796/000119312526513505/0001193125-26-513505-index.htm"
+  },
+  {
+   "ticker": "GL",
+   "name": "Globe Life Inc.",
+   "sector": "Financials",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 3,
+   "what": "5.02 officer/director change",
+   "url": "https://www.sec.gov/Archives/edgar/data/320335/000032033526000244/0000320335-26-000244-index.htm"
+  },
+  {
+   "ticker": "JAGX",
+   "name": "nan",
+   "sector": "nan",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 3,
+   "what": "2.03 new debt; 1.01 material agreement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1585608/000119312526513640/0001193125-26-513640-index.htm"
+  },
+  {
+   "ticker": "KIDZ",
+   "name": "KIDZ AI Inc.",
+   "sector": "Consumer Staples",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 3,
+   "what": "5.02 officer/director change",
+   "url": "https://www.sec.gov/Archives/edgar/data/2022308/000147793226007797/0001477932-26-007797-index.htm"
+  },
+  {
+   "ticker": "NIQ",
+   "name": "NIQ Global Intelligence plc",
+   "sector": "nan",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 3,
+   "what": "5.02 officer/director change",
+   "url": "https://www.sec.gov/Archives/edgar/data/2054696/000205469626000036/0002054696-26-000036-index.htm"
+  },
+  {
+   "ticker": "ONFO",
+   "name": "Onfolio Holdings Inc.",
+   "sector": "Communication Services",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 3,
+   "what": "2.03 new debt; 3.02 unregistered sale; 1.01 material agreement; 7.01 Reg FD",
+   "url": "https://www.sec.gov/Archives/edgar/data/1825452/000121390026133397/0001213900-26-133397-index.htm"
+  },
+  {
+   "ticker": "TRNS",
+   "name": "nan",
+   "sector": "nan",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 3,
+   "what": "5.02 officer/director change",
+   "url": "https://www.sec.gov/Archives/edgar/data/99302/000162828026081423/0001628280-26-081423-index.htm"
+  },
+  {
+   "ticker": "TARS",
+   "name": "Tarsus Pharmaceuticals, Inc.",
+   "sector": "Healthcare",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 3,
+   "what": "2.03 new debt; 1.01 material agreement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000081/0001819790-26-000081-index.htm"
+  },
+  {
+   "ticker": "VELO",
+   "name": "Velo3D, Inc.",
+   "sector": "Technology",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 3,
+   "what": "5.02 officer/director change; 8.01 other event",
+   "url": "https://www.sec.gov/Archives/edgar/data/1825079/000119312526511491/0001193125-26-511491-index.htm"
+  },
+  {
+   "ticker": "WAFD",
+   "name": "WaFd, Inc.",
+   "sector": "Financials",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 3,
+   "what": "5.02 officer/director change",
+   "url": "https://www.sec.gov/Archives/edgar/data/936528/000114036126049763/0001140361-26-049763-index.htm"
+  },
+  {
+   "ticker": "CLF",
+   "name": "Cleveland-Cliffs Inc.",
+   "sector": "Materials",
+   "date": "2026-12-29",
+   "form": "8-K/A",
+   "kind": "8-K",
+   "rank": 3,
+   "what": "5.02 officer/director change",
+   "url": "https://www.sec.gov/Archives/edgar/data/764065/000076406526000132/0000764065-26-000132-index.htm"
+  },
+  {
+   "ticker": "SOC",
+   "name": "Sable Offshore Corp.",
+   "sector": "Energy",
+   "date": "2026-12-29",
+   "form": "8-K/A",
+   "kind": "8-K",
+   "rank": 3,
+   "what": "2.03 new debt; 3.02 unregistered sale; 1.01 material agreement; 7.01 Reg FD",
+   "url": "https://www.sec.gov/Archives/edgar/data/1831481/000183148126000137/0001831481-26-000137-index.htm"
+  },
+  {
+   "ticker": "MEDS",
+   "name": "nan",
+   "sector": "nan",
+   "date": "2026-12-29",
+   "form": "424B5",
+   "kind": "offering",
+   "rank": 3,
+   "what": "Registered offering (424B5)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226058591/0001493152-26-058591-index.htm"
+  },
+  {
+   "ticker": "DFH",
+   "name": "nan",
+   "sector": "nan",
+   "date": "2026-12-29",
+   "form": "S-3",
+   "kind": "offering",
+   "rank": 3,
+   "what": "Registered offering (S-3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1825088/000162828026081435/0001628280-26-081435-index.htm"
   },
   {
    "ticker": "ADTN",
@@ -346,6 +1006,94 @@
    "url": "https://www.sec.gov/Archives/edgar/data/887733/000119312526510681/0001193125-26-510681-index.htm"
   },
   {
+   "ticker": "APO",
+   "name": "Apollo Global Management, Inc.",
+   "sector": "Financials",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 4,
+   "what": "1.01 material agreement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858681/000095014226003393/0000950142-26-003393-index.htm"
+  },
+  {
+   "ticker": "CYCU",
+   "name": "Cycurion, Inc.",
+   "sector": "Technology",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 4,
+   "what": "1.01 material agreement; 8.01 other event",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868419/000149315226058909/0001493152-26-058909-index.htm"
+  },
+  {
+   "ticker": "FRMI",
+   "name": "Fermi Inc.",
+   "sector": "Real Estate",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 4,
+   "what": "1.01 material agreement",
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026133866/0001213900-26-133866-index.htm"
+  },
+  {
+   "ticker": "GPC",
+   "name": "nan",
+   "sector": "Consumer Discretionary",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 4,
+   "what": "1.01 material agreement",
+   "url": "https://www.sec.gov/Archives/edgar/data/40987/000119312526515311/0001193125-26-515311-index.htm"
+  },
+  {
+   "ticker": "INO",
+   "name": "nan",
+   "sector": "nan",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 4,
+   "what": "1.01 material agreement; 1.02 agreement ended",
+   "url": "https://www.sec.gov/Archives/edgar/data/1055726/000119312526515287/0001193125-26-515287-index.htm"
+  },
+  {
+   "ticker": "SNAP",
+   "name": "Snap Inc.",
+   "sector": "Communication Services",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 4,
+   "what": "1.01 material agreement; 7.01 Reg FD",
+   "url": "https://www.sec.gov/Archives/edgar/data/1564408/000119312526514090/0001193125-26-514090-index.htm"
+  },
+  {
+   "ticker": "MEDS",
+   "name": "nan",
+   "sector": "nan",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 4,
+   "what": "1.01 material agreement",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226058589/0001493152-26-058589-index.htm"
+  },
+  {
+   "ticker": "PODD",
+   "name": "Insulet Corporation",
+   "sector": "Healthcare",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 4,
+   "what": "1.01 material agreement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1145197/000114519726000231/0001145197-26-000231-index.htm"
+  },
+  {
    "ticker": "MEDS",
    "name": "nan",
    "sector": "nan",
@@ -410,6 +1158,391 @@
    "rank": 4,
    "what": "1.01 material agreement",
    "url": "https://www.sec.gov/Archives/edgar/data/1535929/000153592926000206/0001535929-26-000206-index.htm"
+  },
+  {
+   "ticker": "ARX",
+   "name": "Accelerant Holdings",
+   "sector": "Financials",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "5.07 shareholder vote",
+   "url": "https://www.sec.gov/Archives/edgar/data/1997350/000110465926141414/0001104659-26-141414-index.htm"
+  },
+  {
+   "ticker": "BNAI",
+   "name": "Brand Engagement Network, Inc.",
+   "sector": "Technology",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "5.07 shareholder vote",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226058915/0001493152-26-058915-index.htm"
+  },
+  {
+   "ticker": "CCC",
+   "name": "CCC Intelligent Solutions Holdings Inc.",
+   "sector": "Technology",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "5.07 shareholder vote; 7.01 Reg FD",
+   "url": "https://www.sec.gov/Archives/edgar/data/1818201/000119312526515334/0001193125-26-515334-index.htm"
+  },
+  {
+   "ticker": "CLRO",
+   "name": "ClearOne, Inc.",
+   "sector": "Technology",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "8.01 other event",
+   "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002528/0001753926-26-002528-index.htm"
+  },
+  {
+   "ticker": "CLRO",
+   "name": "ClearOne, Inc.",
+   "sector": "Technology",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "8.01 other event",
+   "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002533/0001753926-26-002533-index.htm"
+  },
+  {
+   "ticker": "COGT",
+   "name": "Cogent Biosciences, Inc.",
+   "sector": "Biotech",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "8.01 other event",
+   "url": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526514026/0001193125-26-514026-index.htm"
+  },
+  {
+   "ticker": "EROK",
+   "name": "nan",
+   "sector": "nan",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "7.01 Reg FD; 8.01 other event",
+   "url": "https://www.sec.gov/Archives/edgar/data/2104882/000119312526515386/0001193125-26-515386-index.htm"
+  },
+  {
+   "ticker": "FBK",
+   "name": "FB Financial Corporation",
+   "sector": "Financials",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "7.01 Reg FD",
+   "url": "https://www.sec.gov/Archives/edgar/data/1649749/000164974926000075/0001649749-26-000075-index.htm"
+  },
+  {
+   "ticker": "LBRT",
+   "name": "Liberty Energy Inc.",
+   "sector": "Energy",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "7.01 Reg FD",
+   "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000077/0001694028-26-000077-index.htm"
+  },
+  {
+   "ticker": "MIAX",
+   "name": "Miami International Holdings, I",
+   "sector": "Financials",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "5.07 shareholder vote",
+   "url": "https://www.sec.gov/Archives/edgar/data/1438472/000143847226000050/0001438472-26-000050-index.htm"
+  },
+  {
+   "ticker": "MLI",
+   "name": "Mueller Industries, Inc.",
+   "sector": "Industrials",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "5.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/89439/000119312526515296/0001193125-26-515296-index.htm"
+  },
+  {
+   "ticker": "NWSA",
+   "name": "News Corporation",
+   "sector": "Communication Services",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "8.01 other event",
+   "url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000291/0001564708-26-000291-index.htm"
+  },
+  {
+   "ticker": "NRG",
+   "name": "NRG Energy, Inc.",
+   "sector": "Utilities",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "7.01 Reg FD; 8.01 other event",
+   "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926141492/0001104659-26-141492-index.htm"
+  },
+  {
+   "ticker": "PPL",
+   "name": "PPL Corporation",
+   "sector": "Utilities",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "8.01 other event",
+   "url": "https://www.sec.gov/Archives/edgar/data/922224/000092222426000056/0000922224-26-000056-index.htm"
+  },
+  {
+   "ticker": "RWT",
+   "name": "Redwood Trust, Inc.",
+   "sector": "Real Estate",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "3.03 holder rights changed; 5.03 charter/bylaws; 8.01 other event",
+   "url": "https://www.sec.gov/Archives/edgar/data/930236/000110465926141697/0001104659-26-141697-index.htm"
+  },
+  {
+   "ticker": "SHAZ",
+   "name": "SharonAI Holdings, Inc.",
+   "sector": "Technology",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "7.01 Reg FD",
+   "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226058705/0001493152-26-058705-index.htm"
+  },
+  {
+   "ticker": "UAMY",
+   "name": "United States Antimony Corporat",
+   "sector": "Materials",
+   "date": "2026-12-30",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "7.01 Reg FD",
+   "url": "https://www.sec.gov/Archives/edgar/data/101538/000110465926141493/0001104659-26-141493-index.htm"
+  },
+  {
+   "ticker": "BURU",
+   "name": "nan",
+   "sector": "nan",
+   "date": "2026-12-30",
+   "form": "8-K/A",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "8-K/A",
+   "url": "https://www.sec.gov/Archives/edgar/data/1814215/000119312526515434/0001193125-26-515434-index.htm"
+  },
+  {
+   "ticker": "APUS",
+   "name": "nan",
+   "sector": "nan",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "5.07 shareholder vote",
+   "url": "https://www.sec.gov/Archives/edgar/data/1894525/000121390026133585/0001213900-26-133585-index.htm"
+  },
+  {
+   "ticker": "ABUS",
+   "name": "Arbutus Biopharma Corporation",
+   "sector": "Healthcare",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "8.01 other event",
+   "url": "https://www.sec.gov/Archives/edgar/data/1447028/000117184326008293/0001171843-26-008293-index.htm"
+  },
+  {
+   "ticker": "AUB",
+   "name": "Atlantic Union Bankshares Corpo",
+   "sector": "Financials",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "8.01 other event",
+   "url": "https://www.sec.gov/Archives/edgar/data/883948/000088394826000097/0000883948-26-000097-index.htm"
+  },
+  {
+   "ticker": "BGC",
+   "name": "BGC Group, Inc.",
+   "sector": "Financials",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "7.01 Reg FD",
+   "url": "https://www.sec.gov/Archives/edgar/data/1094831/000162828026081353/0001628280-26-081353-index.htm"
+  },
+  {
+   "ticker": "BWIN",
+   "name": "The Baldwin Insurance Group, In",
+   "sector": "Financials",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "8.01 other event",
+   "url": "https://www.sec.gov/Archives/edgar/data/1781755/000095010326019928/0000950103-26-019928-index.htm"
+  },
+  {
+   "ticker": "CLRO",
+   "name": "ClearOne, Inc.",
+   "sector": "Technology",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "7.01 Reg FD",
+   "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002511/0001753926-26-002511-index.htm"
+  },
+  {
+   "ticker": "DFH",
+   "name": "nan",
+   "sector": "nan",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "8.01 other event",
+   "url": "https://www.sec.gov/Archives/edgar/data/1825088/000162828026081433/0001628280-26-081433-index.htm"
+  },
+  {
+   "ticker": "LBTYA",
+   "name": "Liberty Global Ltd.",
+   "sector": "Communication Services",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "7.01 Reg FD; 8.01 other event",
+   "url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058526000177/0001570585-26-000177-index.htm"
+  },
+  {
+   "ticker": "NWSA",
+   "name": "News Corporation",
+   "sector": "Communication Services",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "8.01 other event",
+   "url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000290/0001564708-26-000290-index.htm"
+  },
+  {
+   "ticker": "QNME",
+   "name": "nan",
+   "sector": "nan",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "7.01 Reg FD",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026133423/0001213900-26-133423-index.htm"
+  },
+  {
+   "ticker": "RGTI",
+   "name": "Rigetti Computing, Inc.",
+   "sector": "Technology",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "7.01 Reg FD; 8.01 other event",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838359/000110465926141165/0001104659-26-141165-index.htm"
+  },
+  {
+   "ticker": "TRUG",
+   "name": "TruGolf Holdings, Inc.",
+   "sector": "Communication Services",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "5.07 shareholder vote",
+   "url": "https://www.sec.gov/Archives/edgar/data/1857086/000149315226058622/0001493152-26-058622-index.htm"
+  },
+  {
+   "ticker": "BNO",
+   "name": "United States Brent Oil Fund, L",
+   "sector": "nan",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "7.01 Reg FD",
+   "url": "https://www.sec.gov/Archives/edgar/data/1472494/000110465926141258/0001104659-26-141258-index.htm"
+  },
+  {
+   "ticker": "CPER",
+   "name": "United States Copper Index Fund ETV",
+   "sector": "Materials",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "7.01 Reg FD",
+   "url": "https://www.sec.gov/Archives/edgar/data/1479247/000110465926141259/0001104659-26-141259-index.htm"
+  },
+  {
+   "ticker": "UNG",
+   "name": "United States Natural Gas Fund LP",
+   "sector": "Energy",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "7.01 Reg FD",
+   "url": "https://www.sec.gov/Archives/edgar/data/1376227/000110465926141254/0001104659-26-141254-index.htm"
+  },
+  {
+   "ticker": "USO",
+   "name": "United States Oil Fund",
+   "sector": "Energy",
+   "date": "2026-12-29",
+   "form": "8-K",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "7.01 Reg FD",
+   "url": "https://www.sec.gov/Archives/edgar/data/1327068/000110465926141251/0001104659-26-141251-index.htm"
+  },
+  {
+   "ticker": "TCRT",
+   "name": "nan",
+   "sector": "nan",
+   "date": "2026-12-29",
+   "form": "8-K/A",
+   "kind": "8-K",
+   "rank": 6,
+   "what": "8.01 other event",
+   "url": "https://www.sec.gov/Archives/edgar/data/1107421/000119312526513654/0001193125-26-513654-index.htm"
   },
   {
    "ticker": "ARR",
@@ -675,17 +1808,56 @@
    "n_sell": 0
   },
   {
+   "ticker": "KYMR",
+   "name": "Kymera Therapeutics, Inc.",
+   "sector": "Biotech",
+   "buy": 19999863,
+   "buyers": 1,
+   "roles": [
+    "10% owner"
+   ],
+   "last_buy": "2026-12-30",
+   "sell": 0,
+   "n_sell": 0
+  },
+  {
+   "ticker": "BORR",
+   "name": "Borr Drilling Limited",
+   "sector": "Energy",
+   "buy": 18200000,
+   "buyers": 1,
+   "roles": [
+    "director"
+   ],
+   "last_buy": "2026-12-30",
+   "sell": 0,
+   "n_sell": 0
+  },
+  {
    "ticker": "TEAM",
    "name": "Atlassian Corporation",
    "sector": "Technology",
-   "buy": 3402644,
+   "buy": 6829823,
    "buyers": 1,
    "roles": [
     "CEO"
    ],
-   "last_buy": "2026-12-28",
-   "sell": 1928570,
-   "n_sell": 2
+   "last_buy": "2026-12-30",
+   "sell": 3859821,
+   "n_sell": 4
+  },
+  {
+   "ticker": "XRPN",
+   "name": "nan",
+   "sector": "nan",
+   "buy": 4306955,
+   "buyers": 1,
+   "roles": [
+    "10% owner"
+   ],
+   "last_buy": "2026-12-29",
+   "sell": 0,
+   "n_sell": 0
   },
   {
    "ticker": "BNC",
@@ -714,6 +1886,58 @@
    "n_sell": 0
   },
   {
+   "ticker": "BBTX",
+   "name": "Bambusa Therapeutics, Inc. Common stock",
+   "sector": "Healthcare",
+   "buy": 1275950,
+   "buyers": 1,
+   "roles": [
+    "10% owner"
+   ],
+   "last_buy": "2026-12-29",
+   "sell": 0,
+   "n_sell": 0
+  },
+  {
+   "ticker": "STRL",
+   "name": "Sterling Infrastructure, Inc.",
+   "sector": "Industrials",
+   "buy": 296607,
+   "buyers": 1,
+   "roles": [
+    "director"
+   ],
+   "last_buy": "2026-12-30",
+   "sell": 0,
+   "n_sell": 0
+  },
+  {
+   "ticker": "EFC",
+   "name": "Ellington Financial Inc.",
+   "sector": "Real Estate",
+   "buy": 115973,
+   "buyers": 1,
+   "roles": [
+    "CEO"
+   ],
+   "last_buy": "2026-12-30",
+   "sell": 0,
+   "n_sell": 0
+  },
+  {
+   "ticker": "OFG",
+   "name": "nan",
+   "sector": "nan",
+   "buy": 79574,
+   "buyers": 1,
+   "roles": [
+    "director"
+   ],
+   "last_buy": "2026-12-30",
+   "sell": 0,
+   "n_sell": 0
+  },
+  {
    "ticker": "TSM",
    "name": "Taiwan Semiconductor Manufacturing Company Limited",
    "sector": "Semiconductors",
@@ -725,6 +1949,19 @@
    "last_buy": "2026-12-28",
    "sell": 0,
    "n_sell": 0
+  },
+  {
+   "ticker": "ARR",
+   "name": "ARMOUR Residential REIT, Inc.",
+   "sector": "Real Estate",
+   "buy": 9954,
+   "buyers": 1,
+   "roles": [
+    "officer"
+   ],
+   "last_buy": "2026-12-29",
+   "sell": 194519,
+   "n_sell": 2
   },
   {
    "ticker": "CELZ",
@@ -2524,6 +3761,2806 @@
    "sell": 2829746,
    "ticker": "ENLT",
    "date": "2026-12-28"
+  },
+  "0001104659-26-141751": {
+   "owner": "Japan Post Holdings Co., Ltd.",
+   "role": "10% owner",
+   "buy": 0,
+   "sell": 1239988,
+   "ticker": "AFL",
+   "date": "2026-12-30"
+  },
+  "0001037868-26-000209": {
+   "owner": "Emanuela Speranza",
+   "role": "officer",
+   "buy": 0,
+   "sell": 1850028,
+   "ticker": "AME",
+   "date": "2026-12-30"
+  },
+  "0001674236-26-000030": {
+   "owner": "Stephen P. Carey",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 223383,
+   "ticker": "ANIP",
+   "date": "2026-12-30"
+  },
+  "0001628280-26-081507": {
+   "owner": "Nancy Hasley",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "ARX",
+   "date": "2026-12-30"
+  },
+  "0001604457-26-000011": {
+   "owner": "Neal Walker",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 1533244,
+   "ticker": "ACRS",
+   "date": "2026-12-30"
+  },
+  "0001957554-26-000015": {
+   "owner": "Kevin Balthaser",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 370570,
+   "ticker": "ACRS",
+   "date": "2026-12-30"
+  },
+  "0001193125-26-515471": {
+   "owner": "Brian Chesky",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 37871384,
+   "ticker": "ABNB",
+   "date": "2026-12-30"
+  },
+  "0001231919-26-001803": {
+   "owner": "RA CAPITAL MANAGEMENT, L.P. / RA Capital Healthcare Fund LP / RA Capital Nexus Fund III, L.P. / Peter Kolchinsky / Rajeev M. Shah",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "HOWL",
+   "date": "2026-12-30"
+  },
+  "0001314596-26-000006": {
+   "owner": "Keith Katkin",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "HOWL",
+   "date": "2026-12-30"
+  },
+  "0001465278-26-000005": {
+   "owner": "Joseph P Hagan",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "HOWL",
+   "date": "2026-12-30"
+  },
+  "0001606833-26-000007": {
+   "owner": "Crispina Calsada",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "HOWL",
+   "date": "2026-12-30"
+  },
+  "0001761167-26-000006": {
+   "owner": "Gail Cawkwell",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "HOWL",
+   "date": "2026-12-30"
+  },
+  "0001762611-26-000004": {
+   "owner": "Christopher Ray Aker",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "HOWL",
+   "date": "2026-12-30"
+  },
+  "0001817056-26-000018": {
+   "owner": "Matthew Hammond",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "HOWL",
+   "date": "2026-12-30"
+  },
+  "0001820836-26-000004": {
+   "owner": "John C Jacobs",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "HOWL",
+   "date": "2026-12-30"
+  },
+  "0001882035-26-000007": {
+   "owner": "Scott M. Robertson",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "HOWL",
+   "date": "2026-12-30"
+  },
+  "0001956314-26-000006": {
+   "owner": "Trit Garg",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "HOWL",
+   "date": "2026-12-30"
+  },
+  "0001140361-26-049908": {
+   "owner": "Jennifer Newstead",
+   "role": "officer",
+   "buy": 0,
+   "sell": 853715,
+   "ticker": "AAPL",
+   "date": "2026-12-30"
+  },
+  "0001653881-26-000013": {
+   "owner": "Robert C. Goeltz II",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 114912,
+   "ticker": "RCUS",
+   "date": "2026-12-30"
+  },
+  "0001666120-26-000065": {
+   "owner": "Michael Cannon-Brookes",
+   "role": "CEO",
+   "buy": 1717733,
+   "sell": 0,
+   "ticker": "TEAM",
+   "date": "2026-12-30"
+  },
+  "0001666121-26-000050": {
+   "owner": "Scott Farquhar",
+   "role": "10% owner",
+   "buy": 0,
+   "sell": 971045,
+   "ticker": "TEAM",
+   "date": "2026-12-30"
+  },
+  "0001193125-26-515449": {
+   "owner": "Jeff Shaner",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "AVAH",
+   "date": "2026-12-30"
+  },
+  "0001292814-26-005668": {
+   "owner": "Andre Luis Duarte De Oliveira",
+   "role": "officer",
+   "buy": 0,
+   "sell": 1330805,
+   "ticker": "BBD",
+   "date": "2026-12-30"
+  },
+  "0001193125-26-515422": {
+   "owner": "Jose Minaya",
+   "role": "officer",
+   "buy": 0,
+   "sell": 499783,
+   "ticker": "BNY",
+   "date": "2026-12-30"
+  },
+  "0001628280-26-081463": {
+   "owner": "Tor Olav Troim",
+   "role": "director",
+   "buy": 18200000,
+   "sell": 0,
+   "ticker": "BORR",
+   "date": "2026-12-30"
+  },
+  "0001532809-26-000010": {
+   "owner": "Neeraj Agrawal",
+   "role": "director",
+   "buy": 0,
+   "sell": 14194854,
+   "ticker": "BRZE",
+   "date": "2026-12-30"
+  },
+  "0001383493-26-000011": {
+   "owner": "Archbold D Vanbeuren",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CPB",
+   "date": "2026-12-30"
+  },
+  "0001387148-26-000008": {
+   "owner": "Keith R Mcloughlin",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CPB",
+   "date": "2026-12-30"
+  },
+  "0001554779-26-000013": {
+   "owner": "Fabiola R Arredondo",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CPB",
+   "date": "2026-12-30"
+  },
+  "0001563556-26-000008": {
+   "owner": "Marc Bradley Lautenbach",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CPB",
+   "date": "2026-12-30"
+  },
+  "0001587868-26-000018": {
+   "owner": "Maria Teresa Hilado",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CPB",
+   "date": "2026-12-30"
+  },
+  "0001595087-26-000008": {
+   "owner": "Howard M Averill",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CPB",
+   "date": "2026-12-30"
+  },
+  "0001647807-26-000008": {
+   "owner": "Kurt Schmidt",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CPB",
+   "date": "2026-12-30"
+  },
+  "0001754758-26-000008": {
+   "owner": "Sarah Hofstetter",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CPB",
+   "date": "2026-12-30"
+  },
+  "0001834776-26-000010": {
+   "owner": "Grant Hill",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CPB",
+   "date": "2026-12-30"
+  },
+  "0001940579-26-000010": {
+   "owner": "Bennett Dorrance JR",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CPB",
+   "date": "2026-12-30"
+  },
+  "0002078870-26-000010": {
+   "owner": "Mary Alice Dorrance Malone JR",
+   "role": "10% owner",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CPB",
+   "date": "2026-12-30"
+  },
+  "0001783558-26-000028": {
+   "owner": "Stephen R Palmer",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CVNA",
+   "date": "2026-12-30"
+  },
+  "0001140361-26-049905": {
+   "owner": "Anne Olson",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CSR",
+   "date": "2026-12-30"
+  },
+  "0000764065-26-000137": {
+   "owner": "Lourenco Goncalves",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CLF",
+   "date": "2026-12-30"
+  },
+  "0000764065-26-000138": {
+   "owner": "James D Graham",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CLF",
+   "date": "2026-12-30"
+  },
+  "0000764065-26-000139": {
+   "owner": "Keith Koci",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CLF",
+   "date": "2026-12-30"
+  },
+  "0000764065-26-000140": {
+   "owner": "Clifford T Smith",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CLF",
+   "date": "2026-12-30"
+  },
+  "0001232890-26-000005": {
+   "owner": "Jay M Allison",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CRK",
+   "date": "2026-12-30"
+  },
+  "0001232893-26-000005": {
+   "owner": "Roland O Burns",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CRK",
+   "date": "2026-12-30"
+  },
+  "0001193125-26-515675": {
+   "owner": "Timothy A Leach",
+   "role": "director",
+   "buy": 0,
+   "sell": 3222549,
+   "ticker": "COP",
+   "date": "2026-12-30"
+  },
+  "0000909832-26-000199": {
+   "owner": "Kenneth D Denman",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "COST",
+   "date": "2026-12-30"
+  },
+  "0001316627-26-000010": {
+   "owner": "Paul C Raymond",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CLMT",
+   "date": "2026-12-30"
+  },
+  "0001478559-26-000002": {
+   "owner": "Karen A. Twitchell",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CLMT",
+   "date": "2026-12-30"
+  },
+  "0001619678-26-000007": {
+   "owner": "Daniel J Sajkowski",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CLMT",
+   "date": "2026-12-30"
+  },
+  "0001619679-26-000009": {
+   "owner": "Amy M Schumacher",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CLMT",
+   "date": "2026-12-30"
+  },
+  "0001669531-26-000010": {
+   "owner": "Stephen P Mawer",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CLMT",
+   "date": "2026-12-30"
+  },
+  "0001721965-26-000008": {
+   "owner": "John G. Boss",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CLMT",
+   "date": "2026-12-30"
+  },
+  "0001193125-26-515648": {
+   "owner": "Scott Blumberg",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CBLL",
+   "date": "2026-12-30"
+  },
+  "0001193125-26-515586": {
+   "owner": "SunTx Capital II Management Corp. / Ned N Fleming III / Craig Jennings / Mark R Matteson / SUNTX CAPITAL PARTNERS II LP / SUNTX CAPITAL PARTNERS II DUTCH INVESTORS LP",
+   "role": "10% owner",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "ROAD",
+   "date": "2026-12-30"
+  },
+  "0000905148-26-005461": {
+   "owner": "Todd M Duchene",
+   "role": "officer",
+   "buy": 0,
+   "sell": 114600,
+   "ticker": "CORZ",
+   "date": "2026-12-30"
+  },
+  "0002056554-26-000016": {
+   "owner": "Michael Komasinski",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 325344,
+   "ticker": "CRTO",
+   "date": "2026-12-30"
+  },
+  "0001778564-26-000243": {
+   "owner": "George Kurtz",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 5203854,
+   "ticker": "CRWD",
+   "date": "2026-12-30"
+  },
+  "0001193125-26-515353": {
+   "owner": "Mitchell P Rales",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "DHR",
+   "date": "2026-12-30"
+  },
+  "0001093557-26-000223": {
+   "owner": "Sadie Stern",
+   "role": "officer",
+   "buy": 0,
+   "sell": 209355,
+   "ticker": "DXCM",
+   "date": "2026-12-30"
+  },
+  "0002135005-26-000004": {
+   "owner": "Michael Ivan Torres",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "DBX",
+   "date": "2026-12-30"
+  },
+  "0001210534-26-000008": {
+   "owner": "Pedro Pizarro",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "EIX",
+   "date": "2026-12-30"
+  },
+  "0001913748-26-000008": {
+   "owner": "Natalie K Schilling",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "EIX",
+   "date": "2026-12-30"
+  },
+  "0000105634-26-000142": {
+   "owner": "Maxine Lum Mauricio",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "EME",
+   "date": "2026-12-30"
+  },
+  "0000105634-26-000144": {
+   "owner": "Jason R Nalbandian",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "EME",
+   "date": "2026-12-30"
+  },
+  "0001847946-26-000018": {
+   "owner": "Ram R. Krishnan",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "EMR",
+   "date": "2026-12-30"
+  },
+  "0001193125-26-515524": {
+   "owner": "Hans Kobler",
+   "role": "10% owner",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "EROC",
+   "date": "2026-12-30"
+  },
+  "0001193125-26-515533": {
+   "owner": "Energy Impact Partners LLC / EIP Flagship Fund I ER Holdings LLC / EIF ER Holdings LLC / Energy Impact Fund (FT-B) LP / Energy Impact Fund (FT-D) LP",
+   "role": "10% owner",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "EROC",
+   "date": "2026-12-30"
+  },
+  "0000904548-26-000017": {
+   "owner": "Charles W Ergen",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "ECHO",
+   "date": "2026-12-30"
+  },
+  "0001138538-26-000008": {
+   "owner": "Cantey Ergen",
+   "role": "10% owner",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "ECHO",
+   "date": "2026-12-30"
+  },
+  "0002162273-26-000008": {
+   "owner": "Katherine E Flynn",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "ECHO",
+   "date": "2026-12-30"
+  },
+  "0001628280-26-081470": {
+   "owner": "Laurence Penn",
+   "role": "CEO",
+   "buy": 115973,
+   "sell": 0,
+   "ticker": "EFC",
+   "date": "2026-12-30"
+  },
+  "0001213900-26-134196": {
+   "owner": "George P. Schott",
+   "role": "10% owner",
+   "buy": 0,
+   "sell": 20000000,
+   "ticker": "ELMT",
+   "date": "2026-12-30"
+  },
+  "0001628280-26-081496": {
+   "owner": "Christian Gradl",
+   "role": "officer",
+   "buy": 0,
+   "sell": 466469,
+   "ticker": "FRVO",
+   "date": "2026-12-30"
+  },
+  "0000840489-26-000114": {
+   "owner": "Douglas R Orr",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "FCFS",
+   "date": "2026-12-30"
+  },
+  "0002144747-26-000004": {
+   "owner": "Aaron Matthew Elliott",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 137166,
+   "ticker": "FRNM",
+   "date": "2026-12-30"
+  },
+  "0001193125-26-515641": {
+   "owner": "Tomas Navratil",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "GKOS",
+   "date": "2026-12-30"
+  },
+  "0001193125-26-515642": {
+   "owner": "Thomas William Burns",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "GKOS",
+   "date": "2026-12-30"
+  },
+  "0001653482-26-000198": {
+   "owner": "Sytse Sijbrandij",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "GTLB",
+   "date": "2026-12-30"
+  },
+  "0001140361-26-049889": {
+   "owner": "Thomas Arthur Lister",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 1058785,
+   "ticker": "GSL",
+   "date": "2026-12-30"
+  },
+  "0001496862-26-000024": {
+   "owner": "Barbee L Ponder IV",
+   "role": "officer",
+   "buy": 0,
+   "sell": 253173,
+   "ticker": "GSAT",
+   "date": "2026-12-30"
+  },
+  "0001954216-26-000009": {
+   "owner": "Austin J Balance",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "GRND",
+   "date": "2026-12-30"
+  },
+  "0002034458-26-000017": {
+   "owner": "Zachary Katz",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "GRND",
+   "date": "2026-12-30"
+  },
+  "0001193125-26-515292": {
+   "owner": "Thomas J Salentine Jr",
+   "role": "10% owner",
+   "buy": 0,
+   "sell": 10027684,
+   "ticker": "GRDN",
+   "date": "2026-12-30"
+  },
+  "0001193125-26-515293": {
+   "owner": "BINDLEY WILLIAM E",
+   "role": "10% owner",
+   "buy": 0,
+   "sell": 10027684,
+   "ticker": "GRDN",
+   "date": "2026-12-30"
+  },
+  "0001193125-26-515295": {
+   "owner": "Bindley Capital Partners I, LLC",
+   "role": "10% owner",
+   "buy": 0,
+   "sell": 10027684,
+   "ticker": "GRDN",
+   "date": "2026-12-30"
+  },
+  "0000950142-26-003391": {
+   "owner": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
+   "role": "10% owner",
+   "buy": 0,
+   "sell": 3594730,
+   "ticker": "HSY",
+   "date": "2026-12-30"
+  },
+  "0001406572-26-000008": {
+   "owner": "Shelley Simpson",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "JBHT",
+   "date": "2026-12-30"
+  },
+  "0001057877-26-000159": {
+   "owner": "Annette G Elg",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "IDA",
+   "date": "2026-12-30"
+  },
+  "0001565687-26-000195": {
+   "owner": "John T Hall",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 125685,
+   "ticker": "INTA",
+   "date": "2026-12-30"
+  },
+  "0001104659-26-141662": {
+   "owner": "Maia Maria Fernanda Nazareth Teixeira De Souza",
+   "role": "director",
+   "buy": 0,
+   "sell": 5411299,
+   "ticker": "INTR",
+   "date": "2026-12-30"
+  },
+  "0001193125-26-515534": {
+   "owner": "BAKER BROS. ADVISORS LP / 667, L.P. / Baker Bros. Advisors (GP) LLC / Baker Brothers Life Sciences LP / Felix Baker / Julian Baker / BBA 860W S Fund, L.P. / BBA 860W G Fund, L.P. / BBA 860W A Fund, L.P.",
+   "role": "10% owner",
+   "buy": 19999863,
+   "sell": 0,
+   "ticker": "KYMR",
+   "date": "2026-12-30"
+  },
+  "0001104659-26-141710": {
+   "owner": "Xiang Li",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "LI",
+   "date": "2026-12-30"
+  },
+  "0001818383-26-000306": {
+   "owner": "Jeffrey B Coyne",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "MAX",
+   "date": "2026-12-30"
+  },
+  "0000950103-26-020033": {
+   "owner": "Javier Olivan",
+   "role": "officer",
+   "buy": 0,
+   "sell": 1063979,
+   "ticker": "META",
+   "date": "2026-12-30"
+  },
+  "0001193125-26-515520": {
+   "owner": "Eric Cantor",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "MC",
+   "date": "2026-12-30"
+  },
+  "0001437749-26-040909": {
+   "owner": "Stephen Fowler Flatt",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "NHC",
+   "date": "2026-12-30"
+  },
+  "0001290667-26-000008": {
+   "owner": "Timothy Charles Oliver",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "NATL",
+   "date": "2026-12-30"
+  },
+  "0001579694-26-000009": {
+   "owner": "Ricardo J Nunez",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "NATL",
+   "date": "2026-12-30"
+  },
+  "0001730821-26-000007": {
+   "owner": "Andrew R Wamser Jr",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "NATL",
+   "date": "2026-12-30"
+  },
+  "0002054671-26-000008": {
+   "owner": "Andrea Richards Burson",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "NATL",
+   "date": "2026-12-30"
+  },
+  "0001193125-26-515390": {
+   "owner": "Eric Wolford",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "NTSK",
+   "date": "2026-12-30"
+  },
+  "0001193125-26-515398": {
+   "owner": "Enrique T Salem",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "NTSK",
+   "date": "2026-12-30"
+  },
+  "0001193125-26-515473": {
+   "owner": "Andrew F Casazza",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "NUAI",
+   "date": "2026-12-30"
+  },
+  "0001193125-26-515478": {
+   "owner": "Ted Grogan Warner",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "NUAI",
+   "date": "2026-12-30"
+  },
+  "0001193125-26-515510": {
+   "owner": "Darin Charles Rovell",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "NUAI",
+   "date": "2026-12-30"
+  },
+  "0001434653-26-000010": {
+   "owner": "Rodriguez Roberto Garcia",
+   "role": "director",
+   "buy": 79574,
+   "sell": 0,
+   "ticker": "OFG",
+   "date": "2026-12-30"
+  },
+  "0001649989-26-000011": {
+   "owner": "Yezan Munther Haddadin",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "OTLK",
+   "date": "2026-12-30"
+  },
+  "0001649989-26-000013": {
+   "owner": "Randy H Thurman",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "OTLK",
+   "date": "2026-12-30"
+  },
+  "0001649989-26-000014": {
+   "owner": "Gerd Auffarth",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "OTLK",
+   "date": "2026-12-30"
+  },
+  "0001649989-26-000015": {
+   "owner": "Julian S Gangolli",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "OTLK",
+   "date": "2026-12-30"
+  },
+  "0001649989-26-000016": {
+   "owner": "Kurt J Hilzinger",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "OTLK",
+   "date": "2026-12-30"
+  },
+  "0001104659-26-141463": {
+   "owner": "Jiazhen Zhao",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 5307600,
+   "ticker": "PDD",
+   "date": "2026-12-30"
+  },
+  "0001119639-26-000005": {
+   "owner": "Jose Joao Abdalla Filho",
+   "role": "director",
+   "buy": 0,
+   "sell": 4120000,
+   "ticker": "PBR",
+   "date": "2026-12-30"
+  },
+  "0001119639-26-000007": {
+   "owner": "Jose Joao Abdalla Filho",
+   "role": "director",
+   "buy": 0,
+   "sell": 4185000,
+   "ticker": "PBR",
+   "date": "2026-12-30"
+  },
+  "0001225208-26-009885": {
+   "owner": "Christoffel Boshoff",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "PFE",
+   "date": "2026-12-30"
+  },
+  "0001773914-26-000055": {
+   "owner": "Benjamin Silbermann",
+   "role": "10% owner",
+   "buy": 0,
+   "sell": 1876059,
+   "ticker": "PINS",
+   "date": "2026-12-30"
+  },
+  "0001104659-26-141669": {
+   "owner": "Benjamin Haycraft",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "PLUG",
+   "date": "2026-12-30"
+  },
+  "0001104659-26-141675": {
+   "owner": "Paul B Middleton",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "PLUG",
+   "date": "2026-12-30"
+  },
+  "0001808834-26-000135": {
+   "owner": "Steven A Michaels",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "PRG",
+   "date": "2026-12-30"
+  },
+  "0001193125-26-515308": {
+   "owner": "Terrell Shane Hadlock",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "PAYC",
+   "date": "2026-12-30"
+  },
+  "0001104659-26-141753": {
+   "owner": "PATEL DINESH V PH D",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 302100,
+   "ticker": "PTGX",
+   "date": "2026-12-30"
+  },
+  "0001628280-26-081460": {
+   "owner": "William Doran",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "SEIC",
+   "date": "2026-12-30"
+  },
+  "0001104659-26-141783": {
+   "owner": "Musk Elon",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "SPCX",
+   "date": "2026-12-30"
+  },
+  "0000874238-26-000130": {
+   "owner": "Andrew B Rose",
+   "role": "director",
+   "buy": 296607,
+   "sell": 0,
+   "ticker": "STRL",
+   "date": "2026-12-30"
+  },
+  "0000912593-26-000296": {
+   "owner": "Gary A Shiffman",
+   "role": "director",
+   "buy": 0,
+   "sell": 637755,
+   "ticker": "SUI",
+   "date": "2026-12-30"
+  },
+  "0001822289-26-000020": {
+   "owner": "Sassine Ghazi",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "SNPS",
+   "date": "2026-12-30"
+  },
+  "0001375800-26-000007": {
+   "owner": "Jonathan Chadwick",
+   "role": "director",
+   "buy": 0,
+   "sell": 433347,
+   "ticker": "IOT",
+   "date": "2026-12-30"
+  },
+  "0001545591-26-000012": {
+   "owner": "Kelly J. Kennedy",
+   "role": "director",
+   "buy": 0,
+   "sell": 104800,
+   "ticker": "SATL",
+   "date": "2026-12-30"
+  },
+  "0000892712-26-000407": {
+   "owner": "Mary P. Deprey",
+   "role": "10% owner",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "SNDR",
+   "date": "2026-12-30"
+  },
+  "0001628280-26-081467": {
+   "owner": "Junco Jose Francisco Flores",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "SECZ",
+   "date": "2026-12-30"
+  },
+  "0001539285-26-000015": {
+   "owner": "John Schmitz",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 814742,
+   "ticker": "WTTR",
+   "date": "2026-12-30"
+  },
+  "0001780088-26-000027": {
+   "owner": "Barry Ticho",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "STOK",
+   "date": "2026-12-30"
+  },
+  "0001885246-26-000012": {
+   "owner": "Nicolas Jammet",
+   "role": "officer",
+   "buy": 0,
+   "sell": 521872,
+   "ticker": "SG",
+   "date": "2026-12-30"
+  },
+  "0001541547-26-000006": {
+   "owner": "Robert W Martin",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "THO",
+   "date": "2026-12-30"
+  },
+  "0001193125-26-515214": {
+   "owner": "Sidney D Rosenblatt",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "OLED",
+   "date": "2026-12-30"
+  },
+  "0001213900-26-134061": {
+   "owner": "Avrohom J. Kess",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "VRNS",
+   "date": "2026-12-30"
+  },
+  "0001213900-26-134063": {
+   "owner": "Carlos Aued",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "VRNS",
+   "date": "2026-12-30"
+  },
+  "0001213900-26-134064": {
+   "owner": "David Bass",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "VRNS",
+   "date": "2026-12-30"
+  },
+  "0001213900-26-134065": {
+   "owner": "Dov Gottlieb",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "VRNS",
+   "date": "2026-12-30"
+  },
+  "0001213900-26-134066": {
+   "owner": "Fred Van Den Bosch",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "VRNS",
+   "date": "2026-12-30"
+  },
+  "0001213900-26-134067": {
+   "owner": "Gili Iohan",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "VRNS",
+   "date": "2026-12-30"
+  },
+  "0001213900-26-134069": {
+   "owner": "Guy Melamed",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "VRNS",
+   "date": "2026-12-30"
+  },
+  "0001213900-26-134070": {
+   "owner": "John J Gavin JR",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "VRNS",
+   "date": "2026-12-30"
+  },
+  "0001213900-26-134071": {
+   "owner": "Ohad Korkus",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "VRNS",
+   "date": "2026-12-30"
+  },
+  "0001213900-26-134073": {
+   "owner": "Ofer Segev",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "VRNS",
+   "date": "2026-12-30"
+  },
+  "0001213900-26-134076": {
+   "owner": "Rachel Prishkolnik",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "VRNS",
+   "date": "2026-12-30"
+  },
+  "0001213900-26-134077": {
+   "owner": "Thomas F Mendoza",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "VRNS",
+   "date": "2026-12-30"
+  },
+  "0001213900-26-134078": {
+   "owner": "Yakov Faitelson",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "VRNS",
+   "date": "2026-12-30"
+  },
+  "0001213900-26-134079": {
+   "owner": "Greg Pomeroy",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "VRNS",
+   "date": "2026-12-30"
+  },
+  "0001628280-26-081501": {
+   "owner": "Kevin E Comolli",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "VRNS",
+   "date": "2026-12-30"
+  },
+  "0001204816-26-000078": {
+   "owner": "James D Bidzos",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 343370,
+   "ticker": "VRSN",
+   "date": "2026-12-30"
+  },
+  "0001869319-26-000014": {
+   "owner": "Courtney D Armstrong",
+   "role": "director",
+   "buy": 0,
+   "sell": 201,
+   "ticker": "VRSN",
+   "date": "2026-12-30"
+  },
+  "0000938071-26-000081": {
+   "owner": "David A Duffield",
+   "role": "10% owner",
+   "buy": 0,
+   "sell": 17864049,
+   "ticker": "WDAY",
+   "date": "2026-12-30"
+  },
+  "0001214659-26-015995": {
+   "owner": "Vivek Shah",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 126511,
+   "ticker": "ZD",
+   "date": "2026-12-30"
+  },
+  "0000912282-26-001735": {
+   "owner": "Stephen P Gottesfeld",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "IAUX",
+   "date": "2026-12-30"
+  },
+  "0000912282-26-001736": {
+   "owner": "Arthur Einav",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "IAUX",
+   "date": "2026-12-30"
+  },
+  "0000912282-26-001737": {
+   "owner": "Cassandra Pulskamp Joseph",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "IAUX",
+   "date": "2026-12-30"
+  },
+  "0000912282-26-001738": {
+   "owner": "Michael Jalonen",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "IAUX",
+   "date": "2026-12-30"
+  },
+  "0000912282-26-001739": {
+   "owner": "Steven W. Yopps",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "IAUX",
+   "date": "2026-12-30"
+  },
+  "0001193125-26-515483": {
+   "owner": "Matthew Wall",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "KNTK",
+   "date": "2026-12-30"
+  },
+  "0001193125-26-515484": {
+   "owner": "Lindsay Ellis",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "KNTK",
+   "date": "2026-12-30"
+  },
+  "0001193125-26-515499": {
+   "owner": "Steven Stellato",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "KNTK",
+   "date": "2026-12-30"
+  },
+  "0001193125-26-515500": {
+   "owner": "Jamie Welch",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "KNTK",
+   "date": "2026-12-30"
+  },
+  "0001193125-26-515511": {
+   "owner": "Trevor Howard",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "KNTK",
+   "date": "2026-12-30"
+  },
+  "0001855623-26-000027": {
+   "owner": "Richard Craig Bealmear",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "OKLO",
+   "date": "2026-12-30"
+  },
+  "0001104659-26-141680": {
+   "owner": "Colin M Angle",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "PLUG",
+   "date": "2026-12-30"
+  },
+  "0001104659-26-141685": {
+   "owner": "Mark J Bonney",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "PLUG",
+   "date": "2026-12-30"
+  },
+  "0001104659-26-141691": {
+   "owner": "Maureen O Helmer",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "PLUG",
+   "date": "2026-12-30"
+  },
+  "0001104659-26-141692": {
+   "owner": "Patrick Joggerst",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "PLUG",
+   "date": "2026-12-30"
+  },
+  "0001104659-26-141693": {
+   "owner": "Gregory Kenausis",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "PLUG",
+   "date": "2026-12-30"
+  },
+  "0001104659-26-141695": {
+   "owner": "George C Mcnamee",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "PLUG",
+   "date": "2026-12-30"
+  },
+  "0001104659-26-141696": {
+   "owner": "Gary K Willis",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "PLUG",
+   "date": "2026-12-30"
+  },
+  "0002110281-26-000033": {
+   "owner": "John Charles O'Hara",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "LAES",
+   "date": "2026-12-30"
+  },
+  "0001104659-26-141169": {
+   "owner": "Japan Post Holdings Co., Ltd.",
+   "role": "10% owner",
+   "buy": 0,
+   "sell": 1184667,
+   "ticker": "AFL",
+   "date": "2026-12-29"
+  },
+  "0001104659-26-141170": {
+   "owner": "Japan Post Holdings Co., Ltd.",
+   "role": "10% owner",
+   "buy": 0,
+   "sell": 1279090,
+   "ticker": "AFL",
+   "date": "2026-12-29"
+  },
+  "0001193125-26-511231": {
+   "owner": "Siying Yu",
+   "role": "officer",
+   "buy": 0,
+   "sell": 70767,
+   "ticker": "BABA",
+   "date": "2026-12-29"
+  },
+  "0001193125-26-511235": {
+   "owner": "Fang Jiang",
+   "role": "officer",
+   "buy": 0,
+   "sell": 51090,
+   "ticker": "BABA",
+   "date": "2026-12-29"
+  },
+  "0001193125-26-511238": {
+   "owner": "Hong Xu",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 136331,
+   "ticker": "BABA",
+   "date": "2026-12-29"
+  },
+  "0001193125-26-511239": {
+   "owner": "Fan (Fj) Jiang",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 141901,
+   "ticker": "BABA",
+   "date": "2026-12-29"
+  },
+  "0001193125-26-513818": {
+   "owner": "Marsida Saraci",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "GOOGL",
+   "date": "2026-12-29"
+  },
+  "0001193125-26-513819": {
+   "owner": "Sundar Pichai",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "GOOGL",
+   "date": "2026-12-29"
+  },
+  "0001193125-26-513820": {
+   "owner": "Philipp Schindler",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "GOOGL",
+   "date": "2026-12-29"
+  },
+  "0001193125-26-513821": {
+   "owner": "John Kent Walker",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "GOOGL",
+   "date": "2026-12-29"
+  },
+  "0001193125-26-513822": {
+   "owner": "Ruth Porat",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "GOOGL",
+   "date": "2026-12-29"
+  },
+  "0001193125-26-513823": {
+   "owner": "Anat Ashkenazi",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "GOOGL",
+   "date": "2026-12-29"
+  },
+  "0001193125-26-513442": {
+   "owner": "George M Milne JR",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "AMLX",
+   "date": "2026-12-29"
+  },
+  "0002016863-26-000015": {
+   "owner": "Sergey Losyev",
+   "role": "officer",
+   "buy": 9954,
+   "sell": 0,
+   "ticker": "ARR",
+   "date": "2026-12-29"
+  },
+  "0001666120-26-000064": {
+   "owner": "Michael Cannon-Brookes",
+   "role": "CEO",
+   "buy": 1709446,
+   "sell": 0,
+   "ticker": "TEAM",
+   "date": "2026-12-29"
+  },
+  "0001666121-26-000049": {
+   "owner": "Scott Farquhar",
+   "role": "10% owner",
+   "buy": 0,
+   "sell": 960206,
+   "ticker": "TEAM",
+   "date": "2026-12-29"
+  },
+  "0001628280-26-081416": {
+   "owner": "Michael Feld",
+   "role": "officer",
+   "buy": 0,
+   "sell": 43303,
+   "ticker": "BDX",
+   "date": "2026-12-29"
+  },
+  "0001231919-26-001797": {
+   "owner": "RA CAPITAL MANAGEMENT, L.P. / RA Capital Healthcare Fund LP / RA Capital Nexus Fund III, L.P. / Peter Kolchinsky / Rajeev M. Shah",
+   "role": "10% owner",
+   "buy": 1275950,
+   "sell": 0,
+   "ticker": "BBTX",
+   "date": "2026-12-29"
+  },
+  "0001193125-26-513502": {
+   "owner": "Blackstone Holdings III L.P. / Blackstone Holdings III GP L.P. / Blackstone Holdings III GP Management L.L.C. / Blackstone Inc. / Blackstone Group Management L.L.C. / Stephen A Schwarzman",
+   "role": "10% owner",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "LFTO",
+   "date": "2026-12-29"
+  },
+  "0001100682-26-000173": {
+   "owner": "Joseph W Laplume",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CRL",
+   "date": "2026-12-29"
+  },
+  "0001437749-26-040810": {
+   "owner": "Andrew M Caggia",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "COHU",
+   "date": "2026-12-29"
+  },
+  "0001104659-26-141358": {
+   "owner": "Colin Parkin",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CSIQ",
+   "date": "2026-12-29"
+  },
+  "0001628280-26-081434": {
+   "owner": "Sean Lie",
+   "role": "officer",
+   "buy": 0,
+   "sell": 7303281,
+   "ticker": "CBRS",
+   "date": "2026-12-29"
+  },
+  "0001193125-26-513794": {
+   "owner": "Josef Parvizi",
+   "role": "director",
+   "buy": 0,
+   "sell": 766750,
+   "ticker": "CBLL",
+   "date": "2026-12-29"
+  },
+  "0001729859-26-000068": {
+   "owner": "John Klimowich",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CLBK",
+   "date": "2026-12-29"
+  },
+  "0001729897-26-000065": {
+   "owner": "Thomas J. Kemly",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CLBK",
+   "date": "2026-12-29"
+  },
+  "0001803599-26-000169": {
+   "owner": "James H Becker",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "CNXC",
+   "date": "2026-12-29"
+  },
+  "0001628280-26-081452": {
+   "owner": "Chi Fung Cheng",
+   "role": "officer",
+   "buy": 0,
+   "sell": 2474011,
+   "ticker": "CRDO",
+   "date": "2026-12-29"
+  },
+  "0001225208-26-009875": {
+   "owner": "John W. Madonna",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "DRI",
+   "date": "2026-12-29"
+  },
+  "0001225208-26-009878": {
+   "owner": "Charles M Sonsteby",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "DRI",
+   "date": "2026-12-29"
+  },
+  "0001225208-26-009879": {
+   "owner": "Todd Burrowes",
+   "role": "officer",
+   "buy": 0,
+   "sell": 8264777,
+   "ticker": "DRI",
+   "date": "2026-12-29"
+  },
+  "0001783984-26-000004": {
+   "owner": "Alexis Le-Quoc",
+   "role": "officer",
+   "buy": 0,
+   "sell": 9691138,
+   "ticker": "DDOG",
+   "date": "2026-12-29"
+  },
+  "0001193125-26-513665": {
+   "owner": "Matthew T. Wiley",
+   "role": "officer",
+   "buy": 0,
+   "sell": 108648,
+   "ticker": "DFTX",
+   "date": "2026-12-29"
+  },
+  "0001193125-26-513666": {
+   "owner": "Robert Barrow",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 1106986,
+   "ticker": "DFTX",
+   "date": "2026-12-29"
+  },
+  "0001193125-26-513667": {
+   "owner": "Mark Sullivan",
+   "role": "officer",
+   "buy": 0,
+   "sell": 493032,
+   "ticker": "DFTX",
+   "date": "2026-12-29"
+  },
+  "0001193125-26-513668": {
+   "owner": "Brandi Roberts",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 118481,
+   "ticker": "DFTX",
+   "date": "2026-12-29"
+  },
+  "0001193125-26-513669": {
+   "owner": "Daniel Karlin",
+   "role": "officer",
+   "buy": 0,
+   "sell": 380757,
+   "ticker": "DFTX",
+   "date": "2026-12-29"
+  },
+  "0001628280-26-081450": {
+   "owner": "Steven L Berman",
+   "role": "director",
+   "buy": 0,
+   "sell": 784989,
+   "ticker": "DORM",
+   "date": "2026-12-29"
+  },
+  "0001479079-26-000057": {
+   "owner": "Jeffrey N Simmons",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "ELAN",
+   "date": "2026-12-29"
+  },
+  "0001724169-26-000057": {
+   "owner": "Robert M Vanhimbergen",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "ELAN",
+   "date": "2026-12-29"
+  },
+  "0001916473-26-000056": {
+   "owner": "Rajeev A. Modi",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "ELAN",
+   "date": "2026-12-29"
+  },
+  "0001701247-26-000016": {
+   "owner": "Helen Louise Collins",
+   "role": "officer",
+   "buy": 0,
+   "sell": 251592,
+   "ticker": "ELVN",
+   "date": "2026-12-29"
+  },
+  "0001882764-26-000010": {
+   "owner": "Benjamin Hohl",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 325589,
+   "ticker": "ELVN",
+   "date": "2026-12-29"
+  },
+  "0000078128-26-000086": {
+   "owner": "Michael Huwar",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "WTRG",
+   "date": "2026-12-29"
+  },
+  "0000078128-26-000088": {
+   "owner": "Colleen Arnold",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "WTRG",
+   "date": "2026-12-29"
+  },
+  "0000078128-26-000090": {
+   "owner": "Daniel Schuller",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "WTRG",
+   "date": "2026-12-29"
+  },
+  "0000078128-26-000092": {
+   "owner": "Chris Franklin",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "WTRG",
+   "date": "2026-12-29"
+  },
+  "0001140361-26-049789": {
+   "owner": "SBI Holdings USA, Inc. / SBI Holdings, Inc.",
+   "role": "10% owner",
+   "buy": 4306955,
+   "sell": 0,
+   "ticker": "XRPN",
+   "date": "2026-12-29"
+  },
+  "0001582883-26-000010": {
+   "owner": "Lee Matthew Smith",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "FLG",
+   "date": "2026-12-29"
+  },
+  "0000840489-26-000112": {
+   "owner": "Rick L Wessel",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "FCFS",
+   "date": "2026-12-29"
+  },
+  "0001502370-26-000019": {
+   "owner": "Peter C Underwood",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "FTV",
+   "date": "2026-12-29"
+  },
+  "0001530255-26-000014": {
+   "owner": "Mark D Okerstrom",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "FTV",
+   "date": "2026-12-29"
+  },
+  "0001785452-26-000015": {
+   "owner": "Amee Desjourdy",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "FTV",
+   "date": "2026-12-29"
+  },
+  "0001791884-26-000015": {
+   "owner": "Christopher M. Mulhall",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "FTV",
+   "date": "2026-12-29"
+  },
+  "0001805909-26-000013": {
+   "owner": "Wright Lassiter III",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "FTV",
+   "date": "2026-12-29"
+  },
+  "0001876361-26-000011": {
+   "owner": "Olumide Soroye",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "FTV",
+   "date": "2026-12-29"
+  },
+  "0000904454-26-000671": {
+   "owner": "Wildcat Capital Management, LLC / Wildcat Partner Holdings, LP / Leonard Potter",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "ULCC",
+   "date": "2026-12-29"
+  },
+  "0001813364-26-000006": {
+   "owner": "Jennifer Hulett",
+   "role": "officer",
+   "buy": 0,
+   "sell": 288174,
+   "ticker": "GPC",
+   "date": "2026-12-29"
+  },
+  "0002052994-26-000007": {
+   "owner": "Anthony Paquette",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "GLXY",
+   "date": "2026-12-29"
+  },
+  "0001955242-26-000014": {
+   "owner": "Mark A Gardner",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "WGS",
+   "date": "2026-12-29"
+  },
+  "0000950142-26-003383": {
+   "owner": "Nicholas S Schorsch / Bellevue Capital Partners, LLC",
+   "role": "officer",
+   "buy": 0,
+   "sell": 3639990,
+   "ticker": "GNL",
+   "date": "2026-12-29"
+  },
+  "0001571391-26-000021": {
+   "owner": "Rebecca Clary",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 125596,
+   "ticker": "GSAT",
+   "date": "2026-12-29"
+  },
+  "0001764225-26-000009": {
+   "owner": "Timothy Evan Taylor",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "GSAT",
+   "date": "2026-12-29"
+  },
+  "0001784996-26-000129": {
+   "owner": "Michael George Rosenbaum",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 157632,
+   "ticker": "GWRE",
+   "date": "2026-12-29"
+  },
+  "0000750577-26-000078": {
+   "owner": "Dean Liollio",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "HWC",
+   "date": "2026-12-29"
+  },
+  "0000750577-26-000079": {
+   "owner": "Sonya C Little",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "HWC",
+   "date": "2026-12-29"
+  },
+  "0000750577-26-000080": {
+   "owner": "Sonia Perez",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "HWC",
+   "date": "2026-12-29"
+  },
+  "0000750577-26-000081": {
+   "owner": "Carleton Richard Wilkins",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "HWC",
+   "date": "2026-12-29"
+  },
+  "0001191010-26-000017": {
+   "owner": "John W Allison",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "HOMB",
+   "date": "2026-12-29"
+  },
+  "0001728713-26-000007": {
+   "owner": "Margaret C. Egan",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "H",
+   "date": "2026-12-29"
+  },
+  "0001610717-26-000501": {
+   "owner": "Stuart Dorman",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "IDYA",
+   "date": "2026-12-29"
+  },
+  "0000091419-26-000120": {
+   "owner": "Robert D Ferguson",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "SJM",
+   "date": "2026-12-29"
+  },
+  "0001703359-26-000012": {
+   "owner": "Carin L Fike",
+   "role": "officer",
+   "buy": 0,
+   "sell": 63333,
+   "ticker": "KR",
+   "date": "2026-12-29"
+  },
+  "0001193125-26-513487": {
+   "owner": "David B Roberts",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "LMAT",
+   "date": "2026-12-29"
+  },
+  "0001193125-26-513699": {
+   "owner": "Stuart A Miller",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "LEN",
+   "date": "2026-12-29"
+  },
+  "0001225208-26-009881": {
+   "owner": "Malcolm Ian Grant Gilchrist",
+   "role": "director",
+   "buy": 0,
+   "sell": 49818,
+   "ticker": "FWONA",
+   "date": "2026-12-29"
+  },
+  "0001581760-26-000223": {
+   "owner": "Alex Haro",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "LIF",
+   "date": "2026-12-29"
+  },
+  "0001581760-26-000225": {
+   "owner": "Russell John Burke",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 332720,
+   "ticker": "LIF",
+   "date": "2026-12-29"
+  },
+  "0001193125-26-513501": {
+   "owner": "Redbird ML Holdco LP / Redbird ML Holdco GP LLC / BCP Redbird Aggregator L.P. / BCP VII Holdings Manager L.L.C. / Blackstone Management Associates VII L.L.C. / BMA VII L.L.C.",
+   "role": "10% owner",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "LFTO",
+   "date": "2026-12-29"
+  },
+  "0002108300-26-000006": {
+   "owner": "Andre G. Tutundjian",
+   "role": "officer",
+   "buy": 0,
+   "sell": 309672,
+   "ticker": "LFTO",
+   "date": "2026-12-29"
+  },
+  "0000356309-26-000045": {
+   "owner": "Patrick J. Migliaccio",
+   "role": "officer",
+   "buy": 0,
+   "sell": 229066,
+   "ticker": "NJR",
+   "date": "2026-12-29"
+  },
+  "0001193125-26-513282": {
+   "owner": "Blake Russell",
+   "role": "officer",
+   "buy": 0,
+   "sell": 286469,
+   "ticker": "NXST",
+   "date": "2026-12-29"
+  },
+  "0001554855-26-002533": {
+   "owner": "Timothy Gray",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 26904,
+   "ticker": "NN",
+   "date": "2026-12-29"
+  },
+  "0001554855-26-002534": {
+   "owner": "Susan Brasse Insley",
+   "role": "officer",
+   "buy": 0,
+   "sell": 31356,
+   "ticker": "NN",
+   "date": "2026-12-29"
+  },
+  "0000950103-26-019946": {
+   "owner": "Cristina Helena Zingaretti Junqueira",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 3363400,
+   "ticker": "NU",
+   "date": "2026-12-29"
+  },
+  "0001437749-26-040793": {
+   "owner": "Hunter G Haas IV",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "ORC",
+   "date": "2026-12-29"
+  },
+  "0001437749-26-040795": {
+   "owner": "Robert E Cauley",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "ORC",
+   "date": "2026-12-29"
+  },
+  "0000907654-26-000138": {
+   "owner": "Laura Lee Sandler",
+   "role": "officer",
+   "buy": 0,
+   "sell": 1053042,
+   "ticker": "ORKA",
+   "date": "2026-12-29"
+  },
+  "0001193125-26-512624": {
+   "owner": "Spencer Abraham",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "PBF",
+   "date": "2026-12-29"
+  },
+  "0001628280-26-081445": {
+   "owner": "Sanjiv Das",
+   "role": "officer",
+   "buy": 0,
+   "sell": 205862,
+   "ticker": "PGY",
+   "date": "2026-12-29"
+  },
+  "0001628280-26-081446": {
+   "owner": "Cory Vieira",
+   "role": "officer",
+   "buy": 0,
+   "sell": 31018,
+   "ticker": "PGY",
+   "date": "2026-12-29"
+  },
+  "0001628280-26-081447": {
+   "owner": "Jonathan Dobres",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 8496,
+   "ticker": "PGY",
+   "date": "2026-12-29"
+  },
+  "0001493152-26-058600": {
+   "owner": "Dipak Golechha",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 3721804,
+   "ticker": "PANW",
+   "date": "2026-12-29"
+  },
+  "0001493152-26-058601": {
+   "owner": "Josh D. Paul",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "PANW",
+   "date": "2026-12-29"
+  },
+  "0001104659-26-141363": {
+   "owner": "Haojun Wang",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 47237,
+   "ticker": "PONY",
+   "date": "2026-12-29"
+  },
+  "0001104659-26-141365": {
+   "owner": "Luyi Mo",
+   "role": "officer",
+   "buy": 0,
+   "sell": 35641,
+   "ticker": "PONY",
+   "date": "2026-12-29"
+  },
+  "0001104659-26-141368": {
+   "owner": "Tiancheng Lou",
+   "role": "officer",
+   "buy": 0,
+   "sell": 372293,
+   "ticker": "PONY",
+   "date": "2026-12-29"
+  },
+  "0001104659-26-141369": {
+   "owner": "Ning Zhang",
+   "role": "officer",
+   "buy": 0,
+   "sell": 44516,
+   "ticker": "PONY",
+   "date": "2026-12-29"
+  },
+  "0001104659-26-141370": {
+   "owner": "Jun Peng",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 416811,
+   "ticker": "PONY",
+   "date": "2026-12-29"
+  },
+  "0001487805-26-000006": {
+   "owner": "Andrew P Stone",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "RWT",
+   "date": "2026-12-29"
+  },
+  "0001716998-26-000006": {
+   "owner": "Dashiell I Robinson",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "RWT",
+   "date": "2026-12-29"
+  },
+  "0001758710-26-000006": {
+   "owner": "Sasha G. Macomber",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "RWT",
+   "date": "2026-12-29"
+  },
+  "0001862739-26-000006": {
+   "owner": "Brooke Carillo",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "RWT",
+   "date": "2026-12-29"
+  },
+  "0002150555-26-000010": {
+   "owner": "Avi Shauli",
+   "role": "officer",
+   "buy": 0,
+   "sell": 161432,
+   "ticker": "RSKD",
+   "date": "2026-12-29"
+  },
+  "0000950138-26-000037": {
+   "owner": "David L. Liniger",
+   "role": "10% owner",
+   "buy": 0,
+   "sell": 1217868,
+   "ticker": "REAX",
+   "date": "2026-12-29"
+  },
+  "0001830165-26-000054": {
+   "owner": "Mark J Scheiwer",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "SMG",
+   "date": "2026-12-29"
+  },
+  "0001628280-26-081384": {
+   "owner": "Sneha S. Shah",
+   "role": "officer",
+   "buy": 0,
+   "sell": 71193,
+   "ticker": "SEIC",
+   "date": "2026-12-29"
+  },
+  "0001834679-26-000025": {
+   "owner": "Fariborz Assaderaghi",
+   "role": "officer",
+   "buy": 0,
+   "sell": 78962,
+   "ticker": "SITM",
+   "date": "2026-12-29"
+  },
+  "0000939485-26-000006": {
+   "owner": "James C Flores",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "SOC",
+   "date": "2026-12-29"
+  },
+  "0001357160-26-000004": {
+   "owner": "Gregory Phillip Pipkin",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "SOC",
+   "date": "2026-12-29"
+  },
+  "0001575298-26-000003": {
+   "owner": "Christopher Binyon Sarofim",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "SOC",
+   "date": "2026-12-29"
+  },
+  "0001845515-26-000009": {
+   "owner": "Gregory D. Patrinely",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "SOC",
+   "date": "2026-12-29"
+  },
+  "0001846127-26-000004": {
+   "owner": "Michael E. Dillard",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "SOC",
+   "date": "2026-12-29"
+  },
+  "0002000210-26-000009": {
+   "owner": "Anthony Duenner",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "SOC",
+   "date": "2026-12-29"
+  },
+  "0002000222-26-000011": {
+   "owner": "James Caldwell Flores",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "SOC",
+   "date": "2026-12-29"
+  },
+  "0001895101-26-000025": {
+   "owner": "Adam Eltoukhy",
+   "role": "officer",
+   "buy": 0,
+   "sell": 315003,
+   "ticker": "IOT",
+   "date": "2026-12-29"
+  },
+  "0000892712-26-000404": {
+   "owner": "Paul J. Schneider",
+   "role": "10% owner",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "SNDR",
+   "date": "2026-12-29"
+  },
+  "0000892712-26-000405": {
+   "owner": "Kathleen M. Zimmermann",
+   "role": "10% owner",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "SNDR",
+   "date": "2026-12-29"
+  },
+  "0001178913-26-005927": {
+   "owner": "Michael Glezin",
+   "role": "officer",
+   "buy": 0,
+   "sell": 323625,
+   "ticker": "SLGL",
+   "date": "2026-12-29"
+  },
+  "0001178913-26-005929": {
+   "owner": "Eyal Ben-Or",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 102870,
+   "ticker": "SLGL",
+   "date": "2026-12-29"
+  },
+  "0001178913-26-005931": {
+   "owner": "Sharon Kochan",
+   "role": "director",
+   "buy": 0,
+   "sell": 456606,
+   "ticker": "SLGL",
+   "date": "2026-12-29"
+  },
+  "0001194020-26-000021": {
+   "owner": "Timothy C Dec",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "SUPN",
+   "date": "2026-12-29"
+  },
+  "0001539215-26-000016": {
+   "owner": "Padmanabh P. Bhatt",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "SUPN",
+   "date": "2026-12-29"
+  },
+  "0001539937-26-000018": {
+   "owner": "Jack A. Khattar",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "SUPN",
+   "date": "2026-12-29"
+  },
+  "0001804567-26-000020": {
+   "owner": "Frank Mottola",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "SUPN",
+   "date": "2026-12-29"
+  },
+  "0001836067-26-000016": {
+   "owner": "Jonathan Rubin",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "SUPN",
+   "date": "2026-12-29"
+  },
+  "0002117599-26-000011": {
+   "owner": "William Todd Horich",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "SUPN",
+   "date": "2026-12-29"
+  },
+  "0001104659-26-141385": {
+   "owner": "Serhii Kupriienko",
+   "role": "10% owner",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "SWMR",
+   "date": "2026-12-29"
+  },
+  "0001628280-26-081454": {
+   "owner": "Paul B. Prager",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 5004250,
+   "ticker": "WULF",
+   "date": "2026-12-29"
+  },
+  "0000947871-26-001136": {
+   "owner": "Masashi Asakura",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "TM",
+   "date": "2026-12-29"
+  },
+  "0000947871-26-001137": {
+   "owner": "Kumi Fujisawa",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "TM",
+   "date": "2026-12-29"
+  },
+  "0000947871-26-001138": {
+   "owner": "Takahiro Imura",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "TM",
+   "date": "2026-12-29"
+  },
+  "0000947871-26-001139": {
+   "owner": "Kenta Kon",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "TM",
+   "date": "2026-12-29"
+  },
+  "0000947871-26-001140": {
+   "owner": "Shigeaki Okamoto",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "TM",
+   "date": "2026-12-29"
+  },
+  "0000947871-26-001141": {
+   "owner": "George Cunningham Olcott",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "TM",
+   "date": "2026-12-29"
+  },
+  "0000947871-26-001142": {
+   "owner": "Hiromi Osada",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "TM",
+   "date": "2026-12-29"
+  },
+  "0000947871-26-001143": {
+   "owner": "Masahiko Oshima",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "TM",
+   "date": "2026-12-29"
+  },
+  "0000947871-26-001144": {
+   "owner": "Takefumi Shiga",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "TM",
+   "date": "2026-12-29"
+  },
+  "0000947871-26-001145": {
+   "owner": "Shigeki Tomoyama",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "TM",
+   "date": "2026-12-29"
+  },
+  "0000947871-26-001146": {
+   "owner": "Tatsuro Ueda",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "TM",
+   "date": "2026-12-29"
+  },
+  "0000947871-26-001147": {
+   "owner": "Koji Kobayashi",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "TM",
+   "date": "2026-12-29"
+  },
+  "0000947871-26-001148": {
+   "owner": "Yoichi Miyazaki",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "TM",
+   "date": "2026-12-29"
+  },
+  "0000947871-26-001149": {
+   "owner": "Koji Sato",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "TM",
+   "date": "2026-12-29"
+  },
+  "0000947871-26-001150": {
+   "owner": "Akio Toyoda",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "TM",
+   "date": "2026-12-29"
+  },
+  "0001827672-26-000020": {
+   "owner": "Bobak R. Azamian",
+   "role": "officer",
+   "buy": 0,
+   "sell": 24054,
+   "ticker": "TARS",
+   "date": "2026-12-29"
+  },
+  "0000103379-26-000147": {
+   "owner": "Richard Carucci",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "VFC",
+   "date": "2026-12-29"
+  },
+  "0000103379-26-000149": {
+   "owner": "Mark Samuel Hoplamazian",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "VFC",
+   "date": "2026-12-29"
+  },
+  "0000103379-26-000151": {
+   "owner": "Matthew J Shattock",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "VFC",
+   "date": "2026-12-29"
+  },
+  "0001589800-26-000015": {
+   "owner": "Douglas T Ahrens",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "SPCE",
+   "date": "2026-12-29"
+  },
+  "0001817756-26-000013": {
+   "owner": "Michael A Colglazier",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "SPCE",
+   "date": "2026-12-29"
+  },
+  "0001916877-26-000014": {
+   "owner": "Aparna Chitale",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "SPCE",
+   "date": "2026-12-29"
+  },
+  "0001955335-26-000015": {
+   "owner": "Sarah E Kim",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "SPCE",
+   "date": "2026-12-29"
+  },
+  "0002082564-26-000021": {
+   "owner": "David Fortunato",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 690373,
+   "ticker": "WLTH",
+   "date": "2026-12-29"
+  },
+  "0002082597-26-000009": {
+   "owner": "Jaleh Bisharat",
+   "role": "director",
+   "buy": 0,
+   "sell": 151894,
+   "ticker": "WLTH",
+   "date": "2026-12-29"
+  },
+  "0001193125-26-513463": {
+   "owner": "Shankh Mitra",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "WELL",
+   "date": "2026-12-29"
+  },
+  "0000776867-26-000055": {
+   "owner": "Michaela Hildreth",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "WTM",
+   "date": "2026-12-29"
+  },
+  "0001193125-26-513520": {
+   "owner": "Jeffrey R Klingler",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "WS",
+   "date": "2026-12-29"
+  },
+  "0001193125-26-513623": {
+   "owner": "Timothy A Adams",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "WS",
+   "date": "2026-12-29"
+  },
+  "0001193125-26-513629": {
+   "owner": "John B Blystone",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "WS",
+   "date": "2026-12-29"
+  },
+  "0001193125-26-513632": {
+   "owner": "Geoffrey G Gilmore",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "WS",
+   "date": "2026-12-29"
+  },
+  "0000072903-26-000188": {
+   "owner": "Megan D Burkhart",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "XEL",
+   "date": "2026-12-29"
+  },
+  "0000072903-26-000189": {
+   "owner": "Peter W Carter",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "XEL",
+   "date": "2026-12-29"
+  },
+  "0000072903-26-000190": {
+   "owner": "Lynn Casey",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "XEL",
+   "date": "2026-12-29"
+  },
+  "0000072903-26-000191": {
+   "owner": "Patricia L Kampling",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "XEL",
+   "date": "2026-12-29"
+  },
+  "0000072903-26-000192": {
+   "owner": "Charles G Pardee",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "XEL",
+   "date": "2026-12-29"
+  },
+  "0000072903-26-000193": {
+   "owner": "Timothy A Welsh",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "XEL",
+   "date": "2026-12-29"
+  },
+  "0001713683-26-000292": {
+   "owner": "Kevin Rubin",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 152212,
+   "ticker": "ZS",
+   "date": "2026-12-29"
+  },
+  "0000935703-26-000150": {
+   "owner": "Timothy A Johnson",
+   "role": "director",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "DLTR",
+   "date": "2026-12-29"
+  },
+  "0001753926-26-002508": {
+   "owner": "Cascadia Holdings Ltd",
+   "role": "10% owner",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "ROLR",
+   "date": "2026-12-29"
+  },
+  "0001193125-26-513104": {
+   "owner": "Carin L Fike",
+   "role": "officer",
+   "buy": 0,
+   "sell": 63333,
+   "ticker": "KR",
+   "date": "2026-12-29"
+  },
+  "0002108300-26-000004": {
+   "owner": "Andre G. Tutundjian",
+   "role": "officer",
+   "buy": 0,
+   "sell": 220536,
+   "ticker": "LFTO",
+   "date": "2026-12-29"
+  },
+  "0001213900-26-133765": {
+   "owner": "Zhenqiang Huang",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "RR",
+   "date": "2026-12-29"
+  },
+  "0001213900-26-133766": {
+   "owner": "Phil Zheng",
+   "role": "officer",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "RR",
+   "date": "2026-12-29"
+  },
+  "0001213900-26-133767": {
+   "owner": "Zhenwu Huang",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "RR",
+   "date": "2026-12-29"
+  },
+  "0001225208-26-009882": {
+   "owner": "Young Cho",
+   "role": "CFO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "USDE",
+   "date": "2026-12-29"
+  },
+  "0001213900-26-133656": {
+   "owner": "Yakov Faitelson",
+   "role": "CEO",
+   "buy": 0,
+   "sell": 0,
+   "ticker": "VRNS",
+   "date": "2026-12-29"
   }
  }
 }
