@@ -1830,13 +1830,13 @@
    "regime": "Drifting Lower",
    "streak": 1,
    "spy": {
-    "ret_5d": -0.01537,
-    "ret_20d": -0.01807,
-    "vol_20d": 0.01308,
-    "drawdown_60d": -0.06815
+    "ret_5d": -0.01502,
+    "ret_20d": -0.01772,
+    "vol_20d": 0.01307,
+    "drawdown_60d": -0.06782
    },
    "breadth": {
-    "value": 0.2746,
+    "value": 0.2753,
     "pct_rank": 0.0554
    },
    "persistence": {
@@ -1856,7 +1856,7 @@
    "risks": {
     "Volatility Regime": [
      "low",
-     0.21
+     0.2
     ],
     "Credit Stress": [
      "moderate",
@@ -1864,11 +1864,11 @@
     ],
     "Rate Re-pricing": [
      "elevated",
-     0.66
+     0.67
     ],
     "Growth Slowdown": [
      "moderate",
-     0.47
+     0.48
     ],
     "Inflation Re-pricing": [
      "low",
@@ -1883,7 +1883,7 @@
      0.0
     ]
    },
-   "vix": 17.8,
+   "vix": 17.7,
    "scanner_top": [
     "DFSC",
     "JLHL",
@@ -1891,10 +1891,10 @@
     "RBRK",
     "S",
     "OSPN",
-    "RPD",
-    "XERS",
+    "AVPT",
     "NTSK",
-    "RDWR"
+    "RDWR",
+    "XERS"
    ],
    "bubble_ttm": {
     "pct_doubled": 3.6,
