@@ -1,48 +1,48 @@
 {
-  "resolved": 28202,
+  "resolved": 28622,
   "first_run": "2026-02-23",
   "last_run": "2026-12-23",
-  "beat_rate": 0.2075030139706404,
+  "beat_rate": 0.2058905736845783,
   "horizons": {
     "120d": {
       "horizon": "120d",
-      "n": 3595,
-      "predicted_mean": 0.30115768372739904,
-      "realized_mean": 0.028053564394992934,
-      "ratio": 0.09315241121453958,
-      "beat_rate": 0.2286509040333797,
-      "correlation": 0.1583711963169748,
-      "realized_p10": -0.4063768
+      "n": 3670,
+      "predicted_mean": 0.29868882452316053,
+      "realized_mean": 0.024406826975476754,
+      "ratio": 0.08171322450527181,
+      "beat_rate": 0.22561307901907357,
+      "correlation": 0.1608496899925693,
+      "realized_p10": -0.4064087
     },
     "20d": {
       "horizon": "20d",
-      "n": 12795,
-      "predicted_mean": 0.09548221805392777,
-      "realized_mean": -0.011126107542008651,
-      "ratio": -0.11652544074462842,
-      "beat_rate": 0.22743259085580306,
-      "correlation": 0.05999124955393478,
-      "realized_p10": -0.19377699999999998
+      "n": 12943,
+      "predicted_mean": 0.09570455898941557,
+      "realized_mean": -0.01133747469674733,
+      "ratio": -0.11846326670813243,
+      "beat_rate": 0.22599088310283552,
+      "correlation": 0.06001897445650174,
+      "realized_p10": -0.19330060000000002
     },
     "5d": {
       "horizon": "5d",
-      "n": 2033,
-      "predicted_mean": 0.07192284259714715,
-      "realized_mean": -0.0013716891293654666,
-      "ratio": -0.019071675699034108,
-      "beat_rate": 0.19478603049680276,
-      "correlation": 0.0800840021368281,
-      "realized_p10": -0.1139596
+      "n": 2094,
+      "predicted_mean": 0.07214509407831912,
+      "realized_mean": -0.002432693409742119,
+      "ratio": -0.03371945716920461,
+      "beat_rate": 0.18958930276981853,
+      "correlation": 0.075720943758419,
+      "realized_p10": -0.11282389999999999
     },
     "60d": {
       "horizon": "60d",
-      "n": 9779,
-      "predicted_mean": 0.19639595183556682,
-      "realized_mean": -0.04666525728602104,
-      "ratio": -0.23760804054195417,
-      "beat_rate": 0.1762961448000818,
-      "correlation": -0.04193500551734516,
-      "realized_p10": -0.3330124
+      "n": 9915,
+      "predicted_mean": 0.1963460819969751,
+      "realized_mean": -0.04758041684316688,
+      "ratio": -0.242329341941745,
+      "beat_rate": 0.17579425113464447,
+      "correlation": -0.038554546138240296,
+      "realized_p10": -0.335121
     }
   },
   "note": "Posted edge is the mean forward return of ~10 independent historical episodes, selected as the best of roughly 7,800 candidates. It is a research statistic, not a forecast: ratio is what edges like it have actually delivered. Use for reviewing holdings, not for picking."
