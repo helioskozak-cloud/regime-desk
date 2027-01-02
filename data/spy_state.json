@@ -131,35 +131,35 @@
       "date": "2025-04-02",
       "regime": "Drifting Lower",
       "spy_ret_20d": -0.0107,
-      "breadth": 0.3477,
+      "breadth": 0.3479,
       "distance": 0.5716
     },
     {
       "date": "2026-11-16",
       "regime": "Elevated Volatility",
       "spy_ret_20d": -0.0694,
-      "breadth": 0.4413,
+      "breadth": 0.4412,
       "distance": 0.8129
     },
     {
       "date": "2026-03-31",
       "regime": "Drifting Lower",
       "spy_ret_20d": 0.0942,
-      "breadth": 0.2491,
+      "breadth": 0.2497,
       "distance": 0.8791
     },
     {
       "date": "2024-08-08",
       "regime": "Drifting Lower",
       "spy_ret_20d": 0.0183,
-      "breadth": 0.468,
+      "breadth": 0.4682,
       "distance": 0.8978
     },
     {
       "date": "2025-03-05",
       "regime": "Drifting Lower",
       "spy_ret_20d": -0.0289,
-      "breadth": 0.4013,
+      "breadth": 0.4015,
       "distance": 1.0752
     }
   ],
@@ -185,39 +185,39 @@
   "measures": {
     "breadth": {
       "ma": 50,
-      "n": 3579,
-      "n_typical": 3567,
+      "n": 3582,
+      "n_typical": 3570,
       "days": 704,
       "asof": "2026-12-31",
       "value": 0.2783,
       "range30": {
         "lo": 0.2688,
-        "hi": 0.491
+        "hi": 0.4912
       },
       "range90": {
-        "lo": 0.2544,
-        "hi": 0.6142
+        "lo": 0.2548,
+        "hi": 0.6145
       },
-      "pct_rank": 0.0597,
+      "pct_rank": 0.0582,
       "history": [
-        0.491,
-        0.4807,
-        0.445,
-        0.4379,
-        0.4536,
+        0.4912,
+        0.4808,
+        0.4452,
+        0.4381,
+        0.4538,
         0.338,
         0.3309,
         0.3127,
         0.2688,
         0.2724,
         0.3161,
-        0.3657,
-        0.3814,
+        0.3659,
+        0.3813,
         0.3646,
-        0.401,
-        0.4635,
-        0.4432,
-        0.4234,
+        0.4009,
+        0.4634,
+        0.4434,
+        0.4236,
         0.3369,
         0.2783
       ]
@@ -247,7 +247,7 @@
         "p40": 0.00847,
         "p50": 0.0113,
         "p80": 0.0254,
-        "p95": 0.05334
+        "p95": 0.05333
       },
       "value": true
     },
@@ -262,7 +262,7 @@
           "label": "Calm Uptrend",
           "share": 0.44,
           "n": 495,
-          "base_rate": 0.382
+          "base_rate": 0.3822
         },
         {
           "label": "Bull Trend",
@@ -274,7 +274,7 @@
           "label": "Range",
           "share": 0.1244,
           "n": 140,
-          "base_rate": 0.1661
+          "base_rate": 0.166
         },
         {
           "label": "Drifting Lower",
