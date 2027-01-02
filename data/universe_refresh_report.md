@@ -1,22 +1,20 @@
-# Universe refresh — 2026-12-26
+# Universe refresh — 2027-01-02
 
-- universe before: **3,833**
-- currently listed: 12,895
-- additions clearing $15,000,000/day: **5**
+- universe before: **3,836**
+- currently listed: 12,886
+- additions clearing $15,000,000/day: **3**
 - removals (absent from listings AND no recent price): **2**
 
 ## Removed
 
 ```
-BIPC, FNGR
+CCXI, VRNS
 ```
 
 ## Added
 
 | ticker | avg $ vol (21d) |
 |---|---:|
-| ANSS | $31,545,021 |
-| ANTU | $26,690,774 |
-| ANTT | $26,082,016 |
-| AIL | $21,328,529 |
-| ANS | $17,117,180 |
+| KRSA | $31,858,537 |
+| AXMVV | $17,106,979 |
+| NLST | $16,029,993 |
